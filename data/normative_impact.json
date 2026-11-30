@@ -11,10 +11,10 @@
     "SECITD"
   ],
   "summary": {
-    "total_flagged": 231,
+    "total_flagged": 234,
     "by_sigla": {
-      "ASINF": 101,
-      "DGTALINF": 60,
+      "ASINF": 103,
+      "DGTALINF": 61,
       "DGISIS": 31,
       "DGIASINF": 19,
       "SECITD": 18,
@@ -27,6 +27,42 @@
     "price_redeterminations_flagged": 5
   },
   "norms": [
+    {
+      "id_norma": 1018950,
+      "numero_boletin": 7504,
+      "fecha_publicacion": "30/11/2026",
+      "nombre": "Licitación Pública / Preadjudicación  N° 1510/DGTALINF/26",
+      "sumario": "Preadjudica la Licitación Pública N° 8056-1510-LPU26.",
+      "tipo": "Licitación Pública",
+      "sigla_unidad": "DGTALINF",
+      "topics": [],
+      "price_redetermination": null,
+      "url_norma": "http://api-restboletinoficial.buenosaires.gob.ar/download/5427421"
+    },
+    {
+      "id_norma": 1018463,
+      "numero_boletin": 7504,
+      "fecha_publicacion": "30/11/2026",
+      "nombre": "Resolución N° 269/ASINF/26",
+      "sumario": "Modifica y asigna Suplemento de Gabinete a agentes",
+      "tipo": "Resolución",
+      "sigla_unidad": "ASINF",
+      "topics": [],
+      "price_redetermination": null,
+      "url_norma": "http://api-restboletinoficial.buenosaires.gob.ar/download/5427176"
+    },
+    {
+      "id_norma": 1018458,
+      "numero_boletin": 7504,
+      "fecha_publicacion": "30/11/2026",
+      "nombre": "Resolución N° 268/ASINF/26",
+      "sumario": "Asigna la ampliación de fondos en concepto de Caja Chica Especial de Espacios de Guardacoches",
+      "tipo": "Resolución",
+      "sigla_unidad": "ASINF",
+      "topics": [],
+      "price_redetermination": null,
+      "url_norma": "http://api-restboletinoficial.buenosaires.gob.ar/download/5427175"
+    },
     {
       "id_norma": 1018125,
       "numero_boletin": 7503,
