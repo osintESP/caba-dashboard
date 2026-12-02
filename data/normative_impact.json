@@ -11,10 +11,10 @@
     "SECITD"
   ],
   "summary": {
-    "total_flagged": 234,
+    "total_flagged": 237,
     "by_sigla": {
-      "ASINF": 103,
-      "DGTALINF": 61,
+      "ASINF": 104,
+      "DGTALINF": 63,
       "DGISIS": 31,
       "DGIASINF": 19,
       "SECITD": 18,
@@ -28,6 +28,18 @@
   },
   "norms": [
     {
+      "id_norma": 1019260,
+      "numero_boletin": 7505,
+      "fecha_publicacion": "01/12/2026",
+      "nombre": "Licitación Pública / Preadjudicación  N° 1668/DGTALINF/26",
+      "sumario": "Preadjudica la Licitación Pública N° 8056-1668-LPU26 para la Ampliación de capacidades de almacenamiento Hitachi para ser instalado en los Centros de Datos de la Agencia de Sistemas de Información.",
+      "tipo": "Licitación Pública",
+      "sigla_unidad": "DGTALINF",
+      "topics": [],
+      "price_redetermination": null,
+      "url_norma": "http://api-restboletinoficial.buenosaires.gob.ar/download/5429355"
+    },
+    {
       "id_norma": 1018950,
       "numero_boletin": 7504,
       "fecha_publicacion": "30/11/2026",
@@ -38,6 +50,30 @@
       "topics": [],
       "price_redetermination": null,
       "url_norma": "http://api-restboletinoficial.buenosaires.gob.ar/download/5427421"
+    },
+    {
+      "id_norma": 1018739,
+      "numero_boletin": 7505,
+      "fecha_publicacion": "01/12/2026",
+      "nombre": "Resolución N° 270/ASINF/26",
+      "sumario": "Aprueba cláusula modificatoria en contratos de personal",
+      "tipo": "Resolución",
+      "sigla_unidad": "ASINF",
+      "topics": [],
+      "price_redetermination": null,
+      "url_norma": "http://api-restboletinoficial.buenosaires.gob.ar/download/5429125"
+    },
+    {
+      "id_norma": 1018537,
+      "numero_boletin": 7505,
+      "fecha_publicacion": "01/12/2026",
+      "nombre": "Disposición N° 140/DGTALINF/26",
+      "sumario": "Aprueba modificación presupuestaria",
+      "tipo": "Disposición",
+      "sigla_unidad": "DGTALINF",
+      "topics": [],
+      "price_redetermination": null,
+      "url_norma": "http://api-restboletinoficial.buenosaires.gob.ar/download/5429231"
     },
     {
       "id_norma": 1018463,
