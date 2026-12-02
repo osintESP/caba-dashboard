@@ -11,22 +11,82 @@
     "SECITD"
   ],
   "summary": {
-    "total_flagged": 237,
+    "total_flagged": 247,
     "by_sigla": {
-      "ASINF": 104,
+      "ASINF": 109,
       "DGTALINF": 63,
-      "DGISIS": 31,
-      "DGIASINF": 19,
+      "DGISIS": 33,
+      "DGIASINF": 22,
       "SECITD": 18,
       "DGGEDOC": 2
     },
     "by_topic": {
-      "redeterminacion_precios": 15,
+      "redeterminacion_precios": 17,
       "plataforma_o_sistema": 15
     },
-    "price_redeterminations_flagged": 5
+    "price_redeterminations_flagged": 7
   },
   "norms": [
+    {
+      "id_norma": 1019504,
+      "numero_boletin": 7506,
+      "fecha_publicacion": "02/12/2026",
+      "nombre": "Licitación Pública / Adjudicación  N° 1593/DGISIS/26",
+      "sumario": "Adjudica la Licitación Pública N° 8056-1593-LPU26 para el Soporte técnico especializado y mantenimiento de Microsoft Dynamics.",
+      "tipo": "Licitación Pública",
+      "sigla_unidad": "DGISIS",
+      "topics": [],
+      "price_redetermination": null,
+      "url_norma": "http://api-restboletinoficial.buenosaires.gob.ar/download/5431371"
+    },
+    {
+      "id_norma": 1019292,
+      "numero_boletin": 7506,
+      "fecha_publicacion": "02/12/2026",
+      "nombre": "Disposición N° 66/DGIASINF/26",
+      "sumario": "Aprueba la Cuarta Actualización de Precios de la Orden de Compra N° 8056-0099-OCA26",
+      "tipo": "Disposición",
+      "sigla_unidad": "DGIASINF",
+      "topics": [
+        "redeterminacion_precios"
+      ],
+      "price_redetermination": {
+        "orden_de_compra": "8056-0099-OCA26",
+        "ordinal": 4,
+        "ordinal_word": "Cuarta"
+      },
+      "url_norma": "http://api-restboletinoficial.buenosaires.gob.ar/download/5431269"
+    },
+    {
+      "id_norma": 1019289,
+      "numero_boletin": 7506,
+      "fecha_publicacion": "02/12/2026",
+      "nombre": "Disposición N° 65/DGIASINF/26",
+      "sumario": "Incrementa la Orden de Compra N° 8056-0098-OCA26",
+      "tipo": "Disposición",
+      "sigla_unidad": "DGIASINF",
+      "topics": [],
+      "price_redetermination": null,
+      "url_norma": "http://api-restboletinoficial.buenosaires.gob.ar/download/5431268"
+    },
+    {
+      "id_norma": 1019287,
+      "numero_boletin": 7506,
+      "fecha_publicacion": "02/12/2026",
+      "nombre": "Disposición N° 64/DGIASINF/26",
+      "sumario": "Aprueba la Cuarta Actualización de precios de la Orden de Compra N° 8056-0098-OCA26",
+      "tipo": "Disposición",
+      "sigla_unidad": "DGIASINF",
+      "topics": [
+        "redeterminacion_precios"
+      ],
+      "price_redetermination": {
+        "orden_de_compra": "8056-0098-OCA26",
+        "ordinal": 4,
+        "ordinal_word": "Cuarta"
+      },
+      "url_norma": "http://api-restboletinoficial.buenosaires.gob.ar/download/5431267"
+    },
     {
       "id_norma": 1019260,
       "numero_boletin": 7505,
@@ -40,6 +100,30 @@
       "url_norma": "http://api-restboletinoficial.buenosaires.gob.ar/download/5429355"
     },
     {
+      "id_norma": 1019249,
+      "numero_boletin": 7506,
+      "fecha_publicacion": "02/12/2026",
+      "nombre": "Disposición N° 46/DGISIS/26",
+      "sumario": "Aprueba y adjudica la Licitación Pública N° 8056-1593-LPU26",
+      "tipo": "Disposición",
+      "sigla_unidad": "DGISIS",
+      "topics": [],
+      "price_redetermination": null,
+      "url_norma": "http://api-restboletinoficial.buenosaires.gob.ar/download/5431266"
+    },
+    {
+      "id_norma": 1019136,
+      "numero_boletin": 7506,
+      "fecha_publicacion": "02/12/2026",
+      "nombre": "Resolución N° 275/ASINF/26",
+      "sumario": "Designa en la Planta Transitoria de Perfiles de Sistemas a Bárbara Sofia Traboulsi",
+      "tipo": "Resolución",
+      "sigla_unidad": "ASINF",
+      "topics": [],
+      "price_redetermination": null,
+      "url_norma": "http://api-restboletinoficial.buenosaires.gob.ar/download/5431185"
+    },
+    {
       "id_norma": 1018950,
       "numero_boletin": 7504,
       "fecha_publicacion": "30/11/2026",
@@ -50,6 +134,54 @@
       "topics": [],
       "price_redetermination": null,
       "url_norma": "http://api-restboletinoficial.buenosaires.gob.ar/download/5427421"
+    },
+    {
+      "id_norma": 1018866,
+      "numero_boletin": 7506,
+      "fecha_publicacion": "02/12/2026",
+      "nombre": "Resolución N° 274/ASINF/26",
+      "sumario": "Designa la Planta Transitoria de Perfiles de Sistemas a Joaquín Roberto Martínez Tullio",
+      "tipo": "Resolución",
+      "sigla_unidad": "ASINF",
+      "topics": [],
+      "price_redetermination": null,
+      "url_norma": "http://api-restboletinoficial.buenosaires.gob.ar/download/5431184"
+    },
+    {
+      "id_norma": 1018864,
+      "numero_boletin": 7506,
+      "fecha_publicacion": "02/12/2026",
+      "nombre": "Resolución N° 273/ASINF/26",
+      "sumario": "Designa la Planta Transitoria de Perfiles de Sistemas a Melina Danila Roldán",
+      "tipo": "Resolución",
+      "sigla_unidad": "ASINF",
+      "topics": [],
+      "price_redetermination": null,
+      "url_norma": "http://api-restboletinoficial.buenosaires.gob.ar/download/5431183"
+    },
+    {
+      "id_norma": 1018861,
+      "numero_boletin": 7506,
+      "fecha_publicacion": "02/12/2026",
+      "nombre": "Resolución N° 272/ASINF/26",
+      "sumario": "Designa la Planta Transitoria de Perfiles de Sistemas a Gastón Damián Belio",
+      "tipo": "Resolución",
+      "sigla_unidad": "ASINF",
+      "topics": [],
+      "price_redetermination": null,
+      "url_norma": "http://api-restboletinoficial.buenosaires.gob.ar/download/5431182"
+    },
+    {
+      "id_norma": 1018859,
+      "numero_boletin": 7506,
+      "fecha_publicacion": "02/12/2026",
+      "nombre": "Resolución N° 271/ASINF/26",
+      "sumario": "Designa la Planta Transitoria de Perfiles de Sistemas a Maité Vivian Darreche",
+      "tipo": "Resolución",
+      "sigla_unidad": "ASINF",
+      "topics": [],
+      "price_redetermination": null,
+      "url_norma": "http://api-restboletinoficial.buenosaires.gob.ar/download/5431178"
     },
     {
       "id_norma": 1018739,
@@ -2995,6 +3127,28 @@
         "orden_de_compra": "8056-0211-OCA22",
         "ordinal": 5,
         "ordinal_word": "Quinta"
+      },
+      {
+        "id_norma": 1019292,
+        "numero_boletin": 7506,
+        "fecha_publicacion": "02/12/2026",
+        "nombre": "Disposición N° 66/DGIASINF/26",
+        "sigla_unidad": "DGIASINF",
+        "url_norma": "http://api-restboletinoficial.buenosaires.gob.ar/download/5431269",
+        "orden_de_compra": "8056-0099-OCA26",
+        "ordinal": 4,
+        "ordinal_word": "Cuarta"
+      },
+      {
+        "id_norma": 1019287,
+        "numero_boletin": 7506,
+        "fecha_publicacion": "02/12/2026",
+        "nombre": "Disposición N° 64/DGIASINF/26",
+        "sigla_unidad": "DGIASINF",
+        "url_norma": "http://api-restboletinoficial.buenosaires.gob.ar/download/5431267",
+        "orden_de_compra": "8056-0098-OCA26",
+        "ordinal": 4,
+        "ordinal_word": "Cuarta"
       },
       {
         "id_norma": 997309,
