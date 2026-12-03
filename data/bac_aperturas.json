@@ -1,33 +1,21 @@
 {
   "schema_version": 2,
-  "collected_at": "2026-12-02T09:11:48+00:00",
+  "collected_at": "2026-12-03T13:35:01+00:00",
   "source": "https://www.buenosairescompras.gob.ar/BuscarAvanzado.aspx",
   "rubro_filtro": "Informática",
   "note": "Procesos de tecnología abiertos en Buenos Aires Compras, scrapeados en vivo de la Búsqueda avanzada del sitio transaccional: estado Publicado (admiten ofertas) y En Apertura (abrieron, pendientes de evaluación; sólo rubro Informática). Un proceso cuenta como tecnología si BAC lo clasifica en el rubro Informática o si su nombre coincide con las reglas de classify_technology (ver tech_source).",
   "status": "ok",
   "totales_reportados_por_bac": {
-    "Publicado": 96,
+    "Publicado": 83,
     "Publicado|Informática": 3,
-    "En Apertura|Informática": 24
+    "En Apertura|Informática": 25
   },
   "obtenidos": {
-    "Publicado": 96,
+    "Publicado": 83,
     "Publicado|Informática": 3,
-    "En Apertura|Informática": 24
+    "En Apertura|Informática": 25
   },
   "licitaciones_abiertas": [
-    {
-      "estado_buscado": "Publicado",
-      "numero_proceso": "8056-1735-LPU26",
-      "nombre_proceso": "Renovación de la Suscripción y Soporte Técnico de un Servicio de Monitorización y Remediación",
-      "tipo_proceso": "Licitación Pública",
-      "estado": "Publicado",
-      "unidad_ejecutora_codigo": "8056",
-      "organismo": "AGENCIA SISTEMAS DE INFORMACION",
-      "fecha_apertura": "2026-12-02T11:00:00-03:00",
-      "is_technology": true,
-      "tech_source": "rubro"
-    },
     {
       "estado_buscado": "Publicado",
       "numero_proceso": "8056-1577-LPU26",
@@ -42,13 +30,25 @@
     },
     {
       "estado_buscado": "Publicado",
+      "numero_proceso": "8618-1695-LPU26",
+      "nombre_proceso": "Renovación licencias y servicios sobre Infraestructura de Redhat Open Shift CPDs AGIP",
+      "tipo_proceso": "Licitación Pública",
+      "estado": "Publicado",
+      "unidad_ejecutora_codigo": "8618",
+      "organismo": "ADMINIST. GUBERNAMENTAL DE INGRESOS PUBLICOS",
+      "fecha_apertura": "2026-12-11T12:00:00-03:00",
+      "is_technology": true,
+      "tech_source": "rubro"
+    },
+    {
+      "estado_buscado": "Publicado",
       "numero_proceso": "2051-1793-LPU26",
       "nombre_proceso": "SERVICIO PÚBLICO DE HIGIENE URBANA",
       "tipo_proceso": "Licitación Pública",
       "estado": "Publicado",
       "unidad_ejecutora_codigo": "2051",
       "organismo": "JEFATURA DE GABINETE DE MINISTROS",
-      "fecha_apertura": "2026-12-18T13:00:00-03:00",
+      "fecha_apertura": "2027-01-11T15:00:00-03:00",
       "is_technology": true,
       "tech_source": "rubro"
     },
@@ -337,6 +337,18 @@
       "unidad_ejecutora_codigo": "9611",
       "organismo": "VICEJEFATURA DE GOBIERNO",
       "fecha_apertura": "2026-11-30T12:00:00-03:00",
+      "is_technology": true,
+      "tech_source": "rubro"
+    },
+    {
+      "estado_buscado": "En Apertura",
+      "numero_proceso": "8056-1735-LPU26",
+      "nombre_proceso": "Renovación de la Suscripción y Soporte Técnico de un Servicio de Monitorización y Remediación",
+      "tipo_proceso": "Licitación Pública",
+      "estado": "En Apertura",
+      "unidad_ejecutora_codigo": "8056",
+      "organismo": "AGENCIA SISTEMAS DE INFORMACION",
+      "fecha_apertura": "2026-12-02T11:00:00-03:00",
       "is_technology": true,
       "tech_source": "rubro"
     }
