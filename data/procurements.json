@@ -109532,7 +109532,7 @@
     "proceso_id": "1793/SECH/26",
     "bac_tender_id": "2051-1793-LPU26",
     "first_seen_at": "2026-11-20T19:01:55+00:00",
-    "last_seen_at": "2026-12-02T13:17:32+00:00",
+    "last_seen_at": "2026-12-03T13:13:48+00:00",
     "estado": "detectada"
   },
   {
@@ -114380,7 +114380,7 @@
     "proceso_id": "578/DGACSA/26",
     "bac_tender_id": "401-2050-LPU25",
     "first_seen_at": "2026-12-02T13:17:32+00:00",
-    "last_seen_at": "2026-12-02T13:17:32+00:00",
+    "last_seen_at": "2026-12-03T13:13:48+00:00",
     "estado": "detectada"
   },
   {
@@ -114412,7 +114412,7 @@
     "proceso_id": "579/DGACSA/26",
     "bac_tender_id": "401-1138-CDI25",
     "first_seen_at": "2026-12-02T13:17:32+00:00",
-    "last_seen_at": "2026-12-02T13:17:32+00:00",
+    "last_seen_at": "2026-12-03T13:13:48+00:00",
     "estado": "detectada"
   },
   {
@@ -114476,7 +114476,7 @@
     "proceso_id": "580/DGACSA/26",
     "bac_tender_id": "401-0349-LPU26",
     "first_seen_at": "2026-12-02T13:17:32+00:00",
-    "last_seen_at": "2026-12-02T13:17:32+00:00",
+    "last_seen_at": "2026-12-03T13:13:48+00:00",
     "estado": "detectada"
   },
   {
@@ -114508,7 +114508,7 @@
     "proceso_id": "581/DGACSA/26",
     "bac_tender_id": "401-0349-LPU26",
     "first_seen_at": "2026-12-02T13:17:32+00:00",
-    "last_seen_at": "2026-12-02T13:17:32+00:00",
+    "last_seen_at": "2026-12-03T13:13:48+00:00",
     "estado": "detectada"
   },
   {
@@ -115116,7 +115116,7 @@
     "proceso_id": "583/DGACSA/26",
     "bac_tender_id": "401-2050-LPU25",
     "first_seen_at": "2026-12-02T13:17:32+00:00",
-    "last_seen_at": "2026-12-02T13:17:32+00:00",
+    "last_seen_at": "2026-12-03T13:13:48+00:00",
     "estado": "detectada"
   },
   {
@@ -115132,7 +115132,7 @@
     "proceso_id": "584/DGACSA/26",
     "bac_tender_id": "401-0353-LPU26",
     "first_seen_at": "2026-12-02T13:17:32+00:00",
-    "last_seen_at": "2026-12-02T13:17:32+00:00",
+    "last_seen_at": "2026-12-03T13:13:48+00:00",
     "estado": "detectada"
   },
   {
@@ -115516,7 +115516,7 @@
     "proceso_id": "30/DGCYC/26",
     "bac_tender_id": null,
     "first_seen_at": "2026-11-27T19:52:30+00:00",
-    "last_seen_at": "2026-12-02T13:17:32+00:00",
+    "last_seen_at": "2026-12-03T13:13:48+00:00",
     "estado": "detectada"
   },
   {
@@ -115996,7 +115996,7 @@
     "proceso_id": "1690/HGAPP/26",
     "bac_tender_id": null,
     "first_seen_at": "2026-11-30T23:59:17+00:00",
-    "last_seen_at": "2026-12-02T13:17:32+00:00",
+    "last_seen_at": "2026-12-03T13:13:48+00:00",
     "estado": "detectada"
   },
   {
@@ -116028,7 +116028,7 @@
     "proceso_id": "1717/HGAPP/26",
     "bac_tender_id": null,
     "first_seen_at": "2026-11-30T23:59:17+00:00",
-    "last_seen_at": "2026-12-02T13:17:32+00:00",
+    "last_seen_at": "2026-12-03T13:13:48+00:00",
     "estado": "detectada"
   },
   {
@@ -116124,7 +116124,7 @@
     "proceso_id": "1255/SSATO/26",
     "bac_tender_id": null,
     "first_seen_at": "2026-11-30T23:59:17+00:00",
-    "last_seen_at": "2026-12-02T13:17:32+00:00",
+    "last_seen_at": "2026-12-03T13:13:48+00:00",
     "estado": "detectada"
   },
   {
@@ -116492,7 +116492,7 @@
     "proceso_id": "1779/HGAPP/26",
     "bac_tender_id": null,
     "first_seen_at": "2026-12-02T08:39:55+00:00",
-    "last_seen_at": "2026-12-02T13:17:32+00:00",
+    "last_seen_at": "2026-12-03T13:13:48+00:00",
     "estado": "detectada"
   },
   {
@@ -116652,7 +116652,7 @@
     "proceso_id": "53/DGCYC/26",
     "bac_tender_id": "2-0053-LPU26",
     "first_seen_at": "2026-12-02T08:39:55+00:00",
-    "last_seen_at": "2026-12-02T13:17:32+00:00",
+    "last_seen_at": "2026-12-03T13:13:48+00:00",
     "estado": "detectada"
   },
   {
@@ -116844,7 +116844,7 @@
     "proceso_id": "5290/MHFGC/26",
     "bac_tender_id": "623-1910-LPU24",
     "first_seen_at": "2026-12-02T13:17:32+00:00",
-    "last_seen_at": "2026-12-02T13:17:32+00:00",
+    "last_seen_at": "2026-12-03T13:13:48+00:00",
     "estado": "detectada"
   },
   {
@@ -117196,7 +117196,7 @@
     "proceso_id": "390/SSGA/26",
     "bac_tender_id": "3202-0822-LPU26",
     "first_seen_at": "2026-12-02T13:17:32+00:00",
-    "last_seen_at": "2026-12-02T13:17:32+00:00",
+    "last_seen_at": "2026-12-03T13:13:48+00:00",
     "estado": "detectada"
   },
   {
@@ -117212,7 +117212,7 @@
     "proceso_id": "591/DGACSA/26",
     "bac_tender_id": "401-1316-CDI26",
     "first_seen_at": "2026-12-02T13:17:32+00:00",
-    "last_seen_at": "2026-12-02T13:17:32+00:00",
+    "last_seen_at": "2026-12-03T13:13:48+00:00",
     "estado": "detectada"
   },
   {
@@ -117228,7 +117228,7 @@
     "proceso_id": "24/DGPARE/26",
     "bac_tender_id": "558-0024-LPU26",
     "first_seen_at": "2026-12-02T08:39:55+00:00",
-    "last_seen_at": "2026-12-02T13:17:32+00:00",
+    "last_seen_at": "2026-12-03T13:13:48+00:00",
     "estado": "detectada"
   },
   {
@@ -117260,7 +117260,7 @@
     "proceso_id": "1762/SECD/26",
     "bac_tender_id": "2051-1762-LPU26",
     "first_seen_at": "2026-11-30T23:59:17+00:00",
-    "last_seen_at": "2026-12-02T13:17:32+00:00",
+    "last_seen_at": "2026-12-03T13:13:48+00:00",
     "estado": "detectada"
   },
   {
@@ -117276,7 +117276,7 @@
     "proceso_id": "210/HGACG/26",
     "bac_tender_id": "455-1328-CDI26",
     "first_seen_at": "2026-12-02T13:17:32+00:00",
-    "last_seen_at": "2026-12-02T13:17:32+00:00",
+    "last_seen_at": "2026-12-03T13:13:48+00:00",
     "estado": "detectada"
   },
   {
@@ -117324,7 +117324,7 @@
     "proceso_id": "174/IRPS/26",
     "bac_tender_id": "446-1715-LPU26",
     "first_seen_at": "2026-12-02T13:17:32+00:00",
-    "last_seen_at": "2026-12-02T13:17:32+00:00",
+    "last_seen_at": "2026-12-03T13:13:48+00:00",
     "estado": "detectada"
   },
   {
@@ -117356,7 +117356,7 @@
     "proceso_id": "175/IRPS/26",
     "bac_tender_id": "446-1744-LPU26",
     "first_seen_at": "2026-12-02T13:17:32+00:00",
-    "last_seen_at": "2026-12-02T13:17:32+00:00",
+    "last_seen_at": "2026-12-03T13:13:48+00:00",
     "estado": "detectada"
   },
   {
@@ -117372,7 +117372,7 @@
     "proceso_id": "176/IRPS/26",
     "bac_tender_id": "446-1701-LPU26",
     "first_seen_at": "2026-12-02T13:17:32+00:00",
-    "last_seen_at": "2026-12-02T13:17:32+00:00",
+    "last_seen_at": "2026-12-03T13:13:48+00:00",
     "estado": "detectada"
   },
   {
@@ -117420,7 +117420,7 @@
     "proceso_id": "273/HGAT/26",
     "bac_tender_id": "438-3898-CME26",
     "first_seen_at": "2026-12-02T13:17:32+00:00",
-    "last_seen_at": "2026-12-02T13:17:32+00:00",
+    "last_seen_at": "2026-12-03T13:13:48+00:00",
     "estado": "detectada"
   },
   {
@@ -117436,7 +117436,7 @@
     "proceso_id": "246/HIFJM/26",
     "bac_tender_id": "423-3404-CME26",
     "first_seen_at": "2026-12-02T13:17:32+00:00",
-    "last_seen_at": "2026-12-02T13:17:32+00:00",
+    "last_seen_at": "2026-12-03T13:13:48+00:00",
     "estado": "detectada"
   },
   {
@@ -117452,7 +117452,7 @@
     "proceso_id": "1791/IZLP/26",
     "bac_tender_id": "445-1791-LPU26",
     "first_seen_at": "2026-12-02T08:39:55+00:00",
-    "last_seen_at": "2026-12-02T13:17:32+00:00",
+    "last_seen_at": "2026-12-03T13:13:48+00:00",
     "estado": "detectada"
   },
   {
@@ -117468,7 +117468,7 @@
     "proceso_id": "3404/HIFJM/26",
     "bac_tender_id": "423-3404-CME26",
     "first_seen_at": "2026-12-02T13:17:32+00:00",
-    "last_seen_at": "2026-12-02T13:17:32+00:00",
+    "last_seen_at": "2026-12-03T13:13:48+00:00",
     "estado": "detectada"
   },
   {
@@ -117500,7 +117500,7 @@
     "proceso_id": "231/DGAHGATA/26",
     "bac_tender_id": "410-3940-CME26",
     "first_seen_at": "2026-12-02T13:17:32+00:00",
-    "last_seen_at": "2026-12-02T13:17:32+00:00",
+    "last_seen_at": "2026-12-03T13:13:48+00:00",
     "estado": "detectada"
   },
   {
@@ -117516,7 +117516,7 @@
     "proceso_id": "292/HGAT/26",
     "bac_tender_id": "438-3988-CME26",
     "first_seen_at": "2026-12-02T13:17:32+00:00",
-    "last_seen_at": "2026-12-02T13:17:32+00:00",
+    "last_seen_at": "2026-12-03T13:13:48+00:00",
     "estado": "detectada"
   },
   {
@@ -117548,7 +117548,7 @@
     "proceso_id": "1354/HGACD/26",
     "bac_tender_id": "416-1354-CDI26",
     "first_seen_at": "2026-12-02T08:39:55+00:00",
-    "last_seen_at": "2026-12-02T13:17:32+00:00",
+    "last_seen_at": "2026-12-03T13:13:48+00:00",
     "estado": "detectada"
   },
   {
@@ -117564,7 +117564,7 @@
     "proceso_id": "211/HGACG/26",
     "bac_tender_id": "455-4019-CME26",
     "first_seen_at": "2026-12-02T13:17:32+00:00",
-    "last_seen_at": "2026-12-02T13:17:32+00:00",
+    "last_seen_at": "2026-12-03T13:13:48+00:00",
     "estado": "detectada"
   },
   {
@@ -117596,7 +117596,7 @@
     "proceso_id": "587/DGACSA/26",
     "bac_tender_id": "401-0065-LPU25",
     "first_seen_at": "2026-12-02T13:17:32+00:00",
-    "last_seen_at": "2026-12-02T13:17:32+00:00",
+    "last_seen_at": "2026-12-03T13:13:48+00:00",
     "estado": "detectada"
   },
   {
@@ -117612,7 +117612,7 @@
     "proceso_id": "230/DGAHGATA/26",
     "bac_tender_id": "410-3575-CME26",
     "first_seen_at": "2026-12-02T13:17:32+00:00",
-    "last_seen_at": "2026-12-02T13:17:32+00:00",
+    "last_seen_at": "2026-12-03T13:13:48+00:00",
     "estado": "detectada"
   },
   {
@@ -117628,7 +117628,7 @@
     "proceso_id": "254/HIFJM/26",
     "bac_tender_id": "423-3754-CME26",
     "first_seen_at": "2026-12-02T13:17:32+00:00",
-    "last_seen_at": "2026-12-02T13:17:32+00:00",
+    "last_seen_at": "2026-12-03T13:13:48+00:00",
     "estado": "detectada"
   },
   {
@@ -117644,7 +117644,7 @@
     "proceso_id": "212/HGACG/26",
     "bac_tender_id": "455-4001-CME26",
     "first_seen_at": "2026-12-02T13:17:32+00:00",
-    "last_seen_at": "2026-12-02T13:17:32+00:00",
+    "last_seen_at": "2026-12-03T13:13:48+00:00",
     "estado": "detectada"
   },
   {
@@ -117660,7 +117660,7 @@
     "proceso_id": "3754/HIFJM/26",
     "bac_tender_id": "423-3754-CME26",
     "first_seen_at": "2026-12-02T13:17:32+00:00",
-    "last_seen_at": "2026-12-02T13:17:32+00:00",
+    "last_seen_at": "2026-12-03T13:13:48+00:00",
     "estado": "detectada"
   },
   {
@@ -117692,7 +117692,7 @@
     "proceso_id": "47/TSJCABA/26",
     "bac_tender_id": null,
     "first_seen_at": "2026-12-02T13:17:32+00:00",
-    "last_seen_at": "2026-12-02T13:17:32+00:00",
+    "last_seen_at": "2026-12-03T13:13:48+00:00",
     "estado": "detectada"
   },
   {
@@ -117708,7 +117708,7 @@
     "proceso_id": "69/HIJCTG/26",
     "bac_tender_id": "437-1823-LPU26",
     "first_seen_at": "2026-12-02T13:17:32+00:00",
-    "last_seen_at": "2026-12-02T13:17:32+00:00",
+    "last_seen_at": "2026-12-03T13:13:48+00:00",
     "estado": "detectada"
   },
   {
@@ -117724,7 +117724,7 @@
     "proceso_id": "127/HBU/26",
     "bac_tender_id": "439-1315-CDI26",
     "first_seen_at": "2026-12-02T13:17:32+00:00",
-    "last_seen_at": "2026-12-02T13:17:32+00:00",
+    "last_seen_at": "2026-12-03T13:13:48+00:00",
     "estado": "detectada"
   },
   {
@@ -117740,7 +117740,7 @@
     "proceso_id": "71/HIJCTG/26",
     "bac_tender_id": "437-1823-LPU26",
     "first_seen_at": "2026-12-02T13:17:32+00:00",
-    "last_seen_at": "2026-12-02T13:17:32+00:00",
+    "last_seen_at": "2026-12-03T13:13:48+00:00",
     "estado": "detectada"
   },
   {
@@ -117756,7 +117756,7 @@
     "proceso_id": "48/TSJCABA/26",
     "bac_tender_id": null,
     "first_seen_at": "2026-12-02T13:17:32+00:00",
-    "last_seen_at": "2026-12-02T13:17:32+00:00",
+    "last_seen_at": "2026-12-03T13:13:48+00:00",
     "estado": "detectada"
   },
   {
@@ -117788,7 +117788,7 @@
     "proceso_id": "903/SAGYP/26",
     "bac_tender_id": "2-0016-CDI26",
     "first_seen_at": "2026-12-02T13:17:32+00:00",
-    "last_seen_at": "2026-12-02T13:17:32+00:00",
+    "last_seen_at": "2026-12-03T13:13:48+00:00",
     "estado": "detectada"
   },
   {
@@ -117820,7 +117820,7 @@
     "proceso_id": "589/DGACSA/26",
     "bac_tender_id": "401-1489-LPU25",
     "first_seen_at": "2026-12-02T13:17:32+00:00",
-    "last_seen_at": "2026-12-02T13:17:32+00:00",
+    "last_seen_at": "2026-12-03T13:13:48+00:00",
     "estado": "detectada"
   },
   {
@@ -117884,7 +117884,7 @@
     "proceso_id": "46/DGISIS/26",
     "bac_tender_id": "8056-1593-LPU26",
     "first_seen_at": "2026-12-02T13:17:32+00:00",
-    "last_seen_at": "2026-12-02T13:17:32+00:00",
+    "last_seen_at": "2026-12-03T13:13:48+00:00",
     "estado": "detectada"
   },
   {
@@ -117916,7 +117916,7 @@
     "proceso_id": "654/DGAHGNRG/26",
     "bac_tender_id": "420-1350-CDI26",
     "first_seen_at": "2026-12-02T13:17:32+00:00",
-    "last_seen_at": "2026-12-02T13:17:32+00:00",
+    "last_seen_at": "2026-12-03T13:13:48+00:00",
     "estado": "detectada"
   },
   {
@@ -117948,7 +117948,7 @@
     "proceso_id": "243/HRRMF/26",
     "bac_tender_id": "419-4018-CME26",
     "first_seen_at": "2026-12-02T13:17:32+00:00",
-    "last_seen_at": "2026-12-02T13:17:32+00:00",
+    "last_seen_at": "2026-12-03T13:13:48+00:00",
     "estado": "detectada"
   },
   {
@@ -117964,7 +117964,7 @@
     "proceso_id": "474/DGPARE/26",
     "bac_tender_id": "7192-4164-CME26",
     "first_seen_at": "2026-12-02T13:17:32+00:00",
-    "last_seen_at": "2026-12-02T13:17:32+00:00",
+    "last_seen_at": "2026-12-03T13:13:48+00:00",
     "estado": "detectada"
   },
   {
@@ -118060,7 +118060,7 @@
     "proceso_id": "268/DGAHGAP/26",
     "bac_tender_id": "425-1656-LPU26",
     "first_seen_at": "2026-12-02T13:17:32+00:00",
-    "last_seen_at": "2026-12-02T13:17:32+00:00",
+    "last_seen_at": "2026-12-03T13:13:48+00:00",
     "estado": "detectada"
   },
   {
@@ -118172,7 +118172,7 @@
     "proceso_id": "251/HGATA/26",
     "bac_tender_id": "410-4060-CME26",
     "first_seen_at": "2026-12-02T13:17:32+00:00",
-    "last_seen_at": "2026-12-02T13:17:32+00:00",
+    "last_seen_at": "2026-12-03T13:13:48+00:00",
     "estado": "detectada"
   },
   {
@@ -118220,7 +118220,7 @@
     "proceso_id": "250/HGATA/26",
     "bac_tender_id": "410-4036-CME26",
     "first_seen_at": "2026-12-02T13:17:32+00:00",
-    "last_seen_at": "2026-12-02T13:17:32+00:00",
+    "last_seen_at": "2026-12-03T13:13:48+00:00",
     "estado": "detectada"
   },
   {
@@ -118268,7 +118268,7 @@
     "proceso_id": "1788/MEDGC/26",
     "bac_tender_id": null,
     "first_seen_at": "2026-12-02T13:17:32+00:00",
-    "last_seen_at": "2026-12-02T13:17:32+00:00",
+    "last_seen_at": "2026-12-03T13:13:48+00:00",
     "estado": "detectada"
   },
   {
@@ -118284,7 +118284,7 @@
     "proceso_id": "18/DGEVE/26",
     "bac_tender_id": null,
     "first_seen_at": "2026-12-02T13:17:32+00:00",
-    "last_seen_at": "2026-12-02T13:17:32+00:00",
+    "last_seen_at": "2026-12-03T13:13:48+00:00",
     "estado": "detectada"
   },
   {
@@ -118300,7 +118300,7 @@
     "proceso_id": "12/UOA/26",
     "bac_tender_id": null,
     "first_seen_at": "2026-12-02T13:17:32+00:00",
-    "last_seen_at": "2026-12-02T13:17:32+00:00",
+    "last_seen_at": "2026-12-03T13:13:48+00:00",
     "estado": "detectada"
   },
   {
@@ -118348,7 +118348,7 @@
     "proceso_id": "13251167/DGCEME/24",
     "bac_tender_id": null,
     "first_seen_at": "2026-12-02T13:17:32+00:00",
-    "last_seen_at": "2026-12-02T13:17:32+00:00",
+    "last_seen_at": "2026-12-03T13:13:48+00:00",
     "estado": "detectada"
   },
   {
@@ -118364,7 +118364,7 @@
     "proceso_id": "3935/HGAT/26",
     "bac_tender_id": "438-3935-CME26",
     "first_seen_at": "2026-12-02T13:17:32+00:00",
-    "last_seen_at": "2026-12-02T13:17:32+00:00",
+    "last_seen_at": "2026-12-03T13:13:48+00:00",
     "estado": "detectada"
   },
   {
@@ -118380,7 +118380,7 @@
     "proceso_id": "39/SGA/26",
     "bac_tender_id": null,
     "first_seen_at": "2026-12-02T13:17:32+00:00",
-    "last_seen_at": "2026-12-02T13:17:32+00:00",
+    "last_seen_at": "2026-12-03T13:13:48+00:00",
     "estado": "detectada"
   },
   {
@@ -118396,7 +118396,7 @@
     "proceso_id": "1816/HBU/26",
     "bac_tender_id": "439-1816-LPU26",
     "first_seen_at": "2026-12-02T13:17:32+00:00",
-    "last_seen_at": "2026-12-02T13:17:32+00:00",
+    "last_seen_at": "2026-12-03T13:13:48+00:00",
     "estado": "detectada"
   },
   {
@@ -118412,7 +118412,7 @@
     "proceso_id": "1740/HGNRG/26",
     "bac_tender_id": "420-1740-LPU26",
     "first_seen_at": "2026-12-02T13:17:32+00:00",
-    "last_seen_at": "2026-12-02T13:17:32+00:00",
+    "last_seen_at": "2026-12-03T13:13:48+00:00",
     "estado": "detectada"
   },
   {
@@ -118428,7 +118428,7 @@
     "proceso_id": "40/SGA/26",
     "bac_tender_id": null,
     "first_seen_at": "2026-12-02T13:17:32+00:00",
-    "last_seen_at": "2026-12-02T13:17:32+00:00",
+    "last_seen_at": "2026-12-03T13:13:48+00:00",
     "estado": "detectada"
   },
   {
@@ -118444,7 +118444,7 @@
     "proceso_id": "1565/HO/26",
     "bac_tender_id": "424-1565-LPU26",
     "first_seen_at": "2026-12-02T13:17:32+00:00",
-    "last_seen_at": "2026-12-02T13:17:32+00:00",
+    "last_seen_at": "2026-12-03T13:13:48+00:00",
     "estado": "detectada"
   },
   {
@@ -118460,7 +118460,7 @@
     "proceso_id": "70/DGACSA/26",
     "bac_tender_id": "401-0070-LPU26",
     "first_seen_at": "2026-12-02T13:17:32+00:00",
-    "last_seen_at": "2026-12-02T13:17:32+00:00",
+    "last_seen_at": "2026-12-03T13:13:48+00:00",
     "estado": "detectada"
   },
   {
@@ -118476,7 +118476,7 @@
     "proceso_id": "32/DGACSA/26",
     "bac_tender_id": "401-0032-LPU26",
     "first_seen_at": "2026-12-02T13:17:32+00:00",
-    "last_seen_at": "2026-12-02T13:17:32+00:00",
+    "last_seen_at": "2026-12-03T13:13:48+00:00",
     "estado": "detectada"
   },
   {
@@ -118492,7 +118492,7 @@
     "proceso_id": "1670/AGIP/26",
     "bac_tender_id": "8618-1670-LPU26",
     "first_seen_at": "2026-12-02T13:17:32+00:00",
-    "last_seen_at": "2026-12-02T13:17:32+00:00",
+    "last_seen_at": "2026-12-03T13:13:48+00:00",
     "estado": "detectada"
   },
   {
@@ -118508,7 +118508,7 @@
     "proceso_id": "1763/HGAPP/26",
     "bac_tender_id": "426-1763-LPU26",
     "first_seen_at": "2026-12-02T13:17:32+00:00",
-    "last_seen_at": "2026-12-02T13:17:32+00:00",
+    "last_seen_at": "2026-12-03T13:13:48+00:00",
     "estado": "detectada"
   },
   {
@@ -118524,7 +118524,7 @@
     "proceso_id": "1553/HGATA/26",
     "bac_tender_id": "410-1553-LPU26",
     "first_seen_at": "2026-12-02T13:17:32+00:00",
-    "last_seen_at": "2026-12-02T13:17:32+00:00",
+    "last_seen_at": "2026-12-03T13:13:48+00:00",
     "estado": "detectada"
   },
   {
@@ -118540,7 +118540,7 @@
     "proceso_id": "9/DGPARE/26",
     "bac_tender_id": "558-0009-LPA26",
     "first_seen_at": "2026-12-02T13:17:32+00:00",
-    "last_seen_at": "2026-12-02T13:17:32+00:00",
+    "last_seen_at": "2026-12-03T13:13:48+00:00",
     "estado": "detectada"
   },
   {
@@ -118556,7 +118556,7 @@
     "proceso_id": "80/OAF/26",
     "bac_tender_id": null,
     "first_seen_at": "2026-12-02T13:17:32+00:00",
-    "last_seen_at": "2026-12-02T13:17:32+00:00",
+    "last_seen_at": "2026-12-03T13:13:48+00:00",
     "estado": "detectada"
   },
   {
@@ -118572,7 +118572,7 @@
     "proceso_id": "1593/DGISIS/26",
     "bac_tender_id": "8056-1593-LPU26",
     "first_seen_at": "2026-12-02T13:17:32+00:00",
-    "last_seen_at": "2026-12-02T13:17:32+00:00",
+    "last_seen_at": "2026-12-03T13:13:48+00:00",
     "estado": "detectada"
   },
   {
@@ -118588,7 +118588,7 @@
     "proceso_id": "58/SADIUS/26",
     "bac_tender_id": null,
     "first_seen_at": "2026-12-02T13:17:32+00:00",
-    "last_seen_at": "2026-12-02T13:17:32+00:00",
+    "last_seen_at": "2026-12-03T13:13:48+00:00",
     "estado": "detectada"
   },
   {
@@ -118604,7 +118604,7 @@
     "proceso_id": "81/OAF/26",
     "bac_tender_id": null,
     "first_seen_at": "2026-12-02T13:17:32+00:00",
-    "last_seen_at": "2026-12-02T13:17:32+00:00",
+    "last_seen_at": "2026-12-03T13:13:48+00:00",
     "estado": "detectada"
   },
   {
@@ -118620,7 +118620,7 @@
     "proceso_id": "6496640/IVC/20",
     "bac_tender_id": null,
     "first_seen_at": "2026-12-02T13:17:32+00:00",
-    "last_seen_at": "2026-12-02T13:17:32+00:00",
+    "last_seen_at": "2026-12-03T13:13:48+00:00",
     "estado": "detectada"
   },
   {
@@ -118636,7 +118636,7 @@
     "proceso_id": "4/IUS/26",
     "bac_tender_id": null,
     "first_seen_at": "2026-12-02T13:17:32+00:00",
-    "last_seen_at": "2026-12-02T13:17:32+00:00",
+    "last_seen_at": "2026-12-03T13:13:48+00:00",
     "estado": "detectada"
   },
   {
@@ -118652,7 +118652,7 @@
     "proceso_id": "4010/DGPMYCH/26",
     "bac_tender_id": "525-4010-CME26",
     "first_seen_at": "2026-12-02T13:17:32+00:00",
-    "last_seen_at": "2026-12-02T13:17:32+00:00",
+    "last_seen_at": "2026-12-03T13:13:48+00:00",
     "estado": "detectada"
   },
   {
@@ -118668,7 +118668,7 @@
     "proceso_id": "24/DGA/26",
     "bac_tender_id": null,
     "first_seen_at": "2026-12-02T13:17:32+00:00",
-    "last_seen_at": "2026-12-02T13:17:32+00:00",
+    "last_seen_at": "2026-12-03T13:13:48+00:00",
     "estado": "detectada"
   },
   {
@@ -118684,7 +118684,7 @@
     "proceso_id": "23/DGA/26",
     "bac_tender_id": null,
     "first_seen_at": "2026-12-02T13:17:32+00:00",
-    "last_seen_at": "2026-12-02T13:17:32+00:00",
+    "last_seen_at": "2026-12-03T13:13:48+00:00",
     "estado": "detectada"
   },
   {
@@ -118700,7 +118700,7 @@
     "proceso_id": "49/DGACSA/26",
     "bac_tender_id": "401-0049-LPU26",
     "first_seen_at": "2026-12-02T13:17:32+00:00",
-    "last_seen_at": "2026-12-02T13:17:32+00:00",
+    "last_seen_at": "2026-12-03T13:13:48+00:00",
     "estado": "detectada"
   },
   {
@@ -118716,7 +118716,7 @@
     "proceso_id": "3663/HGATA/26",
     "bac_tender_id": "410-3663-CME26",
     "first_seen_at": "2026-12-02T13:17:32+00:00",
-    "last_seen_at": "2026-12-02T13:17:32+00:00",
+    "last_seen_at": "2026-12-03T13:13:48+00:00",
     "estado": "detectada"
   },
   {
@@ -118732,7 +118732,7 @@
     "proceso_id": "912/SAGYP/26",
     "bac_tender_id": "2-0053-LPU26",
     "first_seen_at": "2026-12-02T13:17:32+00:00",
-    "last_seen_at": "2026-12-02T13:17:32+00:00",
+    "last_seen_at": "2026-12-03T13:13:48+00:00",
     "estado": "detectada"
   },
   {
@@ -118748,7 +118748,7 @@
     "proceso_id": "53/DGCYC/26",
     "bac_tender_id": "2-0053-LPU26",
     "first_seen_at": "2026-12-02T13:17:32+00:00",
-    "last_seen_at": "2026-12-02T13:17:32+00:00",
+    "last_seen_at": "2026-12-03T13:13:48+00:00",
     "estado": "detectada"
   },
   {
@@ -118764,7 +118764,7 @@
     "proceso_id": "72/DGTALSECGVC/26",
     "bac_tender_id": null,
     "first_seen_at": "2026-12-02T13:17:32+00:00",
-    "last_seen_at": "2026-12-02T13:17:32+00:00",
+    "last_seen_at": "2026-12-03T13:13:48+00:00",
     "estado": "detectada"
   },
   {
@@ -118780,7 +118780,7 @@
     "proceso_id": "1019670",
     "bac_tender_id": null,
     "first_seen_at": "2026-12-02T13:17:32+00:00",
-    "last_seen_at": "2026-12-02T13:17:32+00:00",
+    "last_seen_at": "2026-12-03T13:13:48+00:00",
     "estado": "detectada"
   }
 ]
