@@ -11,9 +11,9 @@
     "SECITD"
   ],
   "summary": {
-    "total_flagged": 249,
+    "total_flagged": 250,
     "by_sigla": {
-      "ASINF": 110,
+      "ASINF": 111,
       "DGTALINF": 64,
       "DGISIS": 33,
       "DGIASINF": 22,
@@ -27,6 +27,18 @@
     "price_redeterminations_flagged": 7
   },
   "norms": [
+    {
+      "id_norma": 1019635,
+      "numero_boletin": 7508,
+      "fecha_publicacion": "04/12/2026",
+      "nombre": "Resolución N° 278/ASINF/26",
+      "sumario": "Designa en la Planta de Perfiles de Sistemas a Iliana Vanina Etchebarne Álvarez",
+      "tipo": "Resolución",
+      "sigla_unidad": "ASINF",
+      "topics": [],
+      "price_redetermination": null,
+      "url_norma": "http://api-restboletinoficial.buenosaires.gob.ar/download/5435592"
+    },
     {
       "id_norma": 1019504,
       "numero_boletin": 7506,
