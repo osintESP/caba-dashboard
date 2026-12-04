@@ -1,19 +1,19 @@
 {
   "schema_version": 2,
-  "collected_at": "2026-12-04T08:40:40+00:00",
+  "collected_at": "2026-12-04T19:47:46+00:00",
   "source": "https://www.buenosairescompras.gob.ar/BuscarAvanzado.aspx",
   "rubro_filtro": "Informática",
   "note": "Procesos de tecnología abiertos en Buenos Aires Compras, scrapeados en vivo de la Búsqueda avanzada del sitio transaccional: estado Publicado (admiten ofertas) y En Apertura (abrieron, pendientes de evaluación; sólo rubro Informática). Un proceso cuenta como tecnología si BAC lo clasifica en el rubro Informática o si su nombre coincide con las reglas de classify_technology (ver tech_source).",
   "status": "ok",
   "totales_reportados_por_bac": {
-    "Publicado": 90,
+    "Publicado": 79,
     "Publicado|Informática": 4,
-    "En Apertura|Informática": 21
+    "En Apertura|Informática": 20
   },
   "obtenidos": {
-    "Publicado": 90,
+    "Publicado": 79,
     "Publicado|Informática": 4,
-    "En Apertura|Informática": 21
+    "En Apertura|Informática": 20
   },
   "licitaciones_abiertas": [
     {
@@ -48,7 +48,7 @@
       "estado": "Publicado",
       "unidad_ejecutora_codigo": "8618",
       "organismo": "ADMINIST. GUBERNAMENTAL DE INGRESOS PUBLICOS",
-      "fecha_apertura": "2026-12-11T12:00:00-03:00",
+      "fecha_apertura": "2026-12-15T12:00:00-03:00",
       "is_technology": true,
       "tech_source": "rubro"
     },
@@ -241,18 +241,6 @@
       "unidad_ejecutora_codigo": "7192",
       "organismo": "MINISTERIO DE EDUCACION",
       "fecha_apertura": "2026-11-13T10:00:00-03:00",
-      "is_technology": true,
-      "tech_source": "rubro"
-    },
-    {
-      "estado_buscado": "En Apertura",
-      "numero_proceso": "500-3899-CME26",
-      "nombre_proceso": "Servicio de provisión de plataforma para la gestión de contenidos digitales.-",
-      "tipo_proceso": "Contratación Menor",
-      "estado": "En Apertura",
-      "unidad_ejecutora_codigo": "500",
-      "organismo": "MINISTERIO DE CULTURA",
-      "fecha_apertura": "2026-11-18T10:00:00-03:00",
       "is_technology": true,
       "tech_source": "rubro"
     },
