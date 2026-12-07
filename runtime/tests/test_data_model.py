@@ -115,6 +115,12 @@ class CategoryTest(unittest.TestCase):
             'Sistemas de Alarmas de Línea Residencial/Comercial',
             'Adquisición de sistemas de arcos detectores de metales, scanner',
             'Servicio de sistema de detección y extinción de incendios',
+            # Revisión 07/12/2026: sumarios reales de 10/DPCABA/26 (norma 1018811) y
+            # 3181-1376-CDI26 (norma 1019617), clasificados como tecnología antes del fix.
+            'adjudica la licitación pública n° 10/26 para la contratación del servicio anual de '
+            'mantenimiento preventivo y correctivo del sistema de elevadores del organismo.',
+            'preadjudica la contratación directa n° 3181-1376-cdi26 para la contratación de es un '
+            'servicio de consultoría para la renovación del sistema de autoprotección.',
         ]
         for sumario in cases:
             with self.subTest(sumario=sumario):
@@ -174,6 +180,21 @@ class CategoryTest(unittest.TestCase):
                           'Central de Gases Medicinales.'}
         self.assertEqual(data_model.category(preadj), data_model.category(adj))
         self.assertEqual(data_model.category(adj), 'salud')
+
+
+class IsProcTest(unittest.TestCase):
+    def test_licencia_anual_ordinaria_is_not_a_procurement(self):
+        # Norma real 1018767 (Boletín 7507): entraba a procurements sólo porque el organismo
+        # citado es la "Dirección General Concesiones y Permisos" (match de 'concesión').
+        n = {'nombre': 'Resolución N° 5250/MHFGC/26', 'tipo': 'Resolución',
+             'sumario': 'Traslada días pendientes de licencia anual ordinaria del período 2025 para el año '
+                        '2027 de la Dirección General Concesiones y Permisos'}
+        self.assertFalse(data_model.isproc(n))
+
+    def test_real_concession_still_is_a_procurement(self):
+        n = {'nombre': 'Resolución N° 1/XX/26', 'tipo': 'Resolución',
+             'sumario': 'Aprueba pliegos y llama a licitación pública para la concesión de uso del predio'}
+        self.assertTrue(data_model.isproc(n))
 
 
 class ProcesoIdTest(unittest.TestCase):
