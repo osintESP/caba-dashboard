@@ -4,7 +4,7 @@
   "source": "https://www.buenosairescompras.gob.ar/BuscarAvanzado.aspx",
   "rubro_filtro": "Informática",
   "note": "Procesos de tecnología abiertos en Buenos Aires Compras, scrapeados en vivo de la Búsqueda avanzada del sitio transaccional: estado Publicado (admiten ofertas) y En Apertura (abrieron, pendientes de evaluación; sólo rubro Informática). Un proceso cuenta como tecnología si BAC lo clasifica en el rubro Informática o si su nombre coincide con las reglas de classify_technology (ver tech_source).",
-  "status": "ok",
+  "status": "error",
   "totales_reportados_por_bac": {
     "Publicado": 79,
     "Publicado|Informática": 4,
@@ -304,5 +304,7 @@
       "is_technology": true,
       "tech_source": "rubro"
     }
-  ]
+  ],
+  "last_check_status_at": "2026-12-08T00:36:53+00:00",
+  "last_error": "TimeoutError('Page.goto: Timeout 30000ms exceeded.\\nCall log:\\n  - navigating to \"https://www.buenosairescompras.gob.ar/Default.aspx\", waiting until \"networkidle\"\\n')"
 }
