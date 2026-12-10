@@ -1,33 +1,21 @@
 {
   "schema_version": 2,
-  "collected_at": "2026-12-09T00:56:23+00:00",
+  "collected_at": "2026-12-10T01:35:13+00:00",
   "source": "https://www.buenosairescompras.gob.ar/BuscarAvanzado.aspx",
   "rubro_filtro": "Informática",
   "note": "Procesos de tecnología abiertos en Buenos Aires Compras, scrapeados en vivo de la Búsqueda avanzada del sitio transaccional: estado Publicado (admiten ofertas) y En Apertura (abrieron, pendientes de evaluación; sólo rubro Informática). Un proceso cuenta como tecnología si BAC lo clasifica en el rubro Informática o si su nombre coincide con las reglas de classify_technology (ver tech_source).",
   "status": "ok",
   "totales_reportados_por_bac": {
-    "Publicado": 79,
-    "Publicado|Informática": 4,
+    "Publicado": 77,
+    "Publicado|Informática": 3,
     "En Apertura|Informática": 20
   },
   "obtenidos": {
-    "Publicado": 79,
-    "Publicado|Informática": 4,
+    "Publicado": 77,
+    "Publicado|Informática": 3,
     "En Apertura|Informática": 20
   },
   "licitaciones_abiertas": [
-    {
-      "estado_buscado": "Publicado",
-      "numero_proceso": "8056-1577-LPU26",
-      "nombre_proceso": "Renovación de la Suscripción Anual de Licencias, Solución de Microsegmentación de Redes.",
-      "tipo_proceso": "Licitación Pública",
-      "estado": "Publicado",
-      "unidad_ejecutora_codigo": "8056",
-      "organismo": "AGENCIA SISTEMAS DE INFORMACION",
-      "fecha_apertura": "2026-12-09T11:00:00-03:00",
-      "is_technology": true,
-      "tech_source": "rubro"
-    },
     {
       "estado_buscado": "Publicado",
       "numero_proceso": "2624-1338-CDI26",
@@ -210,18 +198,6 @@
     },
     {
       "estado_buscado": "En Apertura",
-      "numero_proceso": "8056-1688-LPU26",
-      "nombre_proceso": "Suscripción de Licencias JIRA Software On Cloud (Versión Premium) y complementos para GCABA",
-      "tipo_proceso": "Licitación Pública",
-      "estado": "En Apertura",
-      "unidad_ejecutora_codigo": "8056",
-      "organismo": "AGENCIA SISTEMAS DE INFORMACION",
-      "fecha_apertura": "2026-11-12T11:00:00-03:00",
-      "is_technology": true,
-      "tech_source": "rubro+palabra_clave"
-    },
-    {
-      "estado_buscado": "En Apertura",
       "numero_proceso": "2630-1582-LPU26",
       "nombre_proceso": "Solución integral de una infraestructura tecnológica con destino al SPRS",
       "tipo_proceso": "Licitación Pública",
@@ -301,6 +277,18 @@
       "unidad_ejecutora_codigo": "9611",
       "organismo": "VICEJEFATURA DE GOBIERNO",
       "fecha_apertura": "2026-11-30T12:00:00-03:00",
+      "is_technology": true,
+      "tech_source": "rubro"
+    },
+    {
+      "estado_buscado": "En Apertura",
+      "numero_proceso": "8056-1577-LPU26",
+      "nombre_proceso": "Renovación de la Suscripción Anual de Licencias, Solución de Microsegmentación de Redes.",
+      "tipo_proceso": "Licitación Pública",
+      "estado": "En Apertura",
+      "unidad_ejecutora_codigo": "8056",
+      "organismo": "AGENCIA SISTEMAS DE INFORMACION",
+      "fecha_apertura": "2026-12-09T11:00:00-03:00",
       "is_technology": true,
       "tech_source": "rubro"
     }
