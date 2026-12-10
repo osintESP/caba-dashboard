@@ -11,12 +11,12 @@
     "SECITD"
   ],
   "summary": {
-    "total_flagged": 250,
+    "total_flagged": 256,
     "by_sigla": {
-      "ASINF": 111,
+      "ASINF": 115,
       "DGTALINF": 64,
       "DGISIS": 33,
-      "DGIASINF": 22,
+      "DGIASINF": 24,
       "SECITD": 18,
       "DGGEDOC": 2
     },
@@ -27,6 +27,78 @@
     "price_redeterminations_flagged": 7
   },
   "norms": [
+    {
+      "id_norma": 1020335,
+      "numero_boletin": 7509,
+      "fecha_publicacion": "09/12/2026",
+      "nombre": "Licitación Pública / Preadjudicación  N° 1778/DGIASINF/26",
+      "sumario": "Preadjudica la Licitación Pública N° 8056-1778-LPU26 para el Mantenimiento y actualización para el sistema de telefonía.",
+      "tipo": "Licitación Pública",
+      "sigla_unidad": "DGIASINF",
+      "topics": [],
+      "price_redetermination": null,
+      "url_norma": "http://api-restboletinoficial.buenosaires.gob.ar/download/5437871"
+    },
+    {
+      "id_norma": 1020121,
+      "numero_boletin": 7509,
+      "fecha_publicacion": "09/12/2026",
+      "nombre": "Disposición N° 68/DGIASINF/26",
+      "sumario": "Aprueba y adjudica la Licitación Pública N° 8056-1752-LPU26",
+      "tipo": "Disposición",
+      "sigla_unidad": "DGIASINF",
+      "topics": [],
+      "price_redetermination": null,
+      "url_norma": "http://api-restboletinoficial.buenosaires.gob.ar/download/5437712"
+    },
+    {
+      "id_norma": 1020029,
+      "numero_boletin": 7509,
+      "fecha_publicacion": "09/12/2026",
+      "nombre": "Resolución N° 282/ASINF/26",
+      "sumario": "Designa como Gerente Operativa de la Gerencia Operativa de Gestión de Proyectos a Cecilia Florencia Lacoste",
+      "tipo": "Resolución",
+      "sigla_unidad": "ASINF",
+      "topics": [],
+      "price_redetermination": null,
+      "url_norma": "http://api-restboletinoficial.buenosaires.gob.ar/download/5437612"
+    },
+    {
+      "id_norma": 1020028,
+      "numero_boletin": 7509,
+      "fecha_publicacion": "09/12/2026",
+      "nombre": "Resolución N° 281/ASINF/26",
+      "sumario": "Acepta la renuncia presentada por Ema Sztulwark",
+      "tipo": "Resolución",
+      "sigla_unidad": "ASINF",
+      "topics": [],
+      "price_redetermination": null,
+      "url_norma": "http://api-restboletinoficial.buenosaires.gob.ar/download/5437611"
+    },
+    {
+      "id_norma": 1019902,
+      "numero_boletin": 7509,
+      "fecha_publicacion": "09/12/2026",
+      "nombre": "Resolución N° 280/ASINF/26",
+      "sumario": "Designa en la Planta de Perfiles de Sistemas a Ariana Daiana Tro",
+      "tipo": "Resolución",
+      "sigla_unidad": "ASINF",
+      "topics": [],
+      "price_redetermination": null,
+      "url_norma": "http://api-restboletinoficial.buenosaires.gob.ar/download/5437610"
+    },
+    {
+      "id_norma": 1019901,
+      "numero_boletin": 7509,
+      "fecha_publicacion": "09/12/2026",
+      "nombre": "Resolución N° 279/ASINF/26",
+      "sumario": "Acepta la renuncia presentada por Agustín Samouelian",
+      "tipo": "Resolución",
+      "sigla_unidad": "ASINF",
+      "topics": [],
+      "price_redetermination": null,
+      "url_norma": "http://api-restboletinoficial.buenosaires.gob.ar/download/5437609"
+    },
     {
       "id_norma": 1019635,
       "numero_boletin": 7508,
