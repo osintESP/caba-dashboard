@@ -11,22 +11,40 @@
     "SECITD"
   ],
   "summary": {
-    "total_flagged": 256,
+    "total_flagged": 260,
     "by_sigla": {
-      "ASINF": 115,
-      "DGTALINF": 64,
+      "ASINF": 117,
+      "DGTALINF": 65,
       "DGISIS": 33,
-      "DGIASINF": 24,
+      "DGIASINF": 25,
       "SECITD": 18,
       "DGGEDOC": 2
     },
     "by_topic": {
-      "redeterminacion_precios": 17,
+      "redeterminacion_precios": 18,
       "plataforma_o_sistema": 15
     },
-    "price_redeterminations_flagged": 7
+    "price_redeterminations_flagged": 8
   },
   "norms": [
+    {
+      "id_norma": 1020444,
+      "numero_boletin": 7510,
+      "fecha_publicacion": "10/12/2026",
+      "nombre": "Disposición N° 69/DGIASINF/26",
+      "sumario": "Aprueba la Quinta Actualización de Precios de la Orden de Compra N° 8056-0200-OCA25",
+      "tipo": "Disposición",
+      "sigla_unidad": "DGIASINF",
+      "topics": [
+        "redeterminacion_precios"
+      ],
+      "price_redetermination": {
+        "orden_de_compra": "8056-0200-OCA25",
+        "ordinal": 5,
+        "ordinal_word": "Quinta"
+      },
+      "url_norma": "http://api-restboletinoficial.buenosaires.gob.ar/download/5440315"
+    },
     {
       "id_norma": 1020335,
       "numero_boletin": 7509,
@@ -38,6 +56,42 @@
       "topics": [],
       "price_redetermination": null,
       "url_norma": "http://api-restboletinoficial.buenosaires.gob.ar/download/5437871"
+    },
+    {
+      "id_norma": 1020331,
+      "numero_boletin": 7510,
+      "fecha_publicacion": "10/12/2026",
+      "nombre": "Resolución N° 283/ASINF/26",
+      "sumario": "Traslada días pendientes de licencia anual ordinaria del período 2025 para el año 2027",
+      "tipo": "Resolución",
+      "sigla_unidad": "ASINF",
+      "topics": [],
+      "price_redetermination": null,
+      "url_norma": "http://api-restboletinoficial.buenosaires.gob.ar/download/5440216"
+    },
+    {
+      "id_norma": 1020239,
+      "numero_boletin": 7510,
+      "fecha_publicacion": "10/12/2026",
+      "nombre": "Resolución N° 284/ASINF/26",
+      "sumario": "Asigna Suplemento de Gabinete a agentes",
+      "tipo": "Resolución",
+      "sigla_unidad": "ASINF",
+      "topics": [],
+      "price_redetermination": null,
+      "url_norma": "http://api-restboletinoficial.buenosaires.gob.ar/download/5440217"
+    },
+    {
+      "id_norma": 1020207,
+      "numero_boletin": 7510,
+      "fecha_publicacion": "10/12/2026",
+      "nombre": "Disposición N° 145/DGTALINF/26",
+      "sumario": "Incrementa la Orden de Compra Original N° 8056-0152-OCA26",
+      "tipo": "Disposición",
+      "sigla_unidad": "DGTALINF",
+      "topics": [],
+      "price_redetermination": null,
+      "url_norma": "http://api-restboletinoficial.buenosaires.gob.ar/download/5440316"
     },
     {
       "id_norma": 1020121,
@@ -3224,6 +3278,17 @@
         "orden_de_compra": "8056-0106-OCA25",
         "ordinal": 9,
         "ordinal_word": "Novena"
+      },
+      {
+        "id_norma": 1020444,
+        "numero_boletin": 7510,
+        "fecha_publicacion": "10/12/2026",
+        "nombre": "Disposición N° 69/DGIASINF/26",
+        "sigla_unidad": "DGIASINF",
+        "url_norma": "http://api-restboletinoficial.buenosaires.gob.ar/download/5440315",
+        "orden_de_compra": "8056-0200-OCA25",
+        "ordinal": 5,
+        "ordinal_word": "Quinta"
       },
       {
         "id_norma": 1010041,
