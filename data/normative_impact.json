@@ -11,10 +11,10 @@
     "SECITD"
   ],
   "summary": {
-    "total_flagged": 260,
+    "total_flagged": 262,
     "by_sigla": {
       "ASINF": 117,
-      "DGTALINF": 65,
+      "DGTALINF": 67,
       "DGISIS": 33,
       "DGIASINF": 25,
       "SECITD": 18,
@@ -27,6 +27,30 @@
     "price_redeterminations_flagged": 8
   },
   "norms": [
+    {
+      "id_norma": 1020674,
+      "numero_boletin": 7511,
+      "fecha_publicacion": "11/12/2026",
+      "nombre": "Licitación Pública / Adjudicación  N° 1752/DGTALINF/26",
+      "sumario": "Mantenimiento integral para los equipos y software IBM",
+      "tipo": "Licitación Pública",
+      "sigla_unidad": "DGTALINF",
+      "topics": [],
+      "price_redetermination": null,
+      "url_norma": "http://api-restboletinoficial.buenosaires.gob.ar/download/5442714"
+    },
+    {
+      "id_norma": 1020672,
+      "numero_boletin": 7511,
+      "fecha_publicacion": "11/12/2026",
+      "nombre": "Licitación Pública / Preadjudicación  N° 1688/DGTALINF/26",
+      "sumario": "Preadjudica la Licitación Pública N° 8056-1688-LPU26 para la Suscripción de Licencias JIRA Software On Cloud (Versión Premium) y complementos, con soporte técnico.",
+      "tipo": "Licitación Pública",
+      "sigla_unidad": "DGTALINF",
+      "topics": [],
+      "price_redetermination": null,
+      "url_norma": "http://api-restboletinoficial.buenosaires.gob.ar/download/5442713"
+    },
     {
       "id_norma": 1020444,
       "numero_boletin": 7510,
