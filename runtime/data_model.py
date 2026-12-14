@@ -5,7 +5,7 @@ from datetime import datetime,timezone
 from pathlib import Path
 ROOT=Path(__file__).resolve().parent; LATEST=ROOT/'output'/'latest.json'; DATA=ROOT.parent/'data'
 POS=re.compile(r'licitaci[oó]n|contrataci[oó]n directa|contrataci[oó]n menor|compra directa|concurso de precios|aprueba (?:los )?pliegos|aprueba el llamado|llama a (?:licitaci[oó]n|contrataci[oó]n)|adjudica|preadjudica|servicio integral|provisi[oó]n|concesi[oó]n|obra p[uú]blica|adquisici[oó]n|\bLPU\b|\bLPR\b|\bCDI\b|\bCME\b|\bOC\b',re.I)
-NEG=re.compile(r'contrataci[oó]n de personal|contrata (?:como|a )|jefes?/as? y/o instructores?/as? de residentes|locaci[oó]n de servicios art[ií]sticos|designa|renuncia|licencia (?:con|sin) goce|planta permanente|suplentes? de guardia|comisi[oó]n de servicios',re.I)
+NEG=re.compile(r'contrataci[oó]n de personal|contrata (?:como|a )|jefes?/as? y/o instructores?/as? de residentes|locaci[oó]n de servicios art[ií]sticos|designa|renuncia|licencia (?:con|sin) goce|licencias? anual(?:es)? ordinarias?|planta permanente|suplentes? de guardia|comisi[oó]n de servicios',re.I)
 # Identifica el proceso administrativo (ej. "14/IVC/26") citado en el nombre de la norma,
 # para poder agrupar circulares/prórrogas/llamados que refieren a la misma licitación.
 PROCESS_RE=re.compile(r'n[°º]\s*(\d+/[a-z]+/\d+)',re.I)
@@ -29,7 +29,10 @@ TECH_NETWORK=('redes de datos','redes informáticas','redes informaticas','red d
 # arcos detectores de metales) — ninguno es tecnología. Se excluyen explícitamente en vez
 # de exigir una frase calificada, porque "sistema" solo sí es un indicio válido en la
 # mayoría de los casos reales restantes (sistema de liquidación, de gestión, etc.).
-SISTEMA_EXCLUDE=(r'sistemas?\s+de\s+cat[eé]teres?',r'sistemas?\s+de\s+alarmas?',r'sistemas?\s+de\s+detecci[oó]n.*incendios?',r'sistemas?\s+de\s+monitoreo.*temperatura',r'arcos?\s+detectores?\s+de\s+metales?')
+# Revisión 07/12/2026, también reales: "sistema de elevadores" (10/DPCABA/26, Defensoría del
+# Pueblo, normas 1005040, 1005042, 1015602, 1018811) y "sistema de autoprotección" (plan de
+# evacuación de la Ley 5920, 3181-1376-CDI26, normas 1017481, 1017528, 1019617).
+SISTEMA_EXCLUDE=(r'sistemas?\s+de\s+elevadores',r'sistemas?\s+de\s+autoprotecci[oó]n',r'sistemas?\s+de\s+cat[eé]teres?',r'sistemas?\s+de\s+alarmas?',r'sistemas?\s+de\s+detecci[oó]n.*incendios?',r'sistemas?\s+de\s+monitoreo.*temperatura',r'arcos?\s+detectores?\s+de\s+metales?')
 _SISTEMA_EXCLUDE_RE=[re.compile(p) for p in SISTEMA_EXCLUDE]
 def _sistema_excluded(t): return any(rx.search(t) for rx in _SISTEMA_EXCLUDE_RE)
 def read(p,d): return json.loads(p.read_text(encoding='utf-8')) if p.exists() else d
