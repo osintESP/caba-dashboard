@@ -1,18 +1,18 @@
 {
   "schema_version": 2,
-  "collected_at": "2026-12-12T04:20:13+00:00",
+  "collected_at": "2026-12-15T08:46:54+00:00",
   "source": "https://www.buenosairescompras.gob.ar/BuscarAvanzado.aspx",
   "rubro_filtro": "Informática",
   "note": "Procesos de tecnología abiertos en Buenos Aires Compras, scrapeados en vivo de la Búsqueda avanzada del sitio transaccional: estado Publicado (admiten ofertas) y En Apertura (abrieron, pendientes de evaluación; sólo rubro Informática). Un proceso cuenta como tecnología si BAC lo clasifica en el rubro Informática o si su nombre coincide con las reglas de classify_technology (ver tech_source).",
   "status": "ok",
   "totales_reportados_por_bac": {
-    "Publicado": 75,
-    "Publicado|Informática": 3,
+    "Publicado": 104,
+    "Publicado|Informática": 4,
     "En Apertura|Informática": 21
   },
   "obtenidos": {
-    "Publicado": 75,
-    "Publicado|Informática": 3,
+    "Publicado": 104,
+    "Publicado|Informática": 4,
     "En Apertura|Informática": 21
   },
   "licitaciones_abiertas": [
@@ -39,6 +39,18 @@
       "fecha_apertura": "2026-12-16T11:00:00-03:00",
       "is_technology": true,
       "tech_source": "rubro+palabra_clave"
+    },
+    {
+      "estado_buscado": "Publicado",
+      "numero_proceso": "427-4268-CME26",
+      "nombre_proceso": "ADQUISICION DE DISCO RIGIDO INTERNO SOLIDO DE 1 TERABYTE",
+      "tipo_proceso": "Contratación Menor",
+      "estado": "Publicado",
+      "unidad_ejecutora_codigo": "427",
+      "organismo": "HTAL. IGNACIO PIROVANO",
+      "fecha_apertura": "2026-12-17T10:00:00-03:00",
+      "is_technology": true,
+      "tech_source": "rubro"
     },
     {
       "estado_buscado": "Publicado",
@@ -202,8 +214,8 @@
       "nombre_proceso": "Solución integral de una infraestructura tecnológica con destino al SPRS",
       "tipo_proceso": "Licitación Pública",
       "estado": "En Apertura",
-      "unidad_ejecutora_codigo": "2630",
-      "organismo": "DIRECCIÓN GENERAL GESTIÓN ADMINISTRATIVA PENITENCIARIA",
+      "unidad_ejecutora_codigo": "1080",
+      "organismo": "Subsecretaría Gestión, Administrativa y Planificación",
       "fecha_apertura": "2026-11-12T13:00:00-03:00",
       "is_technology": true,
       "tech_source": "rubro+palabra_clave"
