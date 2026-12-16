@@ -1,33 +1,21 @@
 {
   "schema_version": 2,
-  "collected_at": "2026-12-15T08:46:54+00:00",
+  "collected_at": "2026-12-16T05:06:04+00:00",
   "source": "https://www.buenosairescompras.gob.ar/BuscarAvanzado.aspx",
   "rubro_filtro": "Informática",
   "note": "Procesos de tecnología abiertos en Buenos Aires Compras, scrapeados en vivo de la Búsqueda avanzada del sitio transaccional: estado Publicado (admiten ofertas) y En Apertura (abrieron, pendientes de evaluación; sólo rubro Informática). Un proceso cuenta como tecnología si BAC lo clasifica en el rubro Informática o si su nombre coincide con las reglas de classify_technology (ver tech_source).",
   "status": "ok",
   "totales_reportados_por_bac": {
-    "Publicado": 104,
+    "Publicado": 103,
     "Publicado|Informática": 4,
-    "En Apertura|Informática": 21
+    "En Apertura|Informática": 20
   },
   "obtenidos": {
-    "Publicado": 104,
+    "Publicado": 103,
     "Publicado|Informática": 4,
-    "En Apertura|Informática": 21
+    "En Apertura|Informática": 20
   },
   "licitaciones_abiertas": [
-    {
-      "estado_buscado": "Publicado",
-      "numero_proceso": "8618-1695-LPU26",
-      "nombre_proceso": "Renovación licencias y servicios sobre Infraestructura de Redhat Open Shift CPDs AGIP",
-      "tipo_proceso": "Licitación Pública",
-      "estado": "Publicado",
-      "unidad_ejecutora_codigo": "8618",
-      "organismo": "ADMINIST. GUBERNAMENTAL DE INGRESOS PUBLICOS",
-      "fecha_apertura": "2026-12-15T12:00:00-03:00",
-      "is_technology": true,
-      "tech_source": "rubro"
-    },
     {
       "estado_buscado": "Publicado",
       "numero_proceso": "8056-1423-CDI26",
@@ -51,6 +39,18 @@
       "fecha_apertura": "2026-12-17T10:00:00-03:00",
       "is_technology": true,
       "tech_source": "rubro"
+    },
+    {
+      "estado_buscado": "Publicado",
+      "numero_proceso": "8056-1886-LPU26",
+      "nombre_proceso": "Servicio integral de implementación de una plataforma de ciberseguridad",
+      "tipo_proceso": "Licitación Pública",
+      "estado": "Publicado",
+      "unidad_ejecutora_codigo": "8056",
+      "organismo": "AGENCIA SISTEMAS DE INFORMACION",
+      "fecha_apertura": "2027-01-07T11:00:00-03:00",
+      "is_technology": true,
+      "tech_source": "rubro+palabra_clave"
     },
     {
       "estado_buscado": "Publicado",
@@ -222,18 +222,6 @@
     },
     {
       "estado_buscado": "En Apertura",
-      "numero_proceso": "7192-3775-CME26",
-      "nombre_proceso": "Adquisición de Licencias Logic Pro // EX-2026-41999000-GCABA-DGITE",
-      "tipo_proceso": "Contratación Menor",
-      "estado": "En Apertura",
-      "unidad_ejecutora_codigo": "7192",
-      "organismo": "MINISTERIO DE EDUCACION",
-      "fecha_apertura": "2026-11-13T10:00:00-03:00",
-      "is_technology": true,
-      "tech_source": "rubro"
-    },
-    {
-      "estado_buscado": "En Apertura",
       "numero_proceso": "3202-1063-CDI26",
       "nombre_proceso": "Complementación de los dispositivos de control electrónicos",
       "tipo_proceso": "Contratación Directa",
@@ -306,15 +294,15 @@
     },
     {
       "estado_buscado": "En Apertura",
-      "numero_proceso": "2624-1338-CDI26",
-      "nombre_proceso": "Suscripción y actualización en el uso de las licencias y el soporte técnico remoto (software) INWEB",
-      "tipo_proceso": "Contratación Directa",
+      "numero_proceso": "8618-1695-LPU26",
+      "nombre_proceso": "Renovación licencias y servicios sobre Infraestructura de Redhat Open Shift CPDs AGIP",
+      "tipo_proceso": "Licitación Pública",
       "estado": "En Apertura",
-      "unidad_ejecutora_codigo": "2624",
-      "organismo": "INSTITUTO DE ESTADISTICAS Y CENSOS DE LA CIUDAD AUTONOMA DE BUENOS AIRES",
-      "fecha_apertura": "2026-12-11T11:00:00-03:00",
+      "unidad_ejecutora_codigo": "8618",
+      "organismo": "ADMINIST. GUBERNAMENTAL DE INGRESOS PUBLICOS",
+      "fecha_apertura": "2026-12-15T12:00:00-03:00",
       "is_technology": true,
-      "tech_source": "rubro+palabra_clave"
+      "tech_source": "rubro"
     }
   ]
 }
