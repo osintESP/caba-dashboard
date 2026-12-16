@@ -1,33 +1,21 @@
 {
   "schema_version": 2,
-  "collected_at": "2026-12-16T05:06:04+00:00",
+  "collected_at": "2026-12-16T20:21:19+00:00",
   "source": "https://www.buenosairescompras.gob.ar/BuscarAvanzado.aspx",
   "rubro_filtro": "Informática",
   "note": "Procesos de tecnología abiertos en Buenos Aires Compras, scrapeados en vivo de la Búsqueda avanzada del sitio transaccional: estado Publicado (admiten ofertas) y En Apertura (abrieron, pendientes de evaluación; sólo rubro Informática). Un proceso cuenta como tecnología si BAC lo clasifica en el rubro Informática o si su nombre coincide con las reglas de classify_technology (ver tech_source).",
   "status": "ok",
   "totales_reportados_por_bac": {
     "Publicado": 103,
-    "Publicado|Informática": 4,
-    "En Apertura|Informática": 20
+    "Publicado|Informática": 3,
+    "En Apertura|Informática": 19
   },
   "obtenidos": {
     "Publicado": 103,
-    "Publicado|Informática": 4,
-    "En Apertura|Informática": 20
+    "Publicado|Informática": 3,
+    "En Apertura|Informática": 19
   },
   "licitaciones_abiertas": [
-    {
-      "estado_buscado": "Publicado",
-      "numero_proceso": "8056-1423-CDI26",
-      "nombre_proceso": "Renovación del Soporte Técnico y Mantenimiento de las Licencias de Software SAP por el periodo de tr",
-      "tipo_proceso": "Contratación Directa",
-      "estado": "Publicado",
-      "unidad_ejecutora_codigo": "8056",
-      "organismo": "AGENCIA SISTEMAS DE INFORMACION",
-      "fecha_apertura": "2026-12-16T11:00:00-03:00",
-      "is_technology": true,
-      "tech_source": "rubro+palabra_clave"
-    },
     {
       "estado_buscado": "Publicado",
       "numero_proceso": "427-4268-CME26",
@@ -282,27 +270,15 @@
     },
     {
       "estado_buscado": "En Apertura",
-      "numero_proceso": "8056-1577-LPU26",
-      "nombre_proceso": "Renovación de la Suscripción Anual de Licencias, Solución de Microsegmentación de Redes.",
-      "tipo_proceso": "Licitación Pública",
+      "numero_proceso": "8056-1423-CDI26",
+      "nombre_proceso": "Renovación del Soporte Técnico y Mantenimiento de las Licencias de Software SAP por el periodo de tr",
+      "tipo_proceso": "Contratación Directa",
       "estado": "En Apertura",
       "unidad_ejecutora_codigo": "8056",
       "organismo": "AGENCIA SISTEMAS DE INFORMACION",
-      "fecha_apertura": "2026-12-09T11:00:00-03:00",
+      "fecha_apertura": "2026-12-16T11:00:00-03:00",
       "is_technology": true,
-      "tech_source": "rubro"
-    },
-    {
-      "estado_buscado": "En Apertura",
-      "numero_proceso": "8618-1695-LPU26",
-      "nombre_proceso": "Renovación licencias y servicios sobre Infraestructura de Redhat Open Shift CPDs AGIP",
-      "tipo_proceso": "Licitación Pública",
-      "estado": "En Apertura",
-      "unidad_ejecutora_codigo": "8618",
-      "organismo": "ADMINIST. GUBERNAMENTAL DE INGRESOS PUBLICOS",
-      "fecha_apertura": "2026-12-15T12:00:00-03:00",
-      "is_technology": true,
-      "tech_source": "rubro"
+      "tech_source": "rubro+palabra_clave"
     }
   ]
 }
