@@ -1,30 +1,30 @@
 {
   "schema_version": 2,
-  "collected_at": "2026-12-16T20:21:19+00:00",
+  "collected_at": "2026-12-17T17:16:18+00:00",
   "source": "https://www.buenosairescompras.gob.ar/BuscarAvanzado.aspx",
   "rubro_filtro": "Informática",
   "note": "Procesos de tecnología abiertos en Buenos Aires Compras, scrapeados en vivo de la Búsqueda avanzada del sitio transaccional: estado Publicado (admiten ofertas) y En Apertura (abrieron, pendientes de evaluación; sólo rubro Informática). Un proceso cuenta como tecnología si BAC lo clasifica en el rubro Informática o si su nombre coincide con las reglas de classify_technology (ver tech_source).",
   "status": "ok",
   "totales_reportados_por_bac": {
-    "Publicado": 103,
+    "Publicado": 104,
     "Publicado|Informática": 3,
-    "En Apertura|Informática": 19
+    "En Apertura|Informática": 18
   },
   "obtenidos": {
-    "Publicado": 103,
+    "Publicado": 104,
     "Publicado|Informática": 3,
-    "En Apertura|Informática": 19
+    "En Apertura|Informática": 18
   },
   "licitaciones_abiertas": [
     {
       "estado_buscado": "Publicado",
-      "numero_proceso": "427-4268-CME26",
-      "nombre_proceso": "ADQUISICION DE DISCO RIGIDO INTERNO SOLIDO DE 1 TERABYTE",
+      "numero_proceso": "541-4320-CME26",
+      "nombre_proceso": "SERVICIO DE ALOJAMIENTO Y MANTENIMIENTO DE PLATAFORMA VIRTUAL PARA EL INSTITUTO SUPERIOR DE ARTE",
       "tipo_proceso": "Contratación Menor",
       "estado": "Publicado",
-      "unidad_ejecutora_codigo": "427",
-      "organismo": "HTAL. IGNACIO PIROVANO",
-      "fecha_apertura": "2026-12-17T10:00:00-03:00",
+      "unidad_ejecutora_codigo": "541",
+      "organismo": "ENTE AUTARQUICO TEATRO COLON",
+      "fecha_apertura": "2026-12-22T14:00:00-03:00",
       "is_technology": true,
       "tech_source": "rubro"
     },
@@ -222,18 +222,6 @@
     },
     {
       "estado_buscado": "En Apertura",
-      "numero_proceso": "7192-1372-CDI26",
-      "nombre_proceso": "Convenio CIN - EX-2026-39796026- GCABA-SSTEDU",
-      "tipo_proceso": "Contratación Directa",
-      "estado": "En Apertura",
-      "unidad_ejecutora_codigo": "7192",
-      "organismo": "MINISTERIO DE EDUCACION",
-      "fecha_apertura": "2026-11-27T12:00:00-03:00",
-      "is_technology": true,
-      "tech_source": "rubro"
-    },
-    {
-      "estado_buscado": "En Apertura",
       "numero_proceso": "8618-1646-LPU26",
       "nombre_proceso": "Soporte y Mantenimiento Anual Preventivo y Correctivo de licencias Qlik Sense.",
       "tipo_proceso": "Licitación Pública",
@@ -258,18 +246,6 @@
     },
     {
       "estado_buscado": "En Apertura",
-      "numero_proceso": "9611-1731-LPU26",
-      "nombre_proceso": "SERVICIO DE REALIZACIÓN, PROVISIÓN E INSTALACIÓN DE INTERIORISMO PARA EL CENTRO INT. DISCPACIDAD",
-      "tipo_proceso": "Licitación Pública",
-      "estado": "En Apertura",
-      "unidad_ejecutora_codigo": "9611",
-      "organismo": "VICEJEFATURA DE GOBIERNO",
-      "fecha_apertura": "2026-11-30T12:00:00-03:00",
-      "is_technology": true,
-      "tech_source": "rubro"
-    },
-    {
-      "estado_buscado": "En Apertura",
       "numero_proceso": "8056-1423-CDI26",
       "nombre_proceso": "Renovación del Soporte Técnico y Mantenimiento de las Licencias de Software SAP por el periodo de tr",
       "tipo_proceso": "Contratación Directa",
@@ -279,6 +255,18 @@
       "fecha_apertura": "2026-12-16T11:00:00-03:00",
       "is_technology": true,
       "tech_source": "rubro+palabra_clave"
+    },
+    {
+      "estado_buscado": "En Apertura",
+      "numero_proceso": "427-4268-CME26",
+      "nombre_proceso": "ADQUISICION DE DISCO RIGIDO INTERNO SOLIDO DE 1 TERABYTE",
+      "tipo_proceso": "Contratación Menor",
+      "estado": "En Apertura",
+      "unidad_ejecutora_codigo": "427",
+      "organismo": "HTAL. IGNACIO PIROVANO",
+      "fecha_apertura": "2026-12-17T10:00:00-03:00",
+      "is_technology": true,
+      "tech_source": "rubro"
     }
   ]
 }
