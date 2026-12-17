@@ -11,9 +11,9 @@
     "SECITD"
   ],
   "summary": {
-    "total_flagged": 267,
+    "total_flagged": 270,
     "by_sigla": {
-      "ASINF": 118,
+      "ASINF": 121,
       "DGTALINF": 71,
       "DGISIS": 33,
       "DGIASINF": 25,
@@ -22,11 +22,25 @@
     },
     "by_topic": {
       "redeterminacion_precios": 18,
-      "plataforma_o_sistema": 15
+      "plataforma_o_sistema": 16
     },
     "price_redeterminations_flagged": 8
   },
   "norms": [
+    {
+      "id_norma": 1022172,
+      "numero_boletin": 7516,
+      "fecha_publicacion": "17/12/2026",
+      "nombre": "Licitación Pública / Llamado  N° 1886/ASINF/26",
+      "sumario": "Plataforma integrada de ciberresiliencia a escala Ciudad",
+      "tipo": "Licitación Pública",
+      "sigla_unidad": "ASINF",
+      "topics": [
+        "plataforma_o_sistema"
+      ],
+      "price_redetermination": null,
+      "url_norma": "http://api-restboletinoficial.buenosaires.gob.ar/download/5453301"
+    },
     {
       "id_norma": 1021885,
       "numero_boletin": 7515,
@@ -50,6 +64,30 @@
       "topics": [],
       "price_redetermination": null,
       "url_norma": "http://api-restboletinoficial.buenosaires.gob.ar/download/5450977"
+    },
+    {
+      "id_norma": 1021658,
+      "numero_boletin": 7516,
+      "fecha_publicacion": "17/12/2026",
+      "nombre": "Resolución N° 291/ASINF/26",
+      "sumario": "Designa como Autoridad de Registro de la Autoridad Certificante del Gobierno de la Ciudad Autónoma de Buenos Aires a la Dirección General de Fiscalización",
+      "tipo": "Resolución",
+      "sigla_unidad": "ASINF",
+      "topics": [],
+      "price_redetermination": null,
+      "url_norma": "http://api-restboletinoficial.buenosaires.gob.ar/download/5453029"
+    },
+    {
+      "id_norma": 1021654,
+      "numero_boletin": 7516,
+      "fecha_publicacion": "17/12/2026",
+      "nombre": "Resolución N° 289/ASINF/26",
+      "sumario": "Modifica el monto del Suplemento de Gabinete otorgado a Lilian Carloni",
+      "tipo": "Resolución",
+      "sigla_unidad": "ASINF",
+      "topics": [],
+      "price_redetermination": null,
+      "url_norma": "http://api-restboletinoficial.buenosaires.gob.ar/download/5453028"
     },
     {
       "id_norma": 1021529,

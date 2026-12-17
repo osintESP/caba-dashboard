@@ -1323,5 +1323,20 @@
     "last_collected_at": "2026-12-16T22:47:56+00:00",
     "total_normas": 417,
     "schema_source": 2
+  },
+  {
+    "numero_boletin": 7516,
+    "fecha_publicacion": "17/12/2026",
+    "url_boletin": "http://api-restboletinoficial.buenosaires.gob.ar/download/5453572",
+    "separata": [
+      {
+        "nombre": null,
+        "url": "http://api-restboletinoficial.buenosaires.gob.ar/download/5453573"
+      }
+    ],
+    "first_collected_at": "2026-12-17T17:09:51+00:00",
+    "last_collected_at": "2026-12-17T17:09:51+00:00",
+    "total_normas": 361,
+    "schema_source": 2
   }
 ]
