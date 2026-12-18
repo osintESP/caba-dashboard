@@ -11,10 +11,10 @@
     "SECITD"
   ],
   "summary": {
-    "total_flagged": 270,
+    "total_flagged": 273,
     "by_sigla": {
-      "ASINF": 121,
-      "DGTALINF": 71,
+      "ASINF": 122,
+      "DGTALINF": 73,
       "DGISIS": 33,
       "DGIASINF": 25,
       "SECITD": 18,
@@ -28,9 +28,45 @@
   },
   "norms": [
     {
+      "id_norma": 1022509,
+      "numero_boletin": 7517,
+      "fecha_publicacion": "18/12/2026",
+      "nombre": "Licitación Pública / Adjudicación  N° 1668/DGTALINF/26",
+      "sumario": "Adjudica la Licitación Pública N° 8056-1668-LPU26 para la Ampliación de capacidades de almacenamiento Hitachi.",
+      "tipo": "Licitación Pública",
+      "sigla_unidad": "DGTALINF",
+      "topics": [],
+      "price_redetermination": null,
+      "url_norma": "http://api-restboletinoficial.buenosaires.gob.ar/download/5455674"
+    },
+    {
+      "id_norma": 1022219,
+      "numero_boletin": 7517,
+      "fecha_publicacion": "18/12/2026",
+      "nombre": "Disposición N° 151/DGTALINF/26",
+      "sumario": "Aprueba y adjudica la Licitación Pública N° 8056-1668-LPU26",
+      "tipo": "Disposición",
+      "sigla_unidad": "DGTALINF",
+      "topics": [],
+      "price_redetermination": null,
+      "url_norma": "http://api-restboletinoficial.buenosaires.gob.ar/download/5455528"
+    },
+    {
+      "id_norma": 1022173,
+      "numero_boletin": 7517,
+      "fecha_publicacion": "18/12/2026",
+      "nombre": "Resolución N° 295/ASINF/26",
+      "sumario": "Designa como Gerente Operativa de la Gerencia Operativa de Infraestructura a Giselle Gabriela Amitrano",
+      "tipo": "Resolución",
+      "sigla_unidad": "ASINF",
+      "topics": [],
+      "price_redetermination": null,
+      "url_norma": "http://api-restboletinoficial.buenosaires.gob.ar/download/5455395"
+    },
+    {
       "id_norma": 1022172,
-      "numero_boletin": 7516,
-      "fecha_publicacion": "17/12/2026",
+      "numero_boletin": 7517,
+      "fecha_publicacion": "18/12/2026",
       "nombre": "Licitación Pública / Llamado  N° 1886/ASINF/26",
       "sumario": "Plataforma integrada de ciberresiliencia a escala Ciudad",
       "tipo": "Licitación Pública",
@@ -39,7 +75,7 @@
         "plataforma_o_sistema"
       ],
       "price_redetermination": null,
-      "url_norma": "http://api-restboletinoficial.buenosaires.gob.ar/download/5453301"
+      "url_norma": "http://api-restboletinoficial.buenosaires.gob.ar/download/5455673"
     },
     {
       "id_norma": 1021885,
