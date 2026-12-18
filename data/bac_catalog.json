@@ -1,6 +1,6 @@
 {
   "schema_version": 3,
-  "collected_at": "2026-10-31T22:41:23+00:00",
+  "collected_at": "2026-12-18T12:37:53+00:00",
   "source": {
     "owner": "Gobierno de la Ciudad Autónoma de Buenos Aires",
     "api": "https://data.buenosaires.gob.ar/api/3/action",
@@ -10,7 +10,7 @@
   "dataset": {
     "id": "4cc16b16-cb04-47a4-a7dc-ffb354d0dcb1",
     "title": "Buenos Aires Compras",
-    "metadata_modified": "2026-09-15T17:54:06.234701",
+    "metadata_modified": "2026-12-17T15:12:52.443787",
     "license_id": "CC-BY-2.5-AR",
     "organization": "Ministerio de Hacienda y Finanzas"
   },
@@ -22,36 +22,66 @@
     "last_modified": "2023-01-13T17:41:29.592138"
   },
   "coverage": {
-    "releases_processed": 24900,
+    "releases_processed": 33246,
     "date_from": "2026-01-02T09:00:00-03:00",
-    "date_to": "2026-08-31T15:45:00-03:00",
+    "date_to": "2026-11-30T14:50:00-03:00",
     "note": "Ventana de cobertura de bac_anual.csv no confirmada oficialmente por el publicador; inferida del rango real de fechas de los releases procesados. La fuente suele tener ~2-3 meses de atraso respecto a la fecha actual."
   },
   "summary": {
-    "total_awarded_ars": 209280721400.44,
-    "tech_awarded_ars": 26020430134.04,
-    "tech_share_pct": 12.43,
-    "awards_counted": 15152,
-    "vendors_counted": 766,
+    "total_awarded_ars": 385479679023.62,
+    "tech_awarded_ars": 67795698862.68,
+    "tech_share_pct": 17.59,
+    "awards_counted": 21678,
+    "vendors_counted": 893,
     "currencies": {
-      "ARS": 14956,
-      "USD": 196
+      "ARS": 21428,
+      "USD": 250
     },
     "fx": {
       "source": "BCRA — API Estadísticas Cambiarias, cotización oficial del dólar estadounidense (USD)",
       "method": "Adjudicaciones en USD convertidas a ARS a la cotización del día de la adjudicación (o del último día hábil previo). Los montos en ARS de este archivo las incluyen; amount_usd conserva el monto original.",
-      "usd_awards_converted": 196,
-      "usd_amount": 13663416.6,
-      "usd_tech_amount": 9964825.43,
+      "usd_awards_converted": 250,
+      "usd_amount": 23144891.81,
+      "usd_tech_amount": 17246708.53,
       "excluded_awards_by_currency": {}
     }
   },
   "vendor_ranking": [
     {
+      "name": "SOFLEX SA",
+      "amount_ars": 32550459200.0,
+      "tech_amount_ars": 32550459200.0,
+      "awards": 14
+    },
+    {
       "name": "DIENST CONSULTING SOCIEDAD ANONIMA",
-      "amount_ars": 13320000000.0,
+      "amount_ars": 19640000000.0,
       "tech_amount_ars": 0,
-      "awards": 1
+      "awards": 6
+    },
+    {
+      "name": "ECOSAN S.A.",
+      "amount_ars": 18247311531.78,
+      "tech_amount_ars": 0,
+      "awards": 58
+    },
+    {
+      "name": "LULEY SA",
+      "amount_ars": 14940593787.37,
+      "tech_amount_ars": 0,
+      "awards": 37
+    },
+    {
+      "name": "MEDI SISTEM S.R.L.",
+      "amount_ars": 13518763633.0,
+      "tech_amount_ars": 0,
+      "awards": 1187
+    },
+    {
+      "name": "CATERIND S.A.",
+      "amount_ars": 13135795344.0,
+      "tech_amount_ars": 0,
+      "awards": 5
     },
     {
       "name": "MECHP SRL- BLINKAY MOBILITY SLU UNION TRANSITORIA",
@@ -60,34 +90,40 @@
       "awards": 1
     },
     {
-      "name": "MEDI SISTEM S.R.L.",
-      "amount_ars": 11222593047.0,
-      "tech_amount_ars": 0,
-      "awards": 925
-    },
-    {
-      "name": "LULEY SA",
-      "amount_ars": 10010168346.13,
-      "tech_amount_ars": 0,
-      "awards": 29
-    },
-    {
       "name": "DROGUERIA ARTIGAS S.A.",
-      "amount_ars": 6902645436.33,
+      "amount_ars": 7550022946.52,
       "tech_amount_ars": 0,
-      "awards": 596
+      "awards": 745
     },
     {
-      "name": "SOFLEX SA",
-      "amount_ars": 6624000000.0,
-      "tech_amount_ars": 6624000000.0,
+      "name": "CAVEGO S.A.",
+      "amount_ars": 7531732603.93,
+      "tech_amount_ars": 0,
       "awards": 3
     },
     {
       "name": "AVANZIT TECNOLOGÍA S.A.",
-      "amount_ars": 5288394156.16,
-      "tech_amount_ars": 5288394156.16,
-      "awards": 18
+      "amount_ars": 6592809331.16,
+      "tech_amount_ars": 6531101731.16,
+      "awards": 24
+    },
+    {
+      "name": "Fevial SA",
+      "amount_ars": 5789078500.0,
+      "tech_amount_ars": 0,
+      "awards": 11
+    },
+    {
+      "name": "REDIMER S.A.",
+      "amount_ars": 5646427523.67,
+      "tech_amount_ars": 0,
+      "awards": 99
+    },
+    {
+      "name": "LINOTOL ARGENTINA SACCIF",
+      "amount_ars": 5623133500.0,
+      "tech_amount_ars": 0,
+      "awards": 9
     },
     {
       "name": "FRIGORIFICO ONETO Y CIA. SAIC",
@@ -96,10 +132,16 @@
       "awards": 4
     },
     {
-      "name": "REDIMER S.A.",
-      "amount_ars": 4650271152.43,
+      "name": "PRODMOBI S.A.",
+      "amount_ars": 4746802340.1,
       "tech_amount_ars": 0,
-      "awards": 64
+      "awards": 11
+    },
+    {
+      "name": "FAICSA S.A.",
+      "amount_ars": 4541748000.0,
+      "tech_amount_ars": 0,
+      "awards": 6
     },
     {
       "name": "FIVEMASA S.A.",
@@ -108,81 +150,54 @@
       "awards": 3
     },
     {
+      "name": "STORING INSUMOS MEDICOS S.R.L.",
+      "amount_ars": 3653966103.44,
+      "tech_amount_ars": 0,
+      "awards": 44
+    },
+    {
       "name": "Keko S.A.",
       "amount_ars": 3592917360.0,
       "tech_amount_ars": 0,
       "awards": 1
     },
     {
-      "name": "ARTFUL S.A.",
-      "amount_ars": 3504669688.39,
-      "tech_amount_ars": 0,
-      "awards": 41
-    },
-    {
-      "name": "BIOMÉRIEUX ARGENTINA SA",
-      "amount_ars": 2611859768.32,
-      "tech_amount_ars": 0,
-      "awards": 118
-    },
-    {
-      "name": "G Y C COMUNICACIONES S.A.",
-      "amount_ars": 2435836000.0,
-      "tech_amount_ars": 0,
-      "awards": 2
-    },
-    {
-      "name": "BIODIAGNOSTICO S.A.",
-      "amount_ars": 2416570928.59,
-      "tech_amount_ars": 0,
-      "awards": 531
-    },
-    {
-      "name": "DATASTAR ARGENTINA SA",
-      "amount_ars": 2371192005.0,
-      "tech_amount_ars": 2371192005.0,
-      "awards": 12
-    },
-    {
-      "name": "DROFAST S.R.L.",
-      "amount_ars": 2364148554.0,
-      "tech_amount_ars": 0,
-      "awards": 306
-    },
-    {
-      "name": "STORING INSUMOS MEDICOS S.R.L.",
-      "amount_ars": 2201888044.44,
-      "tech_amount_ars": 0,
-      "awards": 34
-    },
-    {
-      "name": "OCP TECH S.A.",
-      "amount_ars": 2141183757.3,
-      "tech_amount_ars": 2141183757.3,
-      "awards": 1
-    },
-    {
       "name": "TECNOLAB S.A.",
-      "amount_ars": 2052816188.8,
+      "amount_ars": 3583097476.48,
       "tech_amount_ars": 0,
-      "awards": 220
+      "awards": 343
     }
   ],
   "vendor_ranking_tech": [
     {
       "name": "SOFLEX SA",
-      "amount_ars": 6624000000.0,
-      "awards": 3
+      "amount_ars": 32550459200.0,
+      "awards": 14
     },
     {
       "name": "AVANZIT TECNOLOGÍA S.A.",
-      "amount_ars": 5288394156.16,
-      "awards": 18
+      "amount_ars": 6531101731.16,
+      "awards": 24
+    },
+    {
+      "name": "BINIT S.R.L.",
+      "amount_ars": 3091054560.0,
+      "awards": 8
     },
     {
       "name": "DATASTAR ARGENTINA SA",
-      "amount_ars": 2371192005.0,
-      "awards": 12
+      "amount_ars": 2968902141.0,
+      "awards": 13
+    },
+    {
+      "name": "TRANS INDUSTRIAS ELECTRONICAS S.A",
+      "amount_ars": 2724479130.0,
+      "awards": 18
+    },
+    {
+      "name": "FNET SYSTEM S.R.L.",
+      "amount_ars": 2386952000.0,
+      "awards": 2
     },
     {
       "name": "OCP TECH S.A.",
@@ -190,13 +205,18 @@
       "awards": 1
     },
     {
-      "name": "BINIT S.R.L.",
-      "amount_ars": 1876894560.0,
-      "awards": 5
+      "name": "Solar Insights SA",
+      "amount_ars": 1822878204.8,
+      "awards": 2
     },
     {
-      "name": "TRANS INDUSTRIAS ELECTRONICAS S.A",
-      "amount_ars": 1337608130.0,
+      "name": "NOVATECH SOLUTIONS SA",
+      "amount_ars": 1669380000.0,
+      "awards": 1
+    },
+    {
+      "name": "Stark Solution S.R.L.",
+      "amount_ars": 977600000.0,
       "awards": 3
     },
     {
@@ -210,9 +230,24 @@
       "awards": 2
     },
     {
-      "name": "Stark Solution S.R.L.",
-      "amount_ars": 812160000.0,
+      "name": "BIZLAND SAU",
+      "amount_ars": 827827550.0,
+      "awards": 6
+    },
+    {
+      "name": "VI - DA TEC SA",
+      "amount_ars": 678380000.0,
+      "awards": 5
+    },
+    {
+      "name": "Werden IT SAS",
+      "amount_ars": 576000000.0,
       "awards": 2
+    },
+    {
+      "name": "Quick Supplies SRL",
+      "amount_ars": 493373314.88,
+      "awards": 5
     },
     {
       "name": "Mariana Irene Albornoz",
@@ -220,74 +255,76 @@
       "awards": 1
     },
     {
-      "name": "Quick Supplies SRL",
-      "amount_ars": 484621666.1,
-      "awards": 2
+      "name": "Gabak System SA",
+      "amount_ars": 407700000.0,
+      "awards": 1
     },
     {
-      "name": "VI - DA TEC SA",
-      "amount_ars": 449380000.0,
+      "name": "Eleven IT S.A.",
+      "amount_ars": 376130000.0,
       "awards": 3
     },
     {
       "name": "UNIFY COMMUNICATIONS S.A.",
       "amount_ars": 371087712.0,
-      "awards": 5
-    },
-    {
-      "name": "DATCO S.A.",
-      "amount_ars": 320000000.0,
-      "awards": 1
-    },
-    {
-      "name": "G&L GROUP SA",
-      "amount_ars": 186189418.0,
-      "awards": 1
-    },
-    {
-      "name": "ATIX S.A.",
-      "amount_ars": 178300000.0,
-      "awards": 1
-    },
-    {
-      "name": "MBC DESARROLLOS SOCIEDAD DE RESPONSABILIDAD LIMITADA ",
-      "amount_ars": 139200000.0,
-      "awards": 2
-    },
-    {
-      "name": "DANAIDE S.A.",
-      "amount_ars": 105299040.0,
-      "awards": 1
-    },
-    {
-      "name": "COMPUSISTEM S.A.",
-      "amount_ars": 92114880.0,
-      "awards": 1
-    },
-    {
-      "name": "ZNET SOLUCIONES INFORMATICAS SRL",
-      "amount_ars": 85424165.97,
-      "awards": 1
+      "awards": 7
     }
   ],
   "audit_signals": {
     "method_breakdown_ars": {
-      "direct": 3729228577.33,
-      "open": 22291201556.71
+      "direct": 16333403526.1,
+      "open": 51227209950.58,
+      "limited": 235085386.0
     },
-    "direct_or_limited_share_pct": 14.33,
+    "direct_or_limited_share_pct": 24.44,
     "non_competitive_open_tenders": {
-      "count": 77,
-      "amount_ars": 22291201556.71,
-      "share_pct_of_tech": 85.67,
+      "count": 148,
+      "amount_ars": 51227209950.58,
+      "share_pct_of_tech": 75.56,
       "note": "Procesos formalmente públicos (procurementMethod=open) que BAC marca como sin competencia real (competitive=false), en compras de tecnología. BAC no publica numberOfTenderers/tenderers; esta es la única señal de competencia real que expone el propio publicador."
     },
     "vendor_concentration_by_organismo": [
+      {
+        "organismo": "SECRETARIA LEGAL Y TECNICA",
+        "top_vendor": "Facundo Adrian Ortiz Guerreiro",
+        "top_vendor_amount_ars": 2446500.0,
+        "organismo_tech_amount_ars": 2446500.0,
+        "top_vendor_share_pct": 100.0,
+        "vendors_count": 1,
+        "high_concentration": true
+      },
+      {
+        "organismo": "DIRECCIÓN GENERAL GESTIÓN ADMINISTRATIVA PENITENCIARIA",
+        "top_vendor": "SOFLEX SA",
+        "top_vendor_amount_ars": 8422779200.0,
+        "organismo_tech_amount_ars": 8422779200.0,
+        "top_vendor_share_pct": 100.0,
+        "vendors_count": 1,
+        "high_concentration": true
+      },
       {
         "organismo": "AGENCIA AMBIENTAL",
         "top_vendor": "ARQUISONIC SRL",
         "top_vendor_amount_ars": 54930854.0,
         "organismo_tech_amount_ars": 54930854.0,
+        "top_vendor_share_pct": 100.0,
+        "vendors_count": 1,
+        "high_concentration": true
+      },
+      {
+        "organismo": "Subsecretaria de Administracion de Bienes Inmuebles",
+        "top_vendor": "GESTIA SAS",
+        "top_vendor_amount_ars": 138600000.0,
+        "organismo_tech_amount_ars": 138600000.0,
+        "top_vendor_share_pct": 100.0,
+        "vendors_count": 1,
+        "high_concentration": true
+      },
+      {
+        "organismo": "Ministerio de Desarrollo Economico",
+        "top_vendor": "MEDIA SERVICIOS S.A.",
+        "top_vendor_amount_ars": 170000000.0,
+        "organismo_tech_amount_ars": 170000000.0,
         "top_vendor_share_pct": 100.0,
         "vendors_count": 1,
         "high_concentration": true
@@ -302,10 +339,10 @@
         "high_concentration": true
       },
       {
-        "organismo": "HTAL. PEDRO DE ELIZALDE",
-        "top_vendor": "Rosenblat Ezequiel",
-        "top_vendor_amount_ars": 3271562.0,
-        "organismo_tech_amount_ars": 3271562.0,
+        "organismo": "HTAL. FRANCISCO J.MUÑIZ",
+        "top_vendor": "DOCUMENT CONSULTING S.A.",
+        "top_vendor_amount_ars": 188100000.0,
+        "organismo_tech_amount_ars": 188100000.0,
         "top_vendor_share_pct": 100.0,
         "vendors_count": 1,
         "high_concentration": true
@@ -329,10 +366,46 @@
         "high_concentration": true
       },
       {
+        "organismo": "HTAL. ABEL ZUBIZARRETA",
+        "top_vendor": "GENETRICS S.A.",
+        "top_vendor_amount_ars": 11340000.0,
+        "organismo_tech_amount_ars": 11340000.0,
+        "top_vendor_share_pct": 100.0,
+        "vendors_count": 1,
+        "high_concentration": true
+      },
+      {
+        "organismo": "INSTITUTO PASTEUR",
+        "top_vendor": "MAINFRAME TECHNOLOGIES SAS",
+        "top_vendor_amount_ars": 7920000.0,
+        "organismo_tech_amount_ars": 7920000.0,
+        "top_vendor_share_pct": 100.0,
+        "vendors_count": 1,
+        "high_concentration": true
+      },
+      {
         "organismo": "MINISTERIO DE CULTURA",
         "top_vendor": "Twins Music S.R.L",
         "top_vendor_amount_ars": 7800000.0,
         "organismo_tech_amount_ars": 7800000.0,
+        "top_vendor_share_pct": 100.0,
+        "vendors_count": 1,
+        "high_concentration": true
+      },
+      {
+        "organismo": "DIR. GRAL CENTRO CULTURAL RECOLETA",
+        "top_vendor": "SERVICIOS GLOBALES DE INFORMATICA S.A.",
+        "top_vendor_amount_ars": 7624740.0,
+        "organismo_tech_amount_ars": 7624740.0,
+        "top_vendor_share_pct": 100.0,
+        "vendors_count": 1,
+        "high_concentration": true
+      },
+      {
+        "organismo": "DIR. GRAL. DE COMPRAS Y CONTRATACIONES",
+        "top_vendor": "NOSIS LABORATORIO DE INVESTIGACION Y DESARROLLO S.A.",
+        "top_vendor_amount_ars": 5209050.0,
+        "organismo_tech_amount_ars": 5209050.0,
         "top_vendor_share_pct": 100.0,
         "vendors_count": 1,
         "high_concentration": true
@@ -347,10 +420,10 @@
         "high_concentration": true
       },
       {
-        "organismo": "PROCURACION GENERAL DE LA CIUDAD",
-        "top_vendor": "MBC DESARROLLOS SOCIEDAD DE RESPONSABILIDAD LIMITADA ",
-        "top_vendor_amount_ars": 139200000.0,
-        "organismo_tech_amount_ars": 139200000.0,
+        "organismo": "MINISTERIO DE ESPACIO PUBLICO E HIGIENE URBANA",
+        "top_vendor": "TIARG S.A.",
+        "top_vendor_amount_ars": 43901226.0,
+        "organismo_tech_amount_ars": 43901226.0,
         "top_vendor_share_pct": 100.0,
         "vendors_count": 1,
         "high_concentration": true
@@ -383,12 +456,12 @@
         "high_concentration": true
       },
       {
-        "organismo": "Ministerio de Seguridad",
-        "top_vendor": "SOFLEX SA",
-        "top_vendor_amount_ars": 6624000000.0,
-        "organismo_tech_amount_ars": 6804452340.0,
-        "top_vendor_share_pct": 97.35,
-        "vendors_count": 3,
+        "organismo": "PROCURACION GENERAL DE LA CIUDAD",
+        "top_vendor": "MBC DESARROLLOS SOCIEDAD DE RESPONSABILIDAD LIMITADA ",
+        "top_vendor_amount_ars": 139200000.0,
+        "organismo_tech_amount_ars": 144322552.0,
+        "top_vendor_share_pct": 96.45,
+        "vendors_count": 2,
         "high_concentration": true
       },
       {
@@ -410,76 +483,76 @@
         "high_concentration": true
       },
       {
-        "organismo": "HTAL. BERNARDINO RIVADAVIA",
-        "top_vendor": "INFORMATICA PALMAR SRL",
-        "top_vendor_amount_ars": 2798000.0,
-        "organismo_tech_amount_ars": 3178300.0,
-        "top_vendor_share_pct": 88.03,
+        "organismo": "Ministerio de Seguridad",
+        "top_vendor": "SOFLEX SA",
+        "top_vendor_amount_ars": 24127680000.0,
+        "organismo_tech_amount_ars": 26695084340.0,
+        "top_vendor_share_pct": 90.38,
         "vendors_count": 4,
         "high_concentration": true
       },
       {
-        "organismo": "INSTITUTO DE ESTADISTICAS Y CENSOS DE LA CIUDAD AUTONOMA DE BUENOS AIRES",
-        "top_vendor": "ATIX S.A.",
-        "top_vendor_amount_ars": 178300000.0,
-        "organismo_tech_amount_ars": 204456620.0,
-        "top_vendor_share_pct": 87.21,
-        "vendors_count": 3,
+        "organismo": "HTAL. PEDRO DE ELIZALDE",
+        "top_vendor": "Rosenblat Ezequiel",
+        "top_vendor_amount_ars": 3271562.0,
+        "organismo_tech_amount_ars": 3638282.0,
+        "top_vendor_share_pct": 89.92,
+        "vendors_count": 2,
         "high_concentration": true
       },
       {
         "organismo": "HTAL.DONACION FRANCISCO SANTOJANNI",
-        "top_vendor": "ETHERLAB SAS",
-        "top_vendor_amount_ars": 833688.0,
-        "organismo_tech_amount_ars": 1127073.0,
-        "top_vendor_share_pct": 73.97,
-        "vendors_count": 2,
+        "top_vendor": "GENETRICS S.A.",
+        "top_vendor_amount_ars": 15795000.0,
+        "organismo_tech_amount_ars": 19781261.4,
+        "top_vendor_share_pct": 79.85,
+        "vendors_count": 7,
+        "high_concentration": true
+      },
+      {
+        "organismo": "HTAL. BERNARDINO RIVADAVIA",
+        "top_vendor": "INFORMATICA PALMAR SRL",
+        "top_vendor_amount_ars": 1399000.0,
+        "organismo_tech_amount_ars": 1779300.0,
+        "top_vendor_share_pct": 78.63,
+        "vendors_count": 4,
         "high_concentration": true
       },
       {
         "organismo": "MINISTERIO DE EDUCACION",
         "top_vendor": "VI - DA TEC SA",
-        "top_vendor_amount_ars": 449380000.0,
-        "organismo_tech_amount_ars": 631855468.43,
-        "top_vendor_share_pct": 71.12,
-        "vendors_count": 14,
+        "top_vendor_amount_ars": 678380000.0,
+        "organismo_tech_amount_ars": 885291398.43,
+        "top_vendor_share_pct": 76.63,
+        "vendors_count": 17,
+        "high_concentration": true
+      },
+      {
+        "organismo": "HTAL. PARMENIO PIÑERO",
+        "top_vendor": "GENETRICS S.A.",
+        "top_vendor_amount_ars": 44222000.0,
+        "organismo_tech_amount_ars": 58062793.75,
+        "top_vendor_share_pct": 76.16,
+        "vendors_count": 3,
         "high_concentration": true
       },
       {
         "organismo": "Agencia Gubernamental de Control",
         "top_vendor": "BINIT S.R.L.",
-        "top_vendor_amount_ars": 1876894560.0,
-        "organismo_tech_amount_ars": 2757979560.0,
-        "top_vendor_share_pct": 68.05,
+        "top_vendor_amount_ars": 2689054560.0,
+        "organismo_tech_amount_ars": 3876579560.0,
+        "top_vendor_share_pct": 69.37,
         "vendors_count": 3,
         "high_concentration": true
       },
       {
-        "organismo": "HTAL. PARMENIO PIÑERO",
-        "top_vendor": "TECNOIMAGEN S.A.",
-        "top_vendor_amount_ars": 11860793.75,
-        "organismo_tech_amount_ars": 19482793.75,
-        "top_vendor_share_pct": 60.88,
+        "organismo": "HTAL. COSME ARGERICH",
+        "top_vendor": "SERVICIOS GLOBALES DE INFORMATICA S.A.",
+        "top_vendor_amount_ars": 1225300.0,
+        "organismo_tech_amount_ars": 1879475.0,
+        "top_vendor_share_pct": 65.19,
         "vendors_count": 2,
         "high_concentration": true
-      },
-      {
-        "organismo": "Ministerio de Movilidad e Infraestructura",
-        "top_vendor": "DATASTAR ARGENTINA SA",
-        "top_vendor_amount_ars": 46781280.0,
-        "organismo_tech_amount_ars": 77246280.0,
-        "top_vendor_share_pct": 60.56,
-        "vendors_count": 2,
-        "high_concentration": true
-      },
-      {
-        "organismo": "ADMINIST. GUBERNAMENTAL DE INGRESOS PUBLICOS",
-        "top_vendor": "Quick Supplies SRL",
-        "top_vendor_amount_ars": 484621666.1,
-        "organismo_tech_amount_ars": 846840022.19,
-        "top_vendor_share_pct": 57.23,
-        "vendors_count": 7,
-        "high_concentration": false
       },
       {
         "organismo": "HTAL. JOSE M.RAMOS MEJIA",
@@ -488,6 +561,15 @@
         "organismo_tech_amount_ars": 12796670.0,
         "top_vendor_share_pct": 50.77,
         "vendors_count": 2,
+        "high_concentration": false
+      },
+      {
+        "organismo": "Ministerio de Movilidad e Infraestructura",
+        "top_vendor": "ELECTRO CARGA S.R.L.",
+        "top_vendor_amount_ars": 68047714.0,
+        "organismo_tech_amount_ars": 145293994.0,
+        "top_vendor_share_pct": 46.83,
+        "vendors_count": 3,
         "high_concentration": false
       },
       {
@@ -500,46 +582,48 @@
         "high_concentration": false
       },
       {
+        "organismo": "INSTITUTO DE ESTADISTICAS Y CENSOS DE LA CIUDAD AUTONOMA DE BUENOS AIRES",
+        "top_vendor": "NUBI2 S.A.S. ",
+        "top_vendor_amount_ars": 235085386.0,
+        "organismo_tech_amount_ars": 553542006.0,
+        "top_vendor_share_pct": 42.47,
+        "vendors_count": 5,
+        "high_concentration": false
+      },
+      {
         "organismo": "AGENCIA SISTEMAS DE INFORMACION",
         "top_vendor": "AVANZIT TECNOLOGÍA S.A.",
-        "top_vendor_amount_ars": 5287923082.5,
-        "organismo_tech_amount_ars": 13720430438.17,
-        "top_vendor_share_pct": 38.54,
-        "vendors_count": 13,
+        "top_vendor_amount_ars": 6275923082.5,
+        "organismo_tech_amount_ars": 18106198069.77,
+        "top_vendor_share_pct": 34.66,
+        "vendors_count": 19,
+        "high_concentration": false
+      },
+      {
+        "organismo": "JEFATURA DE GABINETE DE MINISTROS",
+        "top_vendor": "Solar Insights SA",
+        "top_vendor_amount_ars": 1822878204.8,
+        "organismo_tech_amount_ars": 5424805754.8,
+        "top_vendor_share_pct": 33.6,
+        "vendors_count": 6,
+        "high_concentration": false
+      },
+      {
+        "organismo": "ADMINIST. GUBERNAMENTAL DE INGRESOS PUBLICOS",
+        "top_vendor": "Quick Supplies SRL",
+        "top_vendor_amount_ars": 493373314.88,
+        "organismo_tech_amount_ars": 2070875356.03,
+        "top_vendor_share_pct": 23.82,
+        "vendors_count": 15,
         "high_concentration": false
       }
     ],
     "possible_fractionation": {
-      "awards": [
-        {
-          "organismo": "MINISTERIO DE EDUCACION",
-          "vendor": "VI - DA TEC SA",
-          "awards_count": 3,
-          "total_amount_ars": 449380000.0,
-          "date_from": "2026-05-29",
-          "date_to": "2026-06-26",
-          "window_days": 28
-        }
-      ],
+      "awards": [],
       "note": "Organismo + proveedor con 3 o más adjudicaciones directas o de contratación limitada en un lapso de hasta 90 días, en compras de tecnología. No implica que se haya superado un umbral legal específico (ese dato no está en el dataset) — es un disparador para revisión manual de posible fraccionamiento."
     },
     "repeat_winner_across_organismos": {
-      "vendors": [
-        {
-          "vendor": "GENETRICS S.A.",
-          "organismos_count": 3,
-          "organismos": [
-            "HTAL. DALMACIO VELEZ SARSFIELD",
-            "HTAL. PARMENIO PIÑERO",
-            "HTAL. RAMON SARDA"
-          ],
-          "awards_count": 3,
-          "total_amount_ars": 42872000.0,
-          "date_from": "2026-05-13",
-          "date_to": "2026-07-15",
-          "window_days": 63
-        }
-      ],
+      "vendors": [],
       "note": "Proveedor con adjudicaciones directas o de contratación limitada en 3 o más organismos distintos en un lapso de hasta 90 días, en compras de tecnología. Un proveedor legítimo puede ganar en múltiples organismos por capacidad real — esto no prueba irregularidad, es un disparador para revisar si hay un proveedor recurrente/potencialmente favorecido a nivel ciudad."
     },
     "recurring_direct_pairs": {
@@ -547,26 +631,42 @@
         {
           "organismo": "Agencia Gubernamental de Control",
           "vendor": "BINIT S.R.L.",
-          "awards_count": 4,
-          "total_amount_ars": 1149660000.0,
+          "awards_count": 5,
+          "total_amount_ars": 1961820000.0,
           "date_from": "2026-01-29",
-          "date_to": "2026-06-26"
+          "date_to": "2026-07-29"
         },
         {
           "organismo": "MINISTERIO DE EDUCACION",
           "vendor": "VI - DA TEC SA",
-          "awards_count": 3,
-          "total_amount_ars": 449380000.0,
+          "awards_count": 4,
+          "total_amount_ars": 678380000.0,
           "date_from": "2026-05-29",
-          "date_to": "2026-06-26"
+          "date_to": "2026-10-13"
         },
         {
           "organismo": "Agencia Gubernamental de Control",
           "vendor": "Stark Solution S.R.L.",
-          "awards_count": 2,
-          "total_amount_ars": 812160000.0,
+          "awards_count": 3,
+          "total_amount_ars": 977600000.0,
           "date_from": "2026-05-08",
-          "date_to": "2026-05-21"
+          "date_to": "2026-10-01"
+        },
+        {
+          "organismo": "Agencia Gubernamental de Control",
+          "vendor": "GEOTARGET S.A.",
+          "awards_count": 2,
+          "total_amount_ars": 209925000.0,
+          "date_from": "2026-05-21",
+          "date_to": "2026-08-05"
+        },
+        {
+          "organismo": "HTAL. PARMENIO PIÑERO",
+          "vendor": "GENETRICS S.A.",
+          "awards_count": 2,
+          "total_amount_ars": 44222000.0,
+          "date_from": "2026-07-15",
+          "date_to": "2026-10-01"
         },
         {
           "organismo": "MINISTERIO DE EDUCACION",
@@ -589,6 +689,102 @@
     }
   },
   "tender_index": {
+    "101-3518-CME26": {
+      "organismo": "SECRETARIA LEGAL Y TECNICA",
+      "method": "direct",
+      "competitive": false,
+      "amount_ars": 2446500.0,
+      "awards_count": 2,
+      "suppliers": [
+        "Facundo Adrian Ortiz Guerreiro"
+      ],
+      "tech_source": "palabra_clave",
+      "monto_reconstruido_ars": 2446500.0
+    },
+    "2051-0191-LPU26": {
+      "organismo": "JEFATURA DE GABINETE DE MINISTROS",
+      "method": "open",
+      "competitive": false,
+      "amount_ars": 827827550.0,
+      "awards_count": 4,
+      "suppliers": [
+        "BIZLAND SAU"
+      ],
+      "tech_source": "catalogo+palabra_clave",
+      "monto_reconstruido_ars": 827827550.0
+    },
+    "2051-0293-LPU26": {
+      "organismo": "JEFATURA DE GABINETE DE MINISTROS",
+      "method": "open",
+      "competitive": false,
+      "amount_ars": 576000000.0,
+      "awards_count": 2,
+      "suppliers": [
+        "Werden IT SAS"
+      ],
+      "tech_source": "catalogo+palabra_clave",
+      "monto_reconstruido_ars": 576000000.0
+    },
+    "2051-0387-LPU26": {
+      "organismo": "JEFATURA DE GABINETE DE MINISTROS",
+      "method": "open",
+      "competitive": false,
+      "amount_ars": 126720000.0,
+      "awards_count": 1,
+      "suppliers": [
+        "AMERICA VIRTUAL SA"
+      ],
+      "tech_source": "catalogo+palabra_clave",
+      "monto_reconstruido_ars": 126720000.0
+    },
+    "2051-0661-LPU26": {
+      "organismo": "JEFATURA DE GABINETE DE MINISTROS",
+      "method": "open",
+      "competitive": false,
+      "amount_ars": 1822878204.8,
+      "awards_count": 2,
+      "suppliers": [
+        "Solar Insights SA"
+      ],
+      "tech_source": "catalogo+palabra_clave",
+      "monto_reconstruido_ars": 1822878204.8
+    },
+    "2051-0753-CDI26": {
+      "organismo": "JEFATURA DE GABINETE DE MINISTROS",
+      "method": "direct",
+      "competitive": false,
+      "amount_ars": 402000000.0,
+      "awards_count": 2,
+      "suppliers": [
+        "BINIT S.R.L."
+      ],
+      "tech_source": "catalogo+palabra_clave",
+      "monto_reconstruido_ars": 402000000.0
+    },
+    "2051-0784-CDI26": {
+      "organismo": "JEFATURA DE GABINETE DE MINISTROS",
+      "method": "direct",
+      "competitive": false,
+      "amount_ars": 1669380000.0,
+      "awards_count": 1,
+      "suppliers": [
+        "NOVATECH SOLUTIONS SA"
+      ],
+      "tech_source": "catalogo+palabra_clave",
+      "monto_reconstruido_ars": 1669380000.0
+    },
+    "2624-0005-LPR26": {
+      "organismo": "INSTITUTO DE ESTADISTICAS Y CENSOS DE LA CIUDAD AUTONOMA DE BUENOS AIRES",
+      "method": "limited",
+      "competitive": false,
+      "amount_ars": 235085386.0,
+      "awards_count": 1,
+      "suppliers": [
+        "NUBI2 S.A.S. "
+      ],
+      "tech_source": "catalogo+palabra_clave",
+      "monto_reconstruido_ars": 235085386.0
+    },
     "2624-0351-CDI26": {
       "organismo": "INSTITUTO DE ESTADISTICAS Y CENSOS DE LA CIUDAD AUTONOMA DE BUENOS AIRES",
       "method": "direct",
@@ -613,6 +809,18 @@
       "tech_source": "catalogo+palabra_clave",
       "monto_reconstruido_ars": 2320000.0
     },
+    "2624-0843-CDI26": {
+      "organismo": "INSTITUTO DE ESTADISTICAS Y CENSOS DE LA CIUDAD AUTONOMA DE BUENOS AIRES",
+      "method": "direct",
+      "competitive": false,
+      "amount_ars": 114000000.0,
+      "awards_count": 1,
+      "suppliers": [
+        "TIARG S.A."
+      ],
+      "tech_source": "catalogo+palabra_clave",
+      "monto_reconstruido_ars": 114000000.0
+    },
     "2624-1349-CME26": {
       "organismo": "INSTITUTO DE ESTADISTICAS Y CENSOS DE LA CIUDAD AUTONOMA DE BUENOS AIRES",
       "method": "direct",
@@ -624,6 +832,19 @@
       ],
       "tech_source": "catalogo+palabra_clave",
       "monto_reconstruido_ars": 23836620.0
+    },
+    "2630-0747-CDI26": {
+      "organismo": "DIRECCIÓN GENERAL GESTIÓN ADMINISTRATIVA PENITENCIARIA",
+      "method": "direct",
+      "competitive": false,
+      "amount_ars": 8422779200.0,
+      "awards_count": 5,
+      "suppliers": [
+        "SOFLEX SA"
+      ],
+      "amount_usd": 5630200.0,
+      "tech_source": "catalogo",
+      "monto_reconstruido_ars": 8422779200.0
     },
     "3125-0353-CDI26": {
       "organismo": "Ministerio de Movilidad e Infraestructura",
@@ -649,6 +870,18 @@
       "amount_usd": 22500.0,
       "tech_source": "catalogo+palabra_clave",
       "monto_reconstruido_ars": 30465000.0
+    },
+    "3125-0718-LPU26": {
+      "organismo": "Ministerio de Movilidad e Infraestructura",
+      "method": "open",
+      "competitive": false,
+      "amount_ars": 68047714.0,
+      "awards_count": 1,
+      "suppliers": [
+        "ELECTRO CARGA S.R.L."
+      ],
+      "tech_source": "catalogo+palabra_clave",
+      "monto_reconstruido_ars": 68047714.0
     },
     "3163-0562-CDI26": {
       "organismo": "AGENCIA AMBIENTAL",
@@ -758,6 +991,66 @@
       "tech_source": "catalogo+palabra_clave",
       "monto_reconstruido_ars": 423000000.0
     },
+    "3181-0752-CDI26": {
+      "organismo": "Agencia Gubernamental de Control",
+      "method": "direct",
+      "competitive": false,
+      "amount_ars": 812160000.0,
+      "awards_count": 1,
+      "suppliers": [
+        "BINIT S.R.L."
+      ],
+      "tech_source": "catalogo+palabra_clave",
+      "monto_reconstruido_ars": 812160000.0
+    },
+    "3181-0762-CDI26": {
+      "organismo": "Agencia Gubernamental de Control",
+      "method": "direct",
+      "competitive": false,
+      "amount_ars": 141000000.0,
+      "awards_count": 1,
+      "suppliers": [
+        "GEOTARGET S.A."
+      ],
+      "tech_source": "catalogo+palabra_clave",
+      "monto_reconstruido_ars": 141000000.0
+    },
+    "3181-1156-CDI26": {
+      "organismo": "Agencia Gubernamental de Control",
+      "method": "direct",
+      "competitive": false,
+      "amount_ars": 165440000.0,
+      "awards_count": 1,
+      "suppliers": [
+        "Stark Solution S.R.L."
+      ],
+      "tech_source": "catalogo+palabra_clave",
+      "monto_reconstruido_ars": 165440000.0
+    },
+    "3188-0963-CDI26": {
+      "organismo": "Subsecretaria de Administracion de Bienes Inmuebles",
+      "method": "direct",
+      "competitive": false,
+      "amount_ars": 138600000.0,
+      "awards_count": 1,
+      "suppliers": [
+        "GESTIA SAS"
+      ],
+      "tech_source": "catalogo",
+      "monto_reconstruido_ars": 138600000.0
+    },
+    "3191-1191-CDI26": {
+      "organismo": "Ministerio de Desarrollo Economico",
+      "method": "direct",
+      "competitive": false,
+      "amount_ars": 170000000.0,
+      "awards_count": 1,
+      "suppliers": [
+        "MEDIA SERVICIOS S.A."
+      ],
+      "tech_source": "palabra_clave",
+      "monto_reconstruido_ars": 170000000.0
+    },
     "3202-0363-LPU26": {
       "organismo": "Ministerio de Seguridad",
       "method": "open",
@@ -769,6 +1062,30 @@
       ],
       "tech_source": "catalogo+palabra_clave",
       "monto_reconstruido_ars": 75153300.0
+    },
+    "3202-0526-LPU26": {
+      "organismo": "Ministerio de Seguridad",
+      "method": "open",
+      "competitive": false,
+      "amount_ars": 17503680000.0,
+      "awards_count": 6,
+      "suppliers": [
+        "SOFLEX SA"
+      ],
+      "tech_source": "catalogo+palabra_clave",
+      "monto_reconstruido_ars": 17503680000.0
+    },
+    "3202-0536-LPU26": {
+      "organismo": "Ministerio de Seguridad",
+      "method": "open",
+      "competitive": false,
+      "amount_ars": 2386952000.0,
+      "awards_count": 2,
+      "suppliers": [
+        "FNET SYSTEM S.R.L."
+      ],
+      "tech_source": "catalogo",
+      "monto_reconstruido_ars": 2386952000.0
     },
     "3202-1965-CDI25": {
       "organismo": "Ministerio de Seguridad",
@@ -818,6 +1135,18 @@
       "tech_source": "palabra_clave",
       "monto_reconstruido_ars": 654175.0
     },
+    "412-3024-CME26": {
+      "organismo": "HTAL. COSME ARGERICH",
+      "method": "direct",
+      "competitive": false,
+      "amount_ars": 1225300.0,
+      "awards_count": 1,
+      "suppliers": [
+        "SERVICIOS GLOBALES DE INFORMATICA S.A."
+      ],
+      "tech_source": "palabra_clave",
+      "monto_reconstruido_ars": 1225300.0
+    },
     "414-0407-LPU26": {
       "organismo": "HTAL. MARIA CURIE",
       "method": "open",
@@ -834,13 +1163,25 @@
       "organismo": "HTAL. MARIA CURIE",
       "method": "open",
       "competitive": false,
-      "amount_ars": 529400.0,
+      "amount_ars": 264700.0,
       "awards_count": 1,
       "suppliers": [
         "ID GROUP S.A."
       ],
       "tech_source": "palabra_clave",
       "monto_reconstruido_ars": 529400.0
+    },
+    "416-3376-CME26": {
+      "organismo": "HTAL. CARLOS G. DURAND",
+      "method": "direct",
+      "competitive": false,
+      "amount_ars": 653202.0,
+      "awards_count": 1,
+      "suppliers": [
+        "ID GROUP S.A."
+      ],
+      "tech_source": "palabra_clave",
+      "monto_reconstruido_ars": 653202.0
     },
     "417-1515-CME26": {
       "organismo": "HTAL. PEDRO DE ELIZALDE",
@@ -853,6 +1194,18 @@
       ],
       "tech_source": "palabra_clave",
       "monto_reconstruido_ars": 3271562.0
+    },
+    "417-3949-CME26": {
+      "organismo": "HTAL. PEDRO DE ELIZALDE",
+      "method": "direct",
+      "competitive": false,
+      "amount_ars": 366720.0,
+      "awards_count": 2,
+      "suppliers": [
+        "PAPELERA EP S.R.L."
+      ],
+      "tech_source": "palabra_clave",
+      "monto_reconstruido_ars": 366720.0
     },
     "420-0098-LPU26": {
       "organismo": "HTAL. RICARDO GUTIERREZ",
@@ -878,6 +1231,18 @@
       "tech_source": "palabra_clave",
       "monto_reconstruido_ars": 407880.0
     },
+    "423-1285-LPU26": {
+      "organismo": "HTAL. FRANCISCO J.MUÑIZ",
+      "method": "open",
+      "competitive": false,
+      "amount_ars": 188100000.0,
+      "awards_count": 1,
+      "suppliers": [
+        "DOCUMENT CONSULTING S.A."
+      ],
+      "tech_source": "catalogo",
+      "monto_reconstruido_ars": 188100000.0
+    },
     "426-0168-CDI26": {
       "organismo": "HTAL. PARMENIO PIÑERO",
       "method": "direct",
@@ -901,6 +1266,30 @@
       ],
       "tech_source": "catalogo+palabra_clave",
       "monto_reconstruido_ars": 7622000.0
+    },
+    "426-3481-CME26": {
+      "organismo": "HTAL. PARMENIO PIÑERO",
+      "method": "direct",
+      "competitive": false,
+      "amount_ars": 36600000.0,
+      "awards_count": 1,
+      "suppliers": [
+        "GENETRICS S.A."
+      ],
+      "tech_source": "catalogo+palabra_clave",
+      "monto_reconstruido_ars": 36600000.0
+    },
+    "426-3745-CME26": {
+      "organismo": "HTAL. PARMENIO PIÑERO",
+      "method": "direct",
+      "competitive": false,
+      "amount_ars": 1980000.0,
+      "awards_count": 1,
+      "suppliers": [
+        "Guillermo Miguel  Garone"
+      ],
+      "tech_source": "palabra_clave",
+      "monto_reconstruido_ars": 1980000.0
     },
     "430-1185-CME26": {
       "organismo": "HTAL. JOSE M.RAMOS MEJIA",
@@ -944,13 +1333,39 @@
       "organismo": "HTAL. BERNARDINO RIVADAVIA",
       "method": "direct",
       "competitive": false,
-      "amount_ars": 2798000.0,
+      "amount_ars": 1399000.0,
       "awards_count": 1,
       "suppliers": [
         "INFORMATICA PALMAR SRL"
       ],
       "tech_source": "palabra_clave",
       "monto_reconstruido_ars": 2798000.0
+    },
+    "434-1075-CDI26": {
+      "organismo": "HTAL.DONACION FRANCISCO SANTOJANNI",
+      "method": "direct",
+      "competitive": false,
+      "amount_ars": 2502788.4,
+      "awards_count": 4,
+      "suppliers": [
+        "Héctor Gonzalo Alcántara",
+        "ICAP S.A.",
+        "SERVICIOS INTEGRALES LOGISTICOS S.A."
+      ],
+      "tech_source": "palabra_clave",
+      "monto_reconstruido_ars": 2502788.4
+    },
+    "434-1467-LPU26": {
+      "organismo": "HTAL.DONACION FRANCISCO SANTOJANNI",
+      "method": "open",
+      "competitive": false,
+      "amount_ars": 15795000.0,
+      "awards_count": 1,
+      "suppliers": [
+        "GENETRICS S.A."
+      ],
+      "tech_source": "catalogo+palabra_clave",
+      "monto_reconstruido_ars": 15795000.0
     },
     "434-1539-CME26": {
       "organismo": "HTAL.DONACION FRANCISCO SANTOJANNI",
@@ -964,6 +1379,18 @@
       ],
       "tech_source": "palabra_clave",
       "monto_reconstruido_ars": 1127073.0
+    },
+    "434-2666-CME26": {
+      "organismo": "HTAL.DONACION FRANCISCO SANTOJANNI",
+      "method": "direct",
+      "competitive": false,
+      "amount_ars": 356400.0,
+      "awards_count": 1,
+      "suppliers": [
+        "PAPELERA EP S.R.L."
+      ],
+      "tech_source": "palabra_clave",
+      "monto_reconstruido_ars": 356400.0
     },
     "435-0897-LPU26": {
       "organismo": "HTAL. RAMON SARDA",
@@ -1001,6 +1428,30 @@
       "tech_source": "catalogo+palabra_clave",
       "monto_reconstruido_ars": 23250000.0
     },
+    "441-3260-CME26": {
+      "organismo": "HTAL. ABEL ZUBIZARRETA",
+      "method": "direct",
+      "competitive": false,
+      "amount_ars": 11340000.0,
+      "awards_count": 1,
+      "suppliers": [
+        "GENETRICS S.A."
+      ],
+      "tech_source": "catalogo+palabra_clave",
+      "monto_reconstruido_ars": 11340000.0
+    },
+    "445-0913-CDI26": {
+      "organismo": "INSTITUTO PASTEUR",
+      "method": "direct",
+      "competitive": false,
+      "amount_ars": 7920000.0,
+      "awards_count": 1,
+      "suppliers": [
+        "MAINFRAME TECHNOLOGIES SAS"
+      ],
+      "tech_source": "catalogo+palabra_clave",
+      "monto_reconstruido_ars": 7920000.0
+    },
     "500-1392-CME26": {
       "organismo": "MINISTERIO DE CULTURA",
       "method": "direct",
@@ -1012,6 +1463,18 @@
       ],
       "tech_source": "catalogo+palabra_clave",
       "monto_reconstruido_ars": 7800000.0
+    },
+    "535-3190-CME26": {
+      "organismo": "DIR. GRAL CENTRO CULTURAL RECOLETA",
+      "method": "direct",
+      "competitive": false,
+      "amount_ars": 7624740.0,
+      "awards_count": 1,
+      "suppliers": [
+        "SERVICIOS GLOBALES DE INFORMATICA S.A."
+      ],
+      "tech_source": "palabra_clave",
+      "monto_reconstruido_ars": 7624740.0
     },
     "541-1504-CME26": {
       "organismo": "ENTE AUTARQUICO TEATRO COLON",
@@ -1049,6 +1512,18 @@
       "tech_source": "catalogo",
       "monto_reconstruido_ars": 30600000.0
     },
+    "623-2687-CME26": {
+      "organismo": "DIR. GRAL. DE COMPRAS Y CONTRATACIONES",
+      "method": "direct",
+      "competitive": false,
+      "amount_ars": 5209050.0,
+      "awards_count": 1,
+      "suppliers": [
+        "NOSIS LABORATORIO DE INVESTIGACION Y DESARROLLO S.A."
+      ],
+      "tech_source": "catalogo+palabra_clave",
+      "monto_reconstruido_ars": 5209050.0
+    },
     "6638-0289-CDI26": {
       "organismo": "D.G. UNIDAD INFORMATICA DE ADMIN. FIN",
       "method": "direct",
@@ -1060,6 +1535,18 @@
       ],
       "tech_source": "catalogo+palabra_clave",
       "monto_reconstruido_ars": 24120000.0
+    },
+    "7162-3345-CME26": {
+      "organismo": "MINISTERIO DE ESPACIO PUBLICO E HIGIENE URBANA",
+      "method": "direct",
+      "competitive": false,
+      "amount_ars": 43901226.0,
+      "awards_count": 1,
+      "suppliers": [
+        "TIARG S.A."
+      ],
+      "tech_source": "catalogo",
+      "monto_reconstruido_ars": 43901226.0
     },
     "7192-0119-CME26": {
       "organismo": "MINISTERIO DE EDUCACION",
@@ -1184,6 +1671,30 @@
       "tech_source": "catalogo+palabra_clave",
       "monto_reconstruido_ars": 3262453.43
     },
+    "7192-1074-CDI26": {
+      "organismo": "MINISTERIO DE EDUCACION",
+      "method": "direct",
+      "competitive": false,
+      "amount_ars": 13310000.0,
+      "awards_count": 1,
+      "suppliers": [
+        "Nawaiam SA"
+      ],
+      "tech_source": "catalogo+palabra_clave",
+      "monto_reconstruido_ars": 13310000.0
+    },
+    "7192-1133-LPU26": {
+      "organismo": "MINISTERIO DE EDUCACION",
+      "method": "open",
+      "competitive": false,
+      "amount_ars": 2568000.0,
+      "awards_count": 2,
+      "suppliers": [
+        "Paulo Emilio Fernandez"
+      ],
+      "tech_source": "palabra_clave",
+      "monto_reconstruido_ars": 2568000.0
+    },
     "7192-1151-CME26": {
       "organismo": "MINISTERIO DE EDUCACION",
       "method": "direct",
@@ -1196,6 +1707,18 @@
       ],
       "tech_source": "palabra_clave",
       "monto_reconstruido_ars": 2828114.0
+    },
+    "7192-1168-CDI26": {
+      "organismo": "MINISTERIO DE EDUCACION",
+      "method": "direct",
+      "competitive": false,
+      "amount_ars": 229000000.0,
+      "awards_count": 2,
+      "suppliers": [
+        "VI - DA TEC SA"
+      ],
+      "tech_source": "catalogo+palabra_clave",
+      "monto_reconstruido_ars": 229000000.0
     },
     "7192-1338-CME26": {
       "organismo": "MINISTERIO DE EDUCACION",
@@ -1210,6 +1733,30 @@
       "tech_source": "palabra_clave",
       "monto_reconstruido_ars": 10664500.0
     },
+    "7192-2609-CME26": {
+      "organismo": "MINISTERIO DE EDUCACION",
+      "method": "direct",
+      "competitive": false,
+      "amount_ars": 1500000.0,
+      "awards_count": 1,
+      "suppliers": [
+        "PAPELERA PERGAMINO S.A.I.C.A."
+      ],
+      "tech_source": "palabra_clave",
+      "monto_reconstruido_ars": 1500000.0
+    },
+    "7192-2872-CME26": {
+      "organismo": "MINISTERIO DE EDUCACION",
+      "method": "direct",
+      "competitive": false,
+      "amount_ars": 7057930.0,
+      "awards_count": 1,
+      "suppliers": [
+        "Animari SA"
+      ],
+      "tech_source": "catalogo+palabra_clave",
+      "monto_reconstruido_ars": 7057930.0
+    },
     "730-0128-CDI26": {
       "organismo": "PROCURACION GENERAL DE LA CIUDAD",
       "method": "direct",
@@ -1221,6 +1768,18 @@
       ],
       "tech_source": "catalogo+palabra_clave",
       "monto_reconstruido_ars": 139200000.0
+    },
+    "730-2319-CME26": {
+      "organismo": "PROCURACION GENERAL DE LA CIUDAD",
+      "method": "direct",
+      "competitive": false,
+      "amount_ars": 5122552.0,
+      "awards_count": 2,
+      "suppliers": [
+        "G&L GROUP SA"
+      ],
+      "tech_source": "catalogo",
+      "monto_reconstruido_ars": 5122552.0
     },
     "7304-0042-CDI26": {
       "organismo": "DIRECCION GENERAL PROMOCION DEL LIBRO, BIBILIOTECAS Y LA CULTURA",
@@ -1362,18 +1921,30 @@
       "tech_source": "catalogo+palabra_clave",
       "monto_reconstruido_ars": 5287923082.5
     },
+    "8056-0674-LPU26": {
+      "organismo": "AGENCIA SISTEMAS DE INFORMACION",
+      "method": "open",
+      "competitive": false,
+      "amount_ars": 1386871000.0,
+      "awards_count": 12,
+      "suppliers": [
+        "TRANS INDUSTRIAS ELECTRONICAS S.A"
+      ],
+      "tech_source": "catalogo+palabra_clave",
+      "monto_reconstruido_ars": 1386871000.0
+    },
     "8056-0726-LPU26": {
       "organismo": "AGENCIA SISTEMAS DE INFORMACION",
       "method": "open",
       "competitive": false,
-      "amount_ars": 26294268.0,
-      "awards_count": 1,
+      "amount_ars": 285899598.6,
+      "awards_count": 7,
       "suppliers": [
         "ICAP S.A."
       ],
-      "amount_usd": 18876.0,
+      "amount_usd": 205240.2,
       "tech_source": "catalogo+palabra_clave",
-      "monto_reconstruido_ars": 26294268.0
+      "monto_reconstruido_ars": 285899598.6
     },
     "8056-0835-LPU26": {
       "organismo": "AGENCIA SISTEMAS DE INFORMACION",
@@ -1387,6 +1958,18 @@
       "amount_usd": 695100.0,
       "tech_source": "catalogo+palabra_clave",
       "monto_reconstruido_ars": 998511150.0
+    },
+    "8056-0915-LPU26": {
+      "organismo": "AGENCIA SISTEMAS DE INFORMACION",
+      "method": "open",
+      "competitive": false,
+      "amount_ars": 407700000.0,
+      "awards_count": 1,
+      "suppliers": [
+        "Gabak System SA"
+      ],
+      "tech_source": "catalogo",
+      "monto_reconstruido_ars": 407700000.0
     },
     "8056-0955-LPU26": {
       "organismo": "AGENCIA SISTEMAS DE INFORMACION",
@@ -1414,6 +1997,18 @@
       "tech_source": "catalogo",
       "monto_reconstruido_ars": 866480850.0
     },
+    "8056-1125-LPU26": {
+      "organismo": "AGENCIA SISTEMAS DE INFORMACION",
+      "method": "open",
+      "competitive": false,
+      "amount_ars": 134040000.0,
+      "awards_count": 1,
+      "suppliers": [
+        "DELOITTE & CO. S.A."
+      ],
+      "tech_source": "catalogo+palabra_clave",
+      "monto_reconstruido_ars": 134040000.0
+    },
     "8056-1137-LPU26": {
       "organismo": "AGENCIA SISTEMAS DE INFORMACION",
       "method": "open",
@@ -1426,6 +2021,81 @@
       "amount_usd": 318760.0,
       "tech_source": "catalogo+palabra_clave",
       "monto_reconstruido_ars": 471127280.0
+    },
+    "8056-1278-LPU26": {
+      "organismo": "AGENCIA SISTEMAS DE INFORMACION",
+      "method": "open",
+      "competitive": false,
+      "amount_ars": 53400.0,
+      "awards_count": 1,
+      "suppliers": [
+        "ATAWAY S.A."
+      ],
+      "tech_source": "catalogo+palabra_clave",
+      "monto_reconstruido_ars": 53400.0
+    },
+    "8056-1288-LPU26": {
+      "organismo": "AGENCIA SISTEMAS DE INFORMACION",
+      "method": "open",
+      "competitive": false,
+      "amount_ars": 274722240.0,
+      "awards_count": 1,
+      "suppliers": [
+        "TELECOM ARGENTINA S.A."
+      ],
+      "tech_source": "catalogo",
+      "monto_reconstruido_ars": 274722240.0
+    },
+    "8056-1417-LPU26": {
+      "organismo": "AGENCIA SISTEMAS DE INFORMACION",
+      "method": "open",
+      "competitive": false,
+      "amount_ars": 47760000.0,
+      "awards_count": 1,
+      "suppliers": [
+        "SUPER MANERO S.R.L. "
+      ],
+      "tech_source": "catalogo+palabra_clave",
+      "monto_reconstruido_ars": 47760000.0
+    },
+    "8056-1418-LPU26": {
+      "organismo": "AGENCIA SISTEMAS DE INFORMACION",
+      "method": "open",
+      "competitive": false,
+      "amount_ars": 289305525.0,
+      "awards_count": 1,
+      "suppliers": [
+        "Krugg Technologies S.A."
+      ],
+      "amount_usd": 191150.0,
+      "tech_source": "catalogo+palabra_clave",
+      "monto_reconstruido_ars": 289305525.0
+    },
+    "8056-1520-LPU26": {
+      "organismo": "AGENCIA SISTEMAS DE INFORMACION",
+      "method": "open",
+      "competitive": false,
+      "amount_ars": 597710136.0,
+      "awards_count": 1,
+      "suppliers": [
+        "DATASTAR ARGENTINA SA"
+      ],
+      "amount_usd": 394008.0,
+      "tech_source": "catalogo",
+      "monto_reconstruido_ars": 597710136.0
+    },
+    "8056-1573-LPU26": {
+      "organismo": "AGENCIA SISTEMAS DE INFORMACION",
+      "method": "open",
+      "competitive": false,
+      "amount_ars": 988000000.0,
+      "awards_count": 1,
+      "suppliers": [
+        "AVANZIT TECNOLOGÍA S.A."
+      ],
+      "amount_usd": 650000.0,
+      "tech_source": "catalogo+palabra_clave",
+      "monto_reconstruido_ars": 988000000.0
     },
     "8056-2070-LPU25": {
       "organismo": "AGENCIA SISTEMAS DE INFORMACION",
@@ -1528,6 +2198,18 @@
       "tech_source": "catalogo+palabra_clave",
       "monto_reconstruido_ars": 471073.66
     },
+    "8618-0502-LPU26": {
+      "organismo": "ADMINIST. GUBERNAMENTAL DE INGRESOS PUBLICOS",
+      "method": "open",
+      "competitive": false,
+      "amount_ars": 25044431.38,
+      "awards_count": 4,
+      "suppliers": [
+        "DINATECH S.A."
+      ],
+      "tech_source": "catalogo+palabra_clave",
+      "monto_reconstruido_ars": 25044431.38
+    },
     "8618-0652-LPU26": {
       "organismo": "ADMINIST. GUBERNAMENTAL DE INGRESOS PUBLICOS",
       "method": "open",
@@ -1551,6 +2233,139 @@
       ],
       "tech_source": "palabra_clave",
       "monto_reconstruido_ars": 75649.2
+    },
+    "8618-0847-CDI26": {
+      "organismo": "ADMINIST. GUBERNAMENTAL DE INGRESOS PUBLICOS",
+      "method": "direct",
+      "competitive": false,
+      "amount_ars": 53941686.0,
+      "awards_count": 1,
+      "suppliers": [
+        "LA LEY SOCIEDAD ANONIMA UNIPERSONAL EDITORA E IMPRESORA"
+      ],
+      "tech_source": "catalogo+palabra_clave",
+      "monto_reconstruido_ars": 53941686.0
+    },
+    "8618-1012-CDI26": {
+      "organismo": "ADMINIST. GUBERNAMENTAL DE INGRESOS PUBLICOS",
+      "method": "direct",
+      "competitive": false,
+      "amount_ars": 132815748.0,
+      "awards_count": 2,
+      "suppliers": [
+        "NOSIS LABORATORIO DE INVESTIGACION Y DESARROLLO S.A."
+      ],
+      "tech_source": "catalogo+palabra_clave",
+      "monto_reconstruido_ars": 132815748.0
+    },
+    "8618-1078-LPU26": {
+      "organismo": "ADMINIST. GUBERNAMENTAL DE INGRESOS PUBLICOS",
+      "method": "open",
+      "competitive": false,
+      "amount_ars": 8751648.78,
+      "awards_count": 3,
+      "suppliers": [
+        "Quick Supplies SRL"
+      ],
+      "tech_source": "catalogo+palabra_clave",
+      "monto_reconstruido_ars": 8751648.78
+    },
+    "8618-1164-LPU26": {
+      "organismo": "ADMINIST. GUBERNAMENTAL DE INGRESOS PUBLICOS",
+      "method": "open",
+      "competitive": false,
+      "amount_ars": 632222.31,
+      "awards_count": 2,
+      "suppliers": [
+        "IBM ARGENTINA S.R.L."
+      ],
+      "tech_source": "catalogo+palabra_clave",
+      "monto_reconstruido_ars": 632222.31
+    },
+    "8618-1310-LPU26": {
+      "organismo": "ADMINIST. GUBERNAMENTAL DE INGRESOS PUBLICOS",
+      "method": "open",
+      "competitive": false,
+      "amount_ars": 376130000.0,
+      "awards_count": 3,
+      "suppliers": [
+        "Eleven IT S.A."
+      ],
+      "tech_source": "catalogo+palabra_clave",
+      "monto_reconstruido_ars": 376130000.0
+    },
+    "8618-1345-LPU26": {
+      "organismo": "ADMINIST. GUBERNAMENTAL DE INGRESOS PUBLICOS",
+      "method": "open",
+      "competitive": false,
+      "amount_ars": 258668.0,
+      "awards_count": 4,
+      "suppliers": [
+        "NOVARED SOCIEDAD ANONIMA "
+      ],
+      "tech_source": "catalogo+palabra_clave",
+      "monto_reconstruido_ars": 258668.0
+    },
+    "8618-1406-LPU26": {
+      "organismo": "ADMINIST. GUBERNAMENTAL DE INGRESOS PUBLICOS",
+      "method": "open",
+      "competitive": false,
+      "amount_ars": 254707575.0,
+      "awards_count": 4,
+      "suppliers": [
+        "AVANZIT TECNOLOGÍA S.A."
+      ],
+      "tech_source": "catalogo+palabra_clave",
+      "monto_reconstruido_ars": 254707575.0
+    },
+    "8618-1508-LPU26": {
+      "organismo": "ADMINIST. GUBERNAMENTAL DE INGRESOS PUBLICOS",
+      "method": "open",
+      "competitive": false,
+      "amount_ars": 349844568.0,
+      "awards_count": 1,
+      "suppliers": [
+        "IBM ARGENTINA S.R.L."
+      ],
+      "amount_usd": 230160.9,
+      "tech_source": "catalogo+palabra_clave",
+      "monto_reconstruido_ars": 349844568.0
+    },
+    "8618-1509-LPU26": {
+      "organismo": "ADMINIST. GUBERNAMENTAL DE INGRESOS PUBLICOS",
+      "method": "open",
+      "competitive": false,
+      "amount_ars": 16440000.0,
+      "awards_count": 1,
+      "suppliers": [
+        "SYSTEMSCORP S.A"
+      ],
+      "tech_source": "catalogo+palabra_clave",
+      "monto_reconstruido_ars": 16440000.0
+    },
+    "8618-1512-LPU26": {
+      "organismo": "ADMINIST. GUBERNAMENTAL DE INGRESOS PUBLICOS",
+      "method": "open",
+      "competitive": false,
+      "amount_ars": 127880.0,
+      "awards_count": 1,
+      "suppliers": [
+        "PRIUX SRL"
+      ],
+      "tech_source": "catalogo+palabra_clave",
+      "monto_reconstruido_ars": 127880.0
+    },
+    "8618-3561-CME26": {
+      "organismo": "ADMINIST. GUBERNAMENTAL DE INGRESOS PUBLICOS",
+      "method": "direct",
+      "competitive": false,
+      "amount_ars": 5340906.37,
+      "awards_count": 2,
+      "suppliers": [
+        "TELEFONICA MOVILES ARGENTINA S.A."
+      ],
+      "tech_source": "catalogo+palabra_clave",
+      "monto_reconstruido_ars": 5340906.37
     },
     "9611-0264-LPU26": {
       "organismo": "VICEJEFATURA DE GOBIERNO",
