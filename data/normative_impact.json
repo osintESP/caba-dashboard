@@ -11,9 +11,9 @@
     "SECITD"
   ],
   "summary": {
-    "total_flagged": 273,
+    "total_flagged": 274,
     "by_sigla": {
-      "ASINF": 122,
+      "ASINF": 123,
       "DGTALINF": 73,
       "DGISIS": 33,
       "DGIASINF": 25,
@@ -38,6 +38,18 @@
       "topics": [],
       "price_redetermination": null,
       "url_norma": "http://api-restboletinoficial.buenosaires.gob.ar/download/5455674"
+    },
+    {
+      "id_norma": 1022409,
+      "numero_boletin": 7518,
+      "fecha_publicacion": "21/12/2026",
+      "nombre": "Resolución N° 296/ASINF/26",
+      "sumario": "Aprueba modificación presupuestaria",
+      "tipo": "Resolución",
+      "sigla_unidad": "ASINF",
+      "topics": [],
+      "price_redetermination": null,
+      "url_norma": "http://api-restboletinoficial.buenosaires.gob.ar/download/5457736"
     },
     {
       "id_norma": 1022219,
@@ -65,8 +77,8 @@
     },
     {
       "id_norma": 1022172,
-      "numero_boletin": 7517,
-      "fecha_publicacion": "18/12/2026",
+      "numero_boletin": 7518,
+      "fecha_publicacion": "21/12/2026",
       "nombre": "Licitación Pública / Llamado  N° 1886/ASINF/26",
       "sumario": "Plataforma integrada de ciberresiliencia a escala Ciudad",
       "tipo": "Licitación Pública",
@@ -75,7 +87,7 @@
         "plataforma_o_sistema"
       ],
       "price_redetermination": null,
-      "url_norma": "http://api-restboletinoficial.buenosaires.gob.ar/download/5455673"
+      "url_norma": "http://api-restboletinoficial.buenosaires.gob.ar/download/5458023"
     },
     {
       "id_norma": 1021885,
