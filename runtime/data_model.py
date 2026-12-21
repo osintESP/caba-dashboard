@@ -22,7 +22,10 @@ PROCESS_RE=re.compile(r'n[°º]\s*(\d+/[a-z]+/\d+)',re.I)
 BAC_TENDER_RE=re.compile(r'\b(\d{1,4}-\d{3,4}-[a-z]{2,4}\d{2})\b',re.I)
 # Frases específicas de redes de TI: evita que "redes" en sentido genérico (redes eléctricas,
 # redes de agua, etc.) se clasifique como tecnología.
-TECH_NETWORK=('redes de datos','redes informáticas','redes informaticas','red de datos','redes inalámbricas','redes inalambricas','red wifi','fibra óptica','fibra optica')
+# 'red inalámbrica' en singular (revisión 21/12/2026): 20/SGA/26, "Mantenimiento y soporte
+# integral para la red inalámbrica" (Boletines 7483 y 7513),
+# quedaba 'otros' en 2 de sus 4 actos.
+TECH_NETWORK=('redes de datos','redes informáticas','redes informaticas','red de datos','redes inalámbricas','redes inalambricas','red inalámbrica','red inalambrica','red wifi','fibra óptica','fibra optica')
 # "sistema" es demasiado genérico como palabra suelta: mismo tipo de falso positivo que
 # 'redes', confirmado contra datos reales (Ministerio de Salud: "sistema de catéteres",
 # "sistema de monitoreo... de temperatura"; alarmas edilicias, detección de incendios,
@@ -30,6 +33,11 @@ TECH_NETWORK=('redes de datos','redes informáticas','redes informaticas','red d
 # de exigir una frase calificada, porque "sistema" solo sí es un indicio válido en la
 # mayoría de los casos reales restantes (sistema de liquidación, de gestión, etc.).
 SISTEMA_EXCLUDE=(r'sistemas?\s+de\s+cat[eé]teres?',r'sistemas?\s+de\s+alarmas?',r'sistemas?\s+de\s+detecci[oó]n.*incendios?',r'sistemas?\s+de\s+monitoreo.*temperatura',r'arcos?\s+detectores?\s+de\s+metales?')
+# Revisión 21/12/2026: "Sistema(s) de Gestión de (la) Calidad" son auditorías de certificación
+# ISO/IRAM, no tecnología: 9 de 9 normas en procurements.json quedaban 'tecnologia' (ej.
+# 101-1341-CDI26, Boletines 7501 y 7516; 500-0791-CDI26, Boletín 7423). Va en línea aparte para
+# no pisar otras exclusiones en revisión.
+SISTEMA_EXCLUDE+=(r'sistemas?\s+de\s+gesti[oó]n\s+de\s+(?:la\s+)?calidad',)
 _SISTEMA_EXCLUDE_RE=[re.compile(p) for p in SISTEMA_EXCLUDE]
 def _sistema_excluded(t): return any(rx.search(t) for rx in _SISTEMA_EXCLUDE_RE)
 def read(p,d): return json.loads(p.read_text(encoding='utf-8')) if p.exists() else d
@@ -50,7 +58,11 @@ def category(n):
  # MISMO proceso, según si ese acto puntual mencionaba la palabra 'sistema' -señal genérica y
  # débil- o no. 'sistema' ahora se evalúa último, después de los dominios específicos, para que
  # un match de salud/obra/alimentos no compita con una señal tan poco específica.
- if _has(t,('software','saas','nutanix','veritas','plataforma','telecom','ciberseg','datos','informática','informatica','tecnolog','servidor','storage','backup','cctv','control de acceso','identidad','licencia de software','hardware','notebook','computador','computación','computacion','firewall','nube','cloud','conectividad','datacenter','data center','switch')): return 'tecnologia'
+ if _has(t,('software','saas','nutanix','veritas','plataforma','telecom','ciberseg','datos','informática','informatica','tecnolog','servidor','storage','backup','cctv','control de acceso','identidad','licencia de software','licenciamiento','microinformática','microinformatica','hardware','notebook','computador','computación','computacion','firewall','nube','cloud','conectividad','datacenter','data center','switch')): return 'tecnologia'
+ # 'licenciamiento' y 'microinformática' (revisión 21/12/2026): 'licencia de software' no
+ # cubre "licenciamiento Zoom/FortiMail/RedHat OpenShift/CISCO/Veeam" (11 de 15 normas fuera de
+ # tecnología, ninguna no-TI) y el \b de 'informática' no matchea dentro de "microinformática"
+ # (7/SGA/26 "insumos de microinformática" quedaba 'salud' por 'insumo', 5 de 6 normas).
  # 'digital' exige borde de palabra completo (a diferencia del resto, que sólo exige borde
  # izquierdo para permitir raíces como 'tecnolog'): sin esto, "equipos digitalizador" (bug real,
  # Htal. Municipal de Oncología, 1274/HMOMC/26 -equipamiento médico, no tecnología-) matcheaba
