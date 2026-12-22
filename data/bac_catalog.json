@@ -2416,6 +2416,8 @@
       "monto_reconstruido_ars": 50994000.0
     }
   },
-  "status": "ok",
-  "generated_by": "bac_catalog_collector.py"
+  "status": "download_error",
+  "generated_by": "bac_catalog_collector.py",
+  "last_check_status_at": "2026-12-22T13:54:16+00:00",
+  "last_error": "503 Server Error: Service Unavailable for url: https://cdn.buenosaires.gob.ar/datosabiertos/datasets/ministerio-de-economia-y-finanzas/buenos-aires-compras/bac_anual.csv"
 }
