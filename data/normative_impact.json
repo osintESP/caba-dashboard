@@ -11,22 +11,116 @@
     "SECITD"
   ],
   "summary": {
-    "total_flagged": 274,
+    "total_flagged": 281,
     "by_sigla": {
-      "ASINF": 123,
+      "ASINF": 126,
       "DGTALINF": 73,
-      "DGISIS": 33,
-      "DGIASINF": 25,
+      "DGISIS": 36,
+      "DGIASINF": 26,
       "SECITD": 18,
       "DGGEDOC": 2
     },
     "by_topic": {
-      "redeterminacion_precios": 18,
-      "plataforma_o_sistema": 16
+      "redeterminacion_precios": 19,
+      "plataforma_o_sistema": 18
     },
-    "price_redeterminations_flagged": 8
+    "price_redeterminations_flagged": 9
   },
   "norms": [
+    {
+      "id_norma": 1023210,
+      "numero_boletin": 7519,
+      "fecha_publicacion": "22/12/2026",
+      "nombre": "Licitación Pública / Llamado  N° 1865/DGISIS/26",
+      "sumario": "Llama a Licitación Pública N° 8056-1865-LPU26 para la Renovación de suscripción a la Plataforma Mulesoft Anypoint.",
+      "tipo": "Licitación Pública",
+      "sigla_unidad": "DGISIS",
+      "topics": [
+        "plataforma_o_sistema"
+      ],
+      "price_redetermination": null,
+      "url_norma": "http://api-restboletinoficial.buenosaires.gob.ar/download/5460819"
+    },
+    {
+      "id_norma": 1023173,
+      "numero_boletin": 7519,
+      "fecha_publicacion": "22/12/2026",
+      "nombre": "Disposición N° 50/DGISIS/26",
+      "sumario": "Aprueba pliegos y llama a Licitación Pública N° 8056-1865-LPU26 para la Renovación de la suscripción anual de la Plataforma Mulesoft Anypoint",
+      "tipo": "Disposición",
+      "sigla_unidad": "DGISIS",
+      "topics": [
+        "plataforma_o_sistema"
+      ],
+      "price_redetermination": null,
+      "url_norma": "http://api-restboletinoficial.buenosaires.gob.ar/download/5460648"
+    },
+    {
+      "id_norma": 1022639,
+      "numero_boletin": 7519,
+      "fecha_publicacion": "22/12/2026",
+      "nombre": "Resolución N° 299/ASINF/26",
+      "sumario": "Designa en la Planta Transitoria de Perfiles de Sistemas a María Florencia Pisano",
+      "tipo": "Resolución",
+      "sigla_unidad": "ASINF",
+      "topics": [],
+      "price_redetermination": null,
+      "url_norma": "http://api-restboletinoficial.buenosaires.gob.ar/download/5460494"
+    },
+    {
+      "id_norma": 1022638,
+      "numero_boletin": 7519,
+      "fecha_publicacion": "22/12/2026",
+      "nombre": "Resolución N° 298/ASINF/26",
+      "sumario": "Designa en la Planta Transitoria de Perfiles de Sistemas a Agustina Marco",
+      "tipo": "Resolución",
+      "sigla_unidad": "ASINF",
+      "topics": [],
+      "price_redetermination": null,
+      "url_norma": "http://api-restboletinoficial.buenosaires.gob.ar/download/5460493"
+    },
+    {
+      "id_norma": 1022636,
+      "numero_boletin": 7519,
+      "fecha_publicacion": "22/12/2026",
+      "nombre": "Resolución N° 297/ASINF/26",
+      "sumario": "Designa en la Planta Transitoria de Perfiles de Sistemas a German Nahuel Belio",
+      "tipo": "Resolución",
+      "sigla_unidad": "ASINF",
+      "topics": [],
+      "price_redetermination": null,
+      "url_norma": "http://api-restboletinoficial.buenosaires.gob.ar/download/5460492"
+    },
+    {
+      "id_norma": 1022633,
+      "numero_boletin": 7519,
+      "fecha_publicacion": "22/12/2026",
+      "nombre": "Disposición N° 71/DGIASINF/26",
+      "sumario": "Aprueba y adjudica la Licitación Pública N° 8056-1778-LPU26",
+      "tipo": "Disposición",
+      "sigla_unidad": "DGIASINF",
+      "topics": [],
+      "price_redetermination": null,
+      "url_norma": "http://api-restboletinoficial.buenosaires.gob.ar/download/5460649"
+    },
+    {
+      "id_norma": 1022627,
+      "numero_boletin": 7519,
+      "fecha_publicacion": "22/12/2026",
+      "nombre": "Disposición N° 48/DGISIS/26",
+      "sumario": "Aprueba la Tercera Actualización de Precios de la Orden de Compra N° 8056-0529-OCA25",
+      "tipo": "Disposición",
+      "sigla_unidad": "DGISIS",
+      "topics": [
+        "redeterminacion_precios"
+      ],
+      "price_redetermination": {
+        "orden_de_compra": "8056-0529-OCA25",
+        "ordinal": 3,
+        "ordinal_word": "Tercera"
+      },
+      "url_norma": "http://api-restboletinoficial.buenosaires.gob.ar/download/5460647"
+    },
     {
       "id_norma": 1022509,
       "numero_boletin": 7517,
@@ -3514,6 +3608,17 @@
         "orden_de_compra": "8056-0200-OCA25",
         "ordinal": 4,
         "ordinal_word": "Cuarta"
+      },
+      {
+        "id_norma": 1022627,
+        "numero_boletin": 7519,
+        "fecha_publicacion": "22/12/2026",
+        "nombre": "Disposición N° 48/DGISIS/26",
+        "sigla_unidad": "DGISIS",
+        "url_norma": "http://api-restboletinoficial.buenosaires.gob.ar/download/5460647",
+        "orden_de_compra": "8056-0529-OCA25",
+        "ordinal": 3,
+        "ordinal_word": "Tercera"
       },
       {
         "id_norma": 1006021,
