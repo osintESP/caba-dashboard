@@ -11,10 +11,10 @@
     "SECITD"
   ],
   "summary": {
-    "total_flagged": 284,
+    "total_flagged": 281,
     "by_sigla": {
       "ASINF": 126,
-      "DGTALINF": 76,
+      "DGTALINF": 73,
       "DGISIS": 36,
       "DGIASINF": 26,
       "SECITD": 18,
@@ -54,42 +54,6 @@
       ],
       "price_redetermination": null,
       "url_norma": "http://api-restboletinoficial.buenosaires.gob.ar/download/5460648"
-    },
-    {
-      "id_norma": 1022976,
-      "numero_boletin": 7520,
-      "fecha_publicacion": "23/12/2026",
-      "nombre": "Disposición N° 155/DGTALINF/26",
-      "sumario": "Aprueba modificación presupuestaria",
-      "tipo": "Disposición",
-      "sigla_unidad": "DGTALINF",
-      "topics": [],
-      "price_redetermination": null,
-      "url_norma": "http://api-restboletinoficial.buenosaires.gob.ar/download/5462916"
-    },
-    {
-      "id_norma": 1022964,
-      "numero_boletin": 7520,
-      "fecha_publicacion": "23/12/2026",
-      "nombre": "Disposición N° 153/DGTALINF/26",
-      "sumario": "Autorizar el pago en concepto de Suscripción de licencias Microsoft ",
-      "tipo": "Disposición",
-      "sigla_unidad": "DGTALINF",
-      "topics": [],
-      "price_redetermination": null,
-      "url_norma": "http://api-restboletinoficial.buenosaires.gob.ar/download/5462915"
-    },
-    {
-      "id_norma": 1022958,
-      "numero_boletin": 7520,
-      "fecha_publicacion": "23/12/2026",
-      "nombre": "Disposición N° 152/DGTALINF/26",
-      "sumario": "Aprueba y adjudica la Licitación Pública N° 8056-1688-LPU26",
-      "tipo": "Disposición",
-      "sigla_unidad": "DGTALINF",
-      "topics": [],
-      "price_redetermination": null,
-      "url_norma": "http://api-restboletinoficial.buenosaires.gob.ar/download/5462914"
     },
     {
       "id_norma": 1022639,
