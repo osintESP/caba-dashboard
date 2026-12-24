@@ -1,19 +1,19 @@
 {
   "schema_version": 2,
-  "collected_at": "2026-12-23T17:58:19+00:00",
+  "collected_at": "2026-12-24T17:50:15+00:00",
   "source": "https://www.buenosairescompras.gob.ar/BuscarAvanzado.aspx",
   "rubro_filtro": "Informática",
   "note": "Procesos de tecnología abiertos en Buenos Aires Compras, scrapeados en vivo de la Búsqueda avanzada del sitio transaccional: estado Publicado (admiten ofertas) y En Apertura (abrieron, pendientes de evaluación; sólo rubro Informática). Un proceso cuenta como tecnología si BAC lo clasifica en el rubro Informática o si su nombre coincide con las reglas de classify_technology (ver tech_source).",
   "status": "ok",
   "totales_reportados_por_bac": {
-    "Publicado": 92,
+    "Publicado": 95,
     "Publicado|Informática": 3,
-    "En Apertura|Informática": 19
+    "En Apertura|Informática": 18
   },
   "obtenidos": {
-    "Publicado": 92,
+    "Publicado": 95,
     "Publicado|Informática": 3,
-    "En Apertura|Informática": 19
+    "En Apertura|Informática": 18
   },
   "licitaciones_abiertas": [
     {
@@ -267,18 +267,6 @@
       "fecha_apertura": "2026-12-17T10:00:00-03:00",
       "is_technology": true,
       "tech_source": "rubro"
-    },
-    {
-      "estado_buscado": "En Apertura",
-      "numero_proceso": "2624-0006-LPR26",
-      "nombre_proceso": "Adquisición de un software de código abierto destinado a la captura web del Operativo PBG.",
-      "tipo_proceso": "Licitación Privada",
-      "estado": "En Apertura",
-      "unidad_ejecutora_codigo": "2624",
-      "organismo": "INSTITUTO DE ESTADISTICAS Y CENSOS DE LA CIUDAD AUTONOMA DE BUENOS AIRES",
-      "fecha_apertura": "2026-12-22T12:00:00-03:00",
-      "is_technology": true,
-      "tech_source": "rubro+palabra_clave"
     }
   ]
 }
