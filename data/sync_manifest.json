@@ -1,9 +1,9 @@
 {
   "schema_version": 1,
-  "public_synced_at": "2026-12-24T20:54:08+00:00",
+  "public_synced_at": "2026-12-25T17:34:42+00:00",
   "latest_bulletin": 7520,
   "latest_bulletin_date": "23/12/2026",
-  "dataset_generated_at": "2026-12-24T20:54:07+00:00",
+  "dataset_generated_at": "2026-12-25T17:34:40+00:00",
   "source_scope": "official_gcba_bulletin_only",
   "runtime": "github_actions_public_nonprod"
 }
