@@ -157,11 +157,15 @@ function renderPresupuestos(){
   const el=$('presupuesto-list'),data=state.presupuestos;if(!el)return;
   if(!data){el.innerHTML='<div class="empty">Presupuestos de licitaciones abiertas todavía no publicados.</div>';setText('count-presupuesto','—');return}
   const procs=data.procesos||{},flagged=Object.keys(procs).filter(k=>procs[k].flag).sort((a,b)=>(procs[b].monto_usd||0)-(procs[a].monto_usd||0));
-  setText('count-presupuesto',fmt.format(flagged.length));
   const top=Object.keys(procs).filter(k=>procs[k].grupo_comparacion==='Licitaciones públicas'&&procs[k].rank<=3).sort((a,b)=>procs[a].rank-procs[b].rank);
   const t=data.thresholds||{};
   const intro=`<div class="bac-note">${esc(data.note||'')}</div>`;
-  el.innerHTML=intro+(flagged.length?flagged.map(presupuestoRecordHtml).join(''):`<div class="empty">Hoy ninguna licitación de tecnología abierta supera el umbral (z ≥ ${esc(String(t.outlier_z??2))} con al menos ${esc(String(t.outlier_min_peers??15))} procesos comparables). Como contexto, las de mayor presupuesto entre las licitaciones públicas abiertas:</div>${top.map(presupuestoRecordHtml).join('')}`);
+  // Si ningún grupo llega a outlier_min_peers, la señal no está evaluada (no es que "nadie supere el umbral"):
+  // caso real 27/11/2026, 14 licitaciones públicas, y 2051-1793-LPU26 con z 7,82 quedó sin bandera sólo por eso.
+  const minPeers=t.outlier_min_peers??15,maxN=Math.max(0,...Object.values(procs).map(b=>b.n||0));
+  setText('count-presupuesto',maxN<minPeers?'—':fmt.format(flagged.length));
+  const vacio=maxN<minPeers?`Hoy la señal no se puede evaluar: el grupo más grande tiene ${fmt.format(maxN)} procesos abiertos con monto y hacen falta al menos ${esc(String(minPeers))} del mismo tipo para compararlos. No significa que ninguno tenga un presupuesto alto.`:`Hoy ninguna licitación de tecnología abierta supera el umbral (z ≥ ${esc(String(t.outlier_z??2))} con al menos ${esc(String(minPeers))} procesos comparables).`;
+  el.innerHTML=intro+(flagged.length?flagged.map(presupuestoRecordHtml).join(''):`<div class="empty">${vacio} Como contexto, las de mayor presupuesto entre las licitaciones públicas abiertas:</div>${top.map(presupuestoRecordHtml).join('')}`);
 }
 // ---- Issue #14: "Para revisar hoy" + "Qué mirar en este pliego" ----
 // Dos niveles separados: "Nuevo" es un hecho neutro (el evento es de los últimos 7 días); "para
