@@ -716,6 +716,21 @@ def _mark_stale(result, resource, status, error=None):
         write(OUT, build_output(result, resource, process_releases([]), status, 0))
 
 
+def _mark_current():
+    # Corrida 'unchanged': HEAD devolvió la misma huella que la última descarga exitosa (la huella
+    # de bac_sync_state.json sólo se actualiza al descargar OK o al confirmar 'unchanged'; un
+    # download_error conserva la anterior), así que bac_catalog.json ya refleja la fuente actual.
+    # Si una falla previa lo había marcado no-ok, se vuelve a 'ok'. Antes quedaba trabado: dos 503
+    # del CDN (22 y 23/12/2026) dejaron 'download_error' en el sitio y en el health check durante
+    # días de corridas sanas, y ese status apagaba los controles de montos de data_health_check.py.
+    existing = read(OUT)
+    if existing and existing.get('status') != 'ok' and existing.get('tender_index'):
+        existing['status'] = 'ok'
+        existing['last_check_status_at'] = now()
+        existing.pop('last_error', None)
+        write(OUT, existing)
+
+
 def usd_converter(releases):
     usd_dates = sorted(str(r.get('date'))[:10] for r in releases if r.get('date') and any(
         ((a.get('value') or {}).get('currency') == 'USD') for a in r.get('awards') or []))
@@ -765,8 +780,10 @@ def main():
     url = resource['url']
     fp = head_fingerprint(url)
     if unchanged(prev_state, url, fp):
+        prev_state.pop('error', None)
         write(STATE, {**prev_state, **(fp or {}), 'url': url, 'checked_at': now(), 'status': 'unchanged',
                       'catalog_api_error': api_error})
+        _mark_current()
         print(json.dumps({'status': 'unchanged'}))
         return
 

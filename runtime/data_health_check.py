@@ -154,11 +154,20 @@ def check_bac_coverage(catalog, now):
     return []
 
 
+def _catalog_served(catalog):
+    # Con un status de falla (download_error, resource_not_found), _mark_stale conserva el último
+    # dato bueno y el sitio lo sigue mostrando: los controles de montos tienen que seguir corriendo
+    # sobre él. Del 22/12 al 28/12/2026 un download_error trabado los apagó a todos en silencio y
+    # desapareció la alerta de 3202-0526-LPU26 (26% del total de tecnología, sin verificar).
+    # Sólo se saltean si no hay datos (placeholder de una primera corrida fallida).
+    return bool(catalog) and (catalog.get('status') in ('ok', 'unchanged') or bool(catalog.get('tender_index')))
+
+
 def check_bac_fx(catalog):
     # Antes las adjudicaciones en USD se descartaban en silencio (bac_catalog_collector.py,
     # corregido el 31/10/2026). Si vuelve a haber montos sin convertir, se reporta.
     fx = ((catalog or {}).get('summary') or {}).get('fx')
-    if catalog is None or catalog.get('status') not in ('ok', 'unchanged'):
+    if not _catalog_served(catalog):
         return []
     if fx is None:
         return ['bac_catalog.json: falta summary.fx (¿collector anterior a la conversión de USD?).']
@@ -170,7 +179,7 @@ def check_bac_fx(catalog):
 
 
 def check_bac_reconciliation(catalog):
-    if not catalog or catalog.get('status') not in ('ok', 'unchanged'):
+    if not _catalog_served(catalog):
         return []
     index = catalog.get('tender_index') or {}
     if not index:
@@ -197,7 +206,7 @@ def _verified():
 
 
 def check_bac_verified_amounts(catalog, verified=None):
-    if not catalog or catalog.get('status') not in ('ok', 'unchanged'):
+    if not _catalog_served(catalog):
         return []
     index = catalog.get('tender_index') or {}
     issues = []
@@ -216,7 +225,7 @@ def check_bac_verified_amounts(catalog, verified=None):
 
 
 def check_bac_dominant_tenders(catalog, verified=None):
-    if not catalog or catalog.get('status') not in ('ok', 'unchanged'):
+    if not _catalog_served(catalog):
         return []
     total = ((catalog.get('summary') or {}).get('tech_awarded_ars')) or 0
     if not total:

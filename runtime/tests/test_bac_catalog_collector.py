@@ -809,6 +809,49 @@ class MarkStaleTest(unittest.TestCase):
         self.assertEqual(created['status'], 'resource_not_found')
 
 
+class MarkCurrentTest(unittest.TestCase):
+    """Bug real (22-28/12/2026): el CDN devolvió 503 el 22 y el 23/12 (download_error). Del 24/12 en
+    adelante el HEAD respondió con la misma huella que la descarga OK del 18/12 (etag
+    "501e61-e0f4820-662d5af8be140", bac_sync_state.json status 'unchanged'), pero bac_catalog.json
+    siguió en 'download_error' porque la rama 'unchanged' de main() nunca lo tocaba. Ese status
+    mostraba 'error' en el sitio y apagaba los controles de montos de data_health_check.py."""
+
+    ETAG = '"501e61-e0f4820-662d5af8be140"'
+
+    def setUp(self):
+        import tempfile
+        self._tmpdir = tempfile.TemporaryDirectory()
+        tmp = Path(self._tmpdir.name)
+        self._orig = (bcc.OUT, bcc.STATE, bcc.resolve_source, bcc.head_fingerprint)
+        bcc.OUT, bcc.STATE = tmp / 'bac_catalog.json', tmp / 'bac_sync_state.json'
+        url = 'https://cdn/bac_anual.csv'
+        bcc.resolve_source = lambda prev_state, previous_out: (None, {'url': url}, None)
+        bcc.head_fingerprint = lambda u: {'etag': self.ETAG}
+        bcc.write(bcc.STATE, {'etag': self.ETAG, 'url': url, 'status': 'download_error', 'collector_version': bcc.COLLECTOR_VERSION,
+                              'downloaded_at': '2026-12-18T12:37:53+00:00', 'error': '503 Server Error'})
+
+    def tearDown(self):
+        bcc.OUT, bcc.STATE, bcc.resolve_source, bcc.head_fingerprint = self._orig
+        self._tmpdir.cleanup()
+
+    def test_unchanged_run_clears_stale_download_error(self):
+        bcc.write(bcc.OUT, {'status': 'download_error', 'last_error': '503 Server Error', 'collected_at': '2026-12-18T12:37:53+00:00',
+                            'tender_index': {'3202-0526-LPU26': {'amount_ars': 17_503_680_000}}})
+        bcc.main()
+        out, state = bcc.read(bcc.OUT), bcc.read(bcc.STATE)
+        self.assertEqual(out['status'], 'ok')
+        self.assertNotIn('last_error', out)
+        self.assertIn('last_check_status_at', out)
+        self.assertEqual(out['tender_index'], {'3202-0526-LPU26': {'amount_ars': 17_503_680_000}})  # datos intactos
+        self.assertEqual(state['status'], 'unchanged')
+        self.assertNotIn('error', state)
+
+    def test_unchanged_run_leaves_placeholder_without_data_as_is(self):
+        bcc.write(bcc.OUT, {'status': 'download_error', 'tender_index': {}})
+        bcc.main()
+        self.assertEqual(bcc.read(bcc.OUT)['status'], 'download_error')
+
+
 class TechCatalogTest(unittest.TestCase):
     # Issue #15: el catálogo de BAC detecta tecnología que las palabras clave no ven.
     def t(self, title, code=None):
