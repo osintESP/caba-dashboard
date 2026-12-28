@@ -141,6 +141,20 @@ class BacAmountIntegrityTest(unittest.TestCase):
         self.assertEqual(len(dhc.check_bac_dominant_tenders(c, [])), 1)
         self.assertEqual(dhc.check_bac_dominant_tenders(c, [{'numero_proceso': 'BIG'}]), [])
 
+    def test_checks_still_run_on_stale_status_with_data(self):
+        # Caso real (data/bac_catalog.json del 22 al 28/12/2026): status 'download_error' por dos 503
+        # del CDN, pero con el catálogo del 18/12 intacto y publicado. 3202-0526-LPU26 (SOFLEX,
+        # ARS 17.503.680.000 de 67.795.698.863 = 25,8%) dejó de alertarse porque el status apagaba el control.
+        c = {**self.cat({'3202-0526-LPU26': {'amount_ars': 17_503_680_000}}, total=67_795_698_863), 'status': 'download_error'}
+        self.assertEqual(len(dhc.check_bac_dominant_tenders(c, [])), 1)
+        over = {**self.cat({'X': {'amount_ars': 300, 'monto_reconstruido_ars': 100}}), 'status': 'download_error'}
+        self.assertEqual(len(dhc.check_bac_reconciliation(over)), 1)
+        self.assertEqual(len(dhc.check_bac_fx({**over, 'summary': {}})), 1)
+
+    def test_stale_placeholder_without_data_is_skipped(self):
+        c = {'status': 'download_error', 'summary': {}, 'tender_index': {}}
+        self.assertEqual(dhc.check_bac_fx(c) + dhc.check_bac_reconciliation(c) + dhc.check_bac_dominant_tenders(c, []), [])
+
     def test_real_verified_file_is_valid(self):
         procs = dhc._verified()
         self.assertGreaterEqual(len(procs), 2)
