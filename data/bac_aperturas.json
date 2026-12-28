@@ -1,21 +1,45 @@
 {
   "schema_version": 2,
-  "collected_at": "2026-12-25T17:51:35+00:00",
+  "collected_at": "2026-12-28T21:35:29+00:00",
   "source": "https://www.buenosairescompras.gob.ar/BuscarAvanzado.aspx",
   "rubro_filtro": "Informática",
   "note": "Procesos de tecnología abiertos en Buenos Aires Compras, scrapeados en vivo de la Búsqueda avanzada del sitio transaccional: estado Publicado (admiten ofertas) y En Apertura (abrieron, pendientes de evaluación; sólo rubro Informática). Un proceso cuenta como tecnología si BAC lo clasifica en el rubro Informática o si su nombre coincide con las reglas de classify_technology (ver tech_source).",
   "status": "ok",
   "totales_reportados_por_bac": {
-    "Publicado": 95,
-    "Publicado|Informática": 3,
-    "En Apertura|Informática": 18
+    "Publicado": 80,
+    "Publicado|Informática": 5,
+    "En Apertura|Informática": 17
   },
   "obtenidos": {
-    "Publicado": 95,
-    "Publicado|Informática": 3,
-    "En Apertura|Informática": 18
+    "Publicado": 80,
+    "Publicado|Informática": 5,
+    "En Apertura|Informática": 17
   },
   "licitaciones_abiertas": [
+    {
+      "estado_buscado": "Publicado",
+      "numero_proceso": "8618-1894-LPU26",
+      "nombre_proceso": "Servicio de mantenimiento y renovación de licencias equipamiento Datacenter Viamonte",
+      "tipo_proceso": "Licitación Pública",
+      "estado": "Publicado",
+      "unidad_ejecutora_codigo": "8618",
+      "organismo": "ADMINIST. GUBERNAMENTAL DE INGRESOS PUBLICOS",
+      "fecha_apertura": "2027-01-05T12:00:00-03:00",
+      "is_technology": true,
+      "tech_source": "rubro+palabra_clave"
+    },
+    {
+      "estado_buscado": "Publicado",
+      "numero_proceso": "8618-1977-LPU26",
+      "nombre_proceso": "Servicio de Extensión de garantía técnica para infraestructura hiperconvergente de la AGIP.",
+      "tipo_proceso": "Licitación Pública",
+      "estado": "Publicado",
+      "unidad_ejecutora_codigo": "8618",
+      "organismo": "ADMINIST. GUBERNAMENTAL DE INGRESOS PUBLICOS",
+      "fecha_apertura": "2027-01-05T12:00:00-03:00",
+      "is_technology": true,
+      "tech_source": "rubro"
+    },
     {
       "estado_buscado": "Publicado",
       "numero_proceso": "8056-1886-LPU26",
@@ -255,18 +279,6 @@
       "fecha_apertura": "2026-12-16T11:00:00-03:00",
       "is_technology": true,
       "tech_source": "rubro+palabra_clave"
-    },
-    {
-      "estado_buscado": "En Apertura",
-      "numero_proceso": "427-4268-CME26",
-      "nombre_proceso": "ADQUISICION DE DISCO RIGIDO INTERNO SOLIDO DE 1 TERABYTE",
-      "tipo_proceso": "Contratación Menor",
-      "estado": "En Apertura",
-      "unidad_ejecutora_codigo": "427",
-      "organismo": "HTAL. IGNACIO PIROVANO",
-      "fecha_apertura": "2026-12-17T10:00:00-03:00",
-      "is_technology": true,
-      "tech_source": "rubro"
     }
   ]
 }
