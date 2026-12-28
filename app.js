@@ -86,7 +86,7 @@ function renderBAC(data,syncState){
     ${s.fx?.usd_awards_converted?`<div class="bac-note">Incluye ${fmt.format(s.fx.usd_awards_converted)} adjudicaciones en dólares (USD ${fmt.format(Math.round(s.fx.usd_amount||0))}, de los cuales USD ${fmt.format(Math.round(s.fx.usd_tech_amount||0))} en tecnología) convertidas a pesos a la cotización oficial del BCRA del día de cada adjudicación.</div>`:''}
     ${Object.keys(s.fx?.excluded_awards_by_currency||{}).length?`<div class="bac-note">Atención: ${esc(Object.entries(s.fx.excluded_awards_by_currency).map(([k,v])=>`${v} adjudicaciones en ${k}`).join(', '))} quedaron fuera de los totales por falta de cotización.</div>`:''}
     <div>Contratación directa/limitada en tecnología: ${audit.direct_or_limited_share_pct||0}% del monto</div>
-    <div>Licitaciones públicas sin competencia real (tecnología): ${fmt.format(nco.count||0)} procesos, ${fmtCurrency.format(nco.amount_ars||0)} (${nco.share_pct_of_tech||0}% del monto en tecnología)</div>
+    <div>Licitaciones públicas sin competencia real (tecnología): ${fmt.format(nco.count||0)} adjudicaciones, ${fmtCurrency.format(nco.amount_ars||0)} (${nco.share_pct_of_tech||0}% del monto en tecnología)</div>
     ${nco.note?`<div class="bac-note">${esc(nco.note)}</div>`:''}
     <div>Organismos con alta concentración de proveedor (&ge;60% en un solo vendor): ${fmt.format(highConc)}</div>
     ${audit.possible_fractionation?.note?`<div class="bac-note">${esc(audit.possible_fractionation.note)}</div>`:''}
