@@ -11,13 +11,13 @@
     "SECITD"
   ],
   "summary": {
-    "total_flagged": 284,
+    "total_flagged": 288,
     "by_sigla": {
       "ASINF": 126,
-      "DGTALINF": 76,
+      "DGTALINF": 77,
       "DGISIS": 36,
-      "DGIASINF": 26,
-      "SECITD": 18,
+      "DGIASINF": 28,
+      "SECITD": 19,
       "DGGEDOC": 2
     },
     "by_topic": {
@@ -27,6 +27,54 @@
     "price_redeterminations_flagged": 9
   },
   "norms": [
+    {
+      "id_norma": 1023903,
+      "numero_boletin": 7521,
+      "fecha_publicacion": "28/12/2026",
+      "nombre": "Licitación Pública / Adjudicación  N° 1778/DGIASINF/26",
+      "sumario": "Servicio de mantenimiento y actualización en sitio para el sistema de telefonía del SAME",
+      "tipo": "Licitación Pública",
+      "sigla_unidad": "DGIASINF",
+      "topics": [],
+      "price_redetermination": null,
+      "url_norma": "http://api-restboletinoficial.buenosaires.gob.ar/download/5465615"
+    },
+    {
+      "id_norma": 1023589,
+      "numero_boletin": 7521,
+      "fecha_publicacion": "28/12/2026",
+      "nombre": "Licitación Pública / Adjudicación  N° 1688/DGTALINF/26",
+      "sumario": "Adjudica la Licitación Pública N° 8056-1688-LPU26 para la Suscripción de Licencias JIRA Software On Cloud (Versión Premium) y complementos, con soporte técnico.",
+      "tipo": "Licitación Pública",
+      "sigla_unidad": "DGTALINF",
+      "topics": [],
+      "price_redetermination": null,
+      "url_norma": "http://api-restboletinoficial.buenosaires.gob.ar/download/5465614"
+    },
+    {
+      "id_norma": 1023478,
+      "numero_boletin": 7521,
+      "fecha_publicacion": "28/12/2026",
+      "nombre": "Disposición N° 73/DGIASINF/26",
+      "sumario": "Incrementa la Orden de Compra Abierta N° 8056-0173-OCA25",
+      "tipo": "Disposición",
+      "sigla_unidad": "DGIASINF",
+      "topics": [],
+      "price_redetermination": null,
+      "url_norma": "http://api-restboletinoficial.buenosaires.gob.ar/download/5465441"
+    },
+    {
+      "id_norma": 1023225,
+      "numero_boletin": 7521,
+      "fecha_publicacion": "28/12/2026",
+      "nombre": "Resolución N° 182/SECITD/26",
+      "sumario": "Deja sin efecto la Resolución N° 6-SECITD/23 y aprueba el Procedimiento para el Entorno Controlado de Pruebas y las Bases Generales de Presentación",
+      "tipo": "Resolución",
+      "sigla_unidad": "SECITD",
+      "topics": [],
+      "price_redetermination": null,
+      "url_norma": "http://api-restboletinoficial.buenosaires.gob.ar/download/5465295"
+    },
     {
       "id_norma": 1023210,
       "numero_boletin": 7519,
