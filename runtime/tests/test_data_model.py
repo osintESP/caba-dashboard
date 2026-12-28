@@ -121,6 +121,39 @@ class CategoryTest(unittest.TestCase):
                 n = {'nombre': 'Licitación', 'sumario': sumario}
                 self.assertNotEqual(data_model.category(n), 'tecnologia')
 
+    def test_quality_management_system_audits_are_not_technology(self):
+        # Revisión 21/12/2026: sumario real de 500-0791-CDI26 (Boletín 7423). Las 9 normas de
+        # procurements.json con "Sistema(s) de Gestión de (la) Calidad" quedaban 'tecnologia'
+        # sólo por 'sistema'; son auditorías de certificación IRAM/ISO.
+        n = {'nombre': 'Contratación Directa / Adjudicación  N° 791/DGTALMC/26',
+             'sumario': 'Adjudica la Contratación Directa N° 500-0791-CDI26 para el Servicio de Auditoría de '
+                        'Recertificación del Sistema de Gestión de Calidad, Seguridad de la Información y '
+                        'Ambientales-Referencial Iram N° 15:2019.'}
+        self.assertNotEqual(data_model.category(n), 'tecnologia')
+
+    def test_real_false_negatives_of_week_2026_12_21(self):
+        # Revisión 21/12/2026: sumarios reales que quedaban fuera de 'tecnologia' (categoría
+        # anterior entre paréntesis). Recalculado sobre data/procurements.json: el cambio mueve
+        # 19 normas a 'tecnologia' (todas TI al leerlas) y 9 fuera (las auditorías de calidad).
+        cases = [
+            # 7/SGA/26, Boletín 7514 (salud, por 'insumo')
+            ('Licitación Pública / Adjudicación Parcial  N° 7/SGA/26',
+             'Adjudica el segundo llamado de la Licitación Pública N° 7/26 para la Adquisición insumos de microinformática.'),
+            # 20/SGA/26, Boletín 7513 (otros)
+            ('Licitación Pública / Adjudicación  N° 20/SGA/26',
+             'Adjudica la Licitación Pública N° 20/26 para el Mantenimiento y soporte integral para la red inalámbrica.'),
+            # 74/OAF/26, Boletín 7492 (otros)
+            ('Disposición N° 74/OAF/26',
+             'Aprueba pliegos y autoriza el llamado a Contratación Directa Menor N° 10/26 para la contratación del licenciamiento Zoom'),
+            # 1695/AGIP/26, Boletín 7508 (obra_infraestructura, por 'infraestructura')
+            ('Licitación Pública / Llamado  N° 1695/AGIP/26',
+             'Renovación de licenciamiento y servicios de asistencia y consultoría sobre la Infraestructura de RedHat '
+             'OpenShift para sitio Principal y de Contingencia de la Administración Gubernamental de Ingresos Públicos'),
+        ]
+        for nombre, sumario in cases:
+            with self.subTest(nombre=nombre):
+                self.assertEqual(data_model.category({'nombre': nombre, 'sumario': sumario}), 'tecnologia')
+
     def test_bare_sistema_still_matches_when_not_excluded(self):
         n = {'nombre': 'Licitación', 'sumario': 'Actualización del Sistema de Liquidación de Haberes'}
         self.assertEqual(data_model.category(n), 'tecnologia')
