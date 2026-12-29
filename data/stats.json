@@ -1,15 +1,15 @@
 {
-  "generated_at": "2026-12-29T00:19:25+00:00",
-  "latest_bulletin": 7521,
-  "editions": 95,
-  "norms": 29452,
-  "procurement_acts": 8717,
-  "procurements": 6982,
+  "generated_at": "2026-12-29T18:41:47+00:00",
+  "latest_bulletin": 7522,
+  "editions": 96,
+  "norms": 29799,
+  "procurement_acts": 8831,
+  "procurements": 7070,
   "procurement_categories": {
     "alimentos": 7,
-    "obra_infraestructura": 358,
-    "otros": 1809,
-    "salud": 4530,
-    "tecnologia": 278
+    "obra_infraestructura": 359,
+    "otros": 1832,
+    "salud": 4593,
+    "tecnologia": 279
   }
 }
