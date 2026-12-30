@@ -11,9 +11,9 @@
     "SECITD"
   ],
   "summary": {
-    "total_flagged": 288,
+    "total_flagged": 289,
     "by_sigla": {
-      "ASINF": 126,
+      "ASINF": 127,
       "DGTALINF": 77,
       "DGISIS": 36,
       "DGIASINF": 28,
@@ -27,6 +27,18 @@
     "price_redeterminations_flagged": 9
   },
   "norms": [
+    {
+      "id_norma": 1024236,
+      "numero_boletin": 7523,
+      "fecha_publicacion": "30/12/2026",
+      "nombre": "Resolución N° 302/ASINF/26",
+      "sumario": "Aprueba modificación presupuestaria",
+      "tipo": "Resolución",
+      "sigla_unidad": "ASINF",
+      "topics": [],
+      "price_redetermination": null,
+      "url_norma": "http://api-restboletinoficial.buenosaires.gob.ar/download/5470700"
+    },
     {
       "id_norma": 1023903,
       "numero_boletin": 7521,
