@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "collected_at": "2026-12-29T18:57:17+00:00",
+  "collected_at": "2026-12-30T18:34:27+00:00",
   "source": "https://www.buenosairescompras.gob.ar/BuscarAvanzado.aspx",
   "estados_monitoreados": [
     "Desierto",
@@ -11,9 +11,19 @@
   "status": "ok",
   "totales_reportados_por_bac": {
     "Desierto": 27,
-    "Dejado Sin Efecto": 543
+    "Dejado Sin Efecto": 544
   },
   "pliegos": [
+    {
+      "estado_buscado": "Dejado Sin Efecto",
+      "numero_proceso": "7192-3775-CME26",
+      "nombre_proceso": "Adquisición de Licencias Logic Pro // EX-2026-41999000-GCABA-DGITE",
+      "tipo_proceso": "Contratación Menor",
+      "estado": "Dejado Sin Efecto",
+      "unidad_ejecutora_codigo": "7192",
+      "organismo": "MINISTERIO DE EDUCACION",
+      "fecha_apertura": "2026-11-13T10:00:00-03:00"
+    },
     {
       "estado_buscado": "Dejado Sin Efecto",
       "numero_proceso": "3125-1638-LPU26",

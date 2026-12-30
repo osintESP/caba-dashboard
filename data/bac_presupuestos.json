@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "collected_at": "2026-12-29T18:57:30+00:00",
+  "collected_at": "2026-12-30T18:34:41+00:00",
   "status": "ok",
   "source": "https://www.buenosairescompras.gob.ar/ (detalle de cada proceso: \"Monto y duración del contrato\")",
   "fx_source": "BCRA — API Estadísticas Cambiarias, cotización oficial del dólar estadounidense (USD)",
@@ -70,8 +70,8 @@
       "duracion_meses": 12,
       "fecha_publicacion": "2026-12-29",
       "scraped_at": "2026-12-29T18:57:29+00:00",
-      "monto_usd": 20042.94,
-      "monto_usd_anual": 20042.94,
+      "monto_usd": 20055.25,
+      "monto_usd_anual": 20055.25,
       "rank": 3,
       "n": 3,
       "z": -1.41,
@@ -90,7 +90,7 @@
       "moneda": "ARS",
       "duracion_meses": 60,
       "fecha_publicacion": "2026-12-15",
-      "scraped_at": "2026-12-23T17:59:14+00:00",
+      "scraped_at": "2026-12-30T18:34:40+00:00",
       "monto_usd": 5746461.66,
       "monto_usd_anual": 1149292.33,
       "rank": 3,
@@ -285,7 +285,7 @@
       "rank": 2,
       "n": 3,
       "z": 0.0,
-      "ratio_siguiente": 15.06,
+      "ratio_siguiente": 15.05,
       "ratio_mediana": 1.0,
       "flag": false,
       "destacado_contexto": false,
@@ -354,7 +354,7 @@
       "moneda": "ARS",
       "duracion_meses": 60,
       "fecha_publicacion": "2026-12-15",
-      "scraped_at": "2026-12-23T17:59:14+00:00"
+      "scraped_at": "2026-12-30T18:34:40+00:00"
     },
     "8056-1865-LPU26": {
       "monto": 541620000.0,
